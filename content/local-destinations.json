@@ -1911,6 +1911,67 @@
     "draft_notes": "Published 27 November 2026 without a hero image or gallery; Image Agent to add licensed photos later. No accommodation_slugs attached because no Arusha property guide is published yet (Emerson Spice is Stone Town/Zanzibar; Serengeti Serena is in the park) — proximity must not be inferred. To verify before the image pass: current Kilimanjaro International Airport transfer time to Arusha; current coach/road conditions; Arusha National Park and Mount Meru gate/permit/fee rules from the park authority; opening hours and admission for the National Natural History Museum and Arusha Cultural Heritage Centre."
   },
   {
+    "slug": "moshi",
+    "country_slug": "tanzania",
+    "name": "Moshi",
+    "category": "Mountain gateway",
+    "hero_title": "Moshi: Kilimanjaro's coffee town and mountain gateway",
+    "listing_summary": "Plan a Kilimanjaro climb or northern Tanzania stay from the town at the foot of Africa highest mountain, where coffee culture meets alpine access.",
+    "overview": "Moshi is the municipal capital of Kilimanjaro Region in northeastern Tanzania, situated on the lower slopes of Mount Kilimanjaro at an elevation of roughly 813 to 950 metres. The 2022 census recorded a population of 221,733. The name Moshi is locally associated with the smoke or mist that gathers around the mountain summit.\n\nFor most international travellers, Moshi is the practical gateway to Kilimanjaro National Park. The Marangu and Rongai route trailheads are reached from here, and the town lodges, outfitters and gear-rental shops are geared to climbing logistics. A stay in Moshi also puts you within reach of the northern safari circuit -- the published Serengeti and Amboseli guides describe the wider region -- and the cultural landscapes of the Chagga people on the mountain southern slopes.\n\nMoshi is not a resort town. It is a working municipality with a long coffee-trade history: the Kilimanjaro Native Co-operative Union (KNCU), established in 1929, still handles a significant share of Tanzania Arabica crop. The weekly market and the coffee-auction rhythm give the town a practical, agricultural character that distinguishes it from safari lodges and coastal resorts.\n\nTreat Moshi as a staging base: arrive a day before your climb, use the time to check gear, meet your operator and adjust to the altitude. If you are not climbing, a day in Moshi can include a visit to a coffee farm, a walk to a nearby waterfall or a trip to Lake Chala, a crater lake on the Kenya border.",
+    "highlights": [
+      "The main gateway town for Kilimanjaro National Park (Marangu and Rongai trailheads)",
+      "A coffee-trade centre with the historic Kilimanjaro Native Co-operative Union (KNCU)",
+      "Kilimanjaro International Airport (JRO) 40 km away on the Moshi-Arusha highway",
+      "Access to Lake Chala, Materuni waterfalls and Chagga cultural sites on the lower slopes"
+    ],
+    "access_summary": "Kilimanjaro International Airport (JRO) is the main air gateway, operated by Kilimanjaro Airport Development Company and located in Hai District approximately 40 km from Moshi along the Moshi-Arusha highway (T2). A smaller Moshi Airport, roughly 5 km from the town centre, handles mostly chartered and private flights. By road, Moshi is on the Tanroads T2 highway connecting to Arusha (about 80 km, 1.5-2 hours), Dar es Salaam and Nairobi via long-distance coaches. The TANAPA online reservation system (ors.tanapa.go.tz) and the TanapaGo app are the official channels for park entry and climbing permits; payment is via GePG (Government Electronic Payment Gateway), mobile money (M-Pesa, Tigo Pesa, Airtel Money) or card at park gates. Confirm current transfer times, road conditions and your operator collection point before travel -- the 40 km airport transfer can take 45-60 minutes depending on traffic and weather.",
+    "best_time": "Moshi has a tropical wet-and-dry climate moderated by altitude. Nighttime temperatures are relatively steady year-round at 15-17 deg C. Daytime highs exceed 30 deg C from October to March and are cooler (25-26 deg C) from May to August. The wettest months are March through May, when around 71 percent of annual rainfall occurs. For Kilimanjaro climbing, the dry windows (January-February and June-October) are generally preferred, but mountain weather is independent of town conditions. Choose dates around your confirmed permit and operator availability, then keep individual mountain days flexible. TANAPA advises that conservation fees are valid for 24 hours from entry; climbing fees, camping fees and rescue fees are separate and arranged through licensed operators.",
+    "planning_tips": "A practical Kilimanjaro plan starts with an arrival night in Moshi, a multi-day climb with a registered operator (5-9 days depending on route), and a recovery night before onward travel. Do not treat the climb as a day trip; altitude and cumulative fatigue are the real challenges. Book permits and operator services before you arrive -- TANAPA GePG system and licensed operators handle the booking chain. If combining with a northern-circuit safari, match the Arusha transfer to your operator schedule; the published Serengeti guide and the Tanzania country guide describe the wider circuit. For non-climbing stays, a day trip to Materuni waterfalls (guided walks arranged locally) or Lake Chala (crater lake on the Kenya border, day-use fees apply) adds variety. Carry layers for cool nights, a waterproof shell for mountain weather, and confirm all current fees, gate hours and permit rules with your operator or TANAPA before you travel. Children under 5 enter parks free; child rates apply to ages 5-15; EAC citizens and residents must present valid ID for discounted rates.",
+    "attraction_slugs": [
+      "kilimanjaro-national-park"
+    ],
+    "activity_slugs": [],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "pair-tanzania-safari-with-zanzibar-coast"
+    ],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 28,
+    "status": "published",
+    "published_at": "2026-11-29T00:00:00+03:00",
+    "last_researched": "2026-11-29",
+    "research_sources": [
+      {
+        "label": "Wikipedia: Moshi, Tanzania -- municipality and capital of Kilimanjaro Region, population 221,733 (2022 census), elevation 813-950 m, on lower slopes of Kilimanjaro; history, economy, transport, climate; background only, checked 29 November 2026",
+        "url": "https://en.wikipedia.org/wiki/Moshi,_Tanzania",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "label": "Tanzania National Parks (TANAPA): Kilimanjaro National Park -- gazetted 1973, UNESCO 1987, 1,712 km2, five eco-climatic zones, Marangu/Rongai/other trailheads accessed from Moshi; checked 29 November 2026",
+        "url": "https://www.tanzaniaparks.go.tz/nationalparks/kilimanjaro",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "label": "TANAPA: Visitor Information & Tariffs -- conservation fees, climbing fees, GePG payment, mobile money, card at gates, 24-hour validity, child/EAC/resident categories; checked 29 November 2026",
+        "url": "https://www.tanzaniaparks.go.tz/tourism/visitor-information/tariff",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "label": "TANAPA: Kilimanjaro Geopark page -- world largest free-standing stratovolcano, Kibo 5,895 m, Mawenzi 5,149 m, Shira 3,962 m; checked 29 November 2026",
+        "url": "https://www.tanzaniaparks.go.tz/geoparks-mt-kilimanjaro",
+        "checked_at": "2026-11-29"
+      },
+      {
+        "label": "UNESCO World Heritage Centre: Kilimanjaro National Park (List 403) -- inscribed 1987, criteria (vii), property 75,575 ha, free-standing volcanic mass rising ~4,877 m above plains to 5,895 m; checked 29 November 2026",
+        "url": "https://whc.unesco.org/en/list/403/",
+        "checked_at": "2026-11-29"
+      }
+    ],
+    "draft_notes": "Published 29 November 2026 without a hero image or gallery; Image Agent to add licensed photos later. No accommodation_slugs attached because no Moshi property guide is published yet -- proximity must not be inferred. No activity_slugs attached because the Kilimanjaro Kibo summit trek activity (PR #8) is not yet merged to main. To verify before the image pass: current JRO transfer time to Moshi lodges; current TANAPA climbing permit fees, camping fees and rescue fees by route; Marangu and Rongai gate hours and reporting times; Materuni waterfalls guide arrangements and Lake Chala day-use fees."
+  },
+  {
     "slug": "jinja",
     "country_slug": "uganda",
     "name": "Jinja",
