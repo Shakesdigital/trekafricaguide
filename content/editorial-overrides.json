@@ -1635,6 +1635,54 @@
       "sort_order": 31,
       "published_at": "2026-11-28",
       "status": "published"
+    },
+    {
+      "region_id": 14,
+      "country_id": 46,
+      "slug": "mount-kenya-national-park",
+      "name": "Mount Kenya National Park",
+      "location_name": "Meru, Embu, Laikipia, Kirinyaga, Nyeri and Tharaka Nithi counties, Kenya",
+      "hero_image_url": "",
+      "hero_image_alt": "Mount Kenya National Park, Kenya",
+      "gallery": [],
+      "listing_summary": "Africa's second-highest peak, an ancient extinct volcano with receding glaciers, afro-alpine moorlands and rich biodiversity, UNESCO World Heritage Site since 1997.",
+      "detail_intro": "Mount Kenya National Park centres on the ancient extinct volcano whose jagged, glacier-clad summits — Batian (5,199 m), Nelion (5,188 m) and Point Lenana (4,984 m) — rise above afro-alpine moorlands, tarns and forested middle slopes. It is a UNESCO World Heritage Site (inscribed 1997, extended 2013) and a UNESCO Biosphere Reserve, straddling the equator about 193 km north-east of Nairobi. The park protects the upper mountain ecosystem above the montane forest zone, while the Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve extension to the north adds lower-lying foothill and savanna habitats linked by an elephant corridor. The mountain holds deep cultural significance for the Kikuyu and Meru communities, who regard it as the dwelling place of Ngai. A visit here is planned around high-altitude trekking, scenic driving on the lower slopes, or a combination with the Laikipia conservancies; it is not a vehicle-based safari destination in the Maasai Mara sense.",
+      "full_description": "Kenya Wildlife Service (KWS) manages Mount Kenya National Park as a mountain park with distinct conservation fees and access rules. The park's three main summits are Batian (5,199 m, technical climb), Nelion (5,188 m, technical climb) and Point Lenana (4,984 m, the trekking summit reachable by fit walkers). There are 12 remnant glaciers, all receding rapidly, and numerous glacial tarns between 3,950 m and 4,800 m. Vegetation zones range from Juniperus and Podocarpus forest below 2,500 m, through bamboo and Podocarpus milanjianus (2,500–3,000 m), to afro-alpine moorlands with giant groundsels and lobelias above 3,000 m, where continuous vegetation stops around 4,500 m.\n\nThe property's serial extension through the Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve adds the ecological transition zone between the mountain and the semi-arid Laikipia plain, supporting Grevy's zebra, elephant migration routes and diverse birdlife including the green ibis (local Mount Kenya race), Ayres hawk eagle and alpine swift. The 9.8 km elephant corridor linking the two components is critical for ecological connectivity.\n\nActivities focus on multi-day treks to Point Lenana via the Sirimon, Naro Moru or Chogoria routes, technical climbing on Batian and Nelion, guided nature walks on the lower slopes, birding, and trout fishing in the high-altitude tarns (where permitted). Game viewing is possible in the Lewa extension but is not the primary purpose of a Mount Kenya National Park visit. The park is plastic-free; gates operate 06:00–18:00 (overnight excepted).",
+      "getting_there": "Three official gates serve the main trekking routes: Naro Moru Gate (on the Nyeri–Nanyuki road, approximately 188 km from Nairobi), Sirimon Gate (on the Nanyuki–Meru road, approximately 200 km from Nairobi) and Chogoria Gate (approximately 210 km from Nairobi, accessed via Embu/Chogoria). The nearest commercial airstrip is Nanyuki Airstrip, with scheduled and charter flights from Nairobi Wilson Airport; lodges and operators arrange transfers from the airstrip to the relevant gate. Road transfers from Nairobi take 3–4 hours depending on the gate and traffic. Confirm the gate with your operator before arranging transport, as the approach differs by route. For the Lewa extension, access is via Lewa's own airstrip and gates, separate from the national park gates.",
+      "best_time": "KWS and the Kenya Tourism Board identify January–February and July–October as generally drier windows for trekking, but conditions vary by altitude and route. The rainy seasons (mid-March to May, mid-October to December) bring heavier precipitation on the forest and moorland zones, making trails slippery and river crossings more difficult. Glacier recession is ongoing and visible year-round. Choose dates around confirmed guide/porter availability and permit windows rather than a single 'best month'. Early starts are essential for summit attempts; afternoon weather typically deteriorates above 4,000 m.",
+      "practical_info": "Conservation fees (Mountain Park category, KWS October 2025 schedule): East Africa Citizen adult KES 800 / child KES 400; Kenya Resident adult KES 1,100 / child KES 550; Non-Resident adult USD 70 / child USD 35; Africa Citizen adult USD 30 / child USD 15. These are park entry fees only; climbing, camping, guide, porter and rescue fees are separate and arranged through licensed operators. The park is plastic-free; gates operate 06:00–18:00. Trekkers must use KWS-licensed guides and porters; independent trekking is not permitted above the forest zone. Rescue services are available but response times vary — discuss evacuation plans with your operator. Carry layers for sub-zero temperatures at altitude, sun protection, and sufficient water; there are no facilities above the gate camps. Reconfirm current fees, gate hours and guide requirements with KWS or your operator before travel.",
+      "highlights": [
+        "Three volcanic summits: Batian (5,199 m), Nelion (5,188 m), Point Lenana (4,984 m)",
+        "12 remnant glaciers and numerous glacial tarns in U-shaped valleys",
+        "Afro-alpine moorlands with giant groundsels and lobelias",
+        "UNESCO World Heritage Site (1997) and Biosphere Reserve",
+        "Cultural significance for Kikuyu and Meru communities",
+        "Lewa Wildlife Conservancy extension with elephant corridor and Grevy's zebra"
+      ],
+      "research_sources": [
+        {
+          "label": "Kenya Wildlife Service: Mt. Kenya National Park",
+          "url": "https://kws.go.ke/park/mt-kenya-national-park/"
+        },
+        {
+          "label": "UNESCO World Heritage Centre: Mount Kenya National Park/Natural Forest",
+          "url": "https://whc.unesco.org/en/list/800/"
+        },
+        {
+          "label": "Kenya Tourism Board: Mount Kenya National Park and Forest",
+          "url": "https://magicalkenya.com/unesco/mount-kenya-national-park-and-forest/"
+        },
+        {
+          "label": "KWS Conservation Fee Schedule (October 2025)",
+          "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf"
+        }
+      ],
+      "traveler_feedback": "",
+      "last_researched": "2026-11-29",
+      "featured": false,
+      "sort_order": 32,
+      "published_at": "2026-11-29",
+      "status": "published"
     }
   ],
   "accommodations": [
