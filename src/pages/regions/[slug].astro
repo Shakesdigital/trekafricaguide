@@ -4,15 +4,19 @@ import DestinationTabs from '../../components/DestinationTabs.astro';
 import PageHero from '../../components/PageHero.astro';
 import CardCarousel from '../../components/CardCarousel.astro';
 import ListingCard from '../../components/ListingCard.astro';
-import { getSiteModel } from '../../lib/site-model.mjs';
+import { getRecordBySlug, getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
 
-export async function getStaticPaths() {
-  const model = await getSiteModel();
-  return model.regions.map((region) => ({ params: { slug: region.slug }, props: { region } }));
+export const prerender = false;
+
+const { slug } = Astro.params;
+
+const model = await getRuntimeSiteModel();
+const region = await getRecordBySlug('regions', slug);
+
+if (!region) {
+  return Astro.redirect('/404');
 }
 
-const model = await getSiteModel();
-const { region } = Astro.props;
 const countries = model.countries.filter((country) => country.region_id === region.id);
 const attractions = model.attractions.filter((item) => item.region_id === region.id);
 const stays = model.accommodations.filter((item) => item.region_id === region.id);

@@ -1,5 +1,5 @@
 {
-    "$schema": "https://www.schemastore.org/package.json",
+    "$schema": "https://schemas.jotform.io/package.json",
     "private": true,
     "type": "module",
     "scripts": {
@@ -8,12 +8,20 @@
         "build": "npm run check:build-inputs && node scripts/write-public-config.mjs && astro build && node scripts/check-rendered-content.mjs",
         "build:fixture": "node scripts/build-fixture.mjs",
         "test": "node --test tests/node/**/*.test.mjs tests/js/**/*.test.mjs",
-        "verify": "npm test && npm run build"
+        "verify": "npm test && npm run build",
+        "preview": "wrangler pages dev ./dist",
+        "deploy": "wrangler deploy",
+        "deploy:preview": "wrangler pages deploy ./dist --branch=preview",
+        "cf:login": "wrangler login",
+        "cf:kv:create": "wrangler kv:namespace create SESSION",
+        "cf:kv:create:preview": "wrangler kv:namespace create SESSION --preview"
     },
     "devDependencies": {
-        "@electric-sql/pglite": "0.5.8"
+        "@electric-sql/pglite": "0.5.8",
+        "wrangler": "^3.114.17"
     },
     "dependencies": {
+        "@astrojs/cloudflare": "^12.6.13",
         "@astrojs/sitemap": "3.7.6",
         "@supabase/supabase-js": "2.116.0",
         "astro": "5.18.2",

@@ -1,0 +1,22 @@
+name = "trek-africa-guide"
+main = "./dist/_worker.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# KV namespace for sessions
+[[kv_namespaces]]
+binding = "SESSION"
+id = "<YOUR_KV_NAMESPACE_ID>"
+preview_id = "<YOUR_PREVIEW_KV_NAMESPACE_ID>"
+
+# Environment variables (set via Cloudflare dashboard or wrangler secret)
+# SUPABASE_URL = ""
+# SUPABASE_PUBLISHABLE_KEY = ""
+# STAY22_AFFILIATE_ID = ""
+# SITE_URL = "https://trekafricaguide.com"
+
+[vars]
+NODE_ENV = "production"
+
+[build]
+command = "npm run build"
