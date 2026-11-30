@@ -7497,6 +7497,57 @@
       "featured": false,
       "meta_title": "Kilimanjaro or Mount Kenya: which high-altitude trek to choose",
       "meta_description": "Compare Africa's highest non-technical trek (Kilimanjaro, 5,895 m) with Mount Kenya's trekking high point and technical peaks, then plan access, acclimatisation, permits and pacing honestly."
-    }
+    },
+  {
+    "slug": "kazinga-channel-launch-cruise",
+    "attraction_id": "repo:attractions:queen-elizabeth-national-park",
+    "name": "Kazinga Channel launch cruise",
+    "location_name": "Queen Elizabeth National Park, western Uganda",
+    "listing_summary": "A UWA-operated boat cruise on the 40 km Kazinga Channel connecting Lake Edward and Lake George. Departures typically 09:00 and 14:00, duration 2–5 hours. Confirm current fees, schedule and weather-dependent operation with UWA or your operator before booking.",
+    "detail_intro": "A UWA-operated boat cruise on the 40 km Kazinga Channel connecting Lake Edward and Lake George. Departures typically 09:00 and 14:00, duration 2–5 hours. Confirm current fees, schedule and weather-dependent operation with UWA or your operator before booking.",
+    "full_description": "<p>The Kazinga Channel is a 40 km natural waterway connecting Lake Edward and Lake George within Queen Elizabeth National Park. Uganda Wildlife Authority operates the launch cruise, which is the park's signature water-based experience. The channel's shores draw hundreds of hippos, massive Nile crocodiles, elephant and buffalo herds, and scores of water birds including pink-backed pelicans, saddle-billed storks, yellow-billed storks and African fish eagles. The cruise offers a different perspective from game drives: you view wildlife from the water at close range, often within metres of hippo pods and basking crocodiles.</p><h3>What the cruise involves</h3><p>UWA typically schedules two daily departures: a morning cruise around 09:00 and an afternoon cruise around 14:00. The duration varies from two to five hours depending on the route, wildlife distribution and water conditions. A professional UWA guide accompanies each cruise, providing identification and ecological context. The boats are open-sided with a canopy; seating is bench-style and not assigned. The cruise is not a private charter — you share the boat with other visitors.</p><p>The morning departure often coincides with hippos returning to the water after night grazing and can offer better light for photography. The afternoon departure may show more animals coming to drink as the day warms. Neither is guaranteed to be more productive; wildlife distribution changes daily. Discuss your preference with your operator or lodge when arranging the booking.</p><h3>Seasonality, weather and operation</h3><p>The cruise runs year-round, but heavy rain, strong winds or low water levels can lead to cancellation or a shortened route. UWA and Tourism Uganda note the drier windows of June–August and December–February as generally favourable for launch cruises, when paths are firmer and wildlife concentrates near water. The rainy seasons (mid-February to May, mid-September to mid-December) bring lush scenery and migratory birds, but the channel can be choppy and afternoon thunderstorms are common. Treat seasonal guidance as a starting point and reconfirm current conditions with your operator before travel.</p><h3>Who it suits</h3><p>This suits travellers who want a relaxed, water-based wildlife experience to complement game drives. It is accessible to a wide range of fitness levels because there is no walking required beyond boarding. It is less suitable for anyone who needs a private boat, expects a guaranteed wildlife checklist, or has difficulty boarding a low craft from a simple jetty. Discuss mobility needs with your operator before booking.</p><h3>Pack carefully and respect the place</h3><ul><li>Sun hat, high-factor sunscreen, light long sleeves and water in a small bag.</li><li>Binoculars and a camera with a strap; a dry pouch for phone and essential documents is advisable.</li><li>A light rain layer — the channel can be exposed to wind and spray.</li><li>Any personal medication.</li></ul><p>Follow the guide's instructions at all times. Keep hands and objects inside the boat, do not reach for animals or plants, and do not stand while the boat is moving. Ask before photographing the guide or other passengers. The channel is a working conservation area, not a staged encounter; the animals are wild and the guide's decisions on approach distance are final.</p><p>For the wider park context, see our <a href=\"/attractions/queen-elizabeth-national-park\">Queen Elizabeth National Park guide</a>. For a savannah game drive complement, see the Kasenyi Plains drives described in the park guide; for primate interest, see the Kyambura Gorge chimpanzee tracking described there.</p>",
+    "highlights": [
+      "UWA-operated launch cruise on the 40 km Kazinga Channel connecting Lake Edward and Lake George",
+      "Close-range viewing of hippos, Nile crocodiles, elephants, buffaloes and water birds",
+      "Two daily departures typically at 09:00 and 14:00, duration 2–5 hours",
+      "Professional UWA guide provides identification and ecological context",
+      "Year-round operation, reconfirm schedule and weather conditions before travel"
+    ],
+    "best_time": "<p>The launch cruise operates year-round. Uganda Wildlife Authority and Tourism Uganda note the drier windows of June–August and December–February as generally favourable for launch cruises, when wildlife concentrates near water and afternoon thunderstorms are less frequent. The rainy seasons (mid-February to May, mid-September to mid-December) bring migratory birds and lush scenery, but the channel can be choppy and cruises may be shortened or cancelled in heavy rain or strong winds. Morning departures often offer calmer water and better light; afternoon departures may show more animals coming to drink. Treat seasonal guidance as a starting point and reconfirm current conditions, schedule and any weather-dependent cancellations with UWA or your operator for your exact travel dates.</p>",
+    "practical_info": "<p>UWA operates the launch cruise. Departures are typically at 09:00 and 14:00; duration 2–5 hours. Fees vary by residency category (Foreign Non-Resident, Foreign Resident, East African Community) and are subject to change — confirm current rates at booking. The cruise fee is separate from the park entry fee (FNR USD 40, FR USD 30, EAC UGX 20,000 per 24 hours, per UWA checked 30 November 2026). Book through your lodge, tour operator or directly with UWA at the park; we have not verified a current fixed-pricing third-party booking product for this activity, so no booking card is attached. Reconfirm fees, schedule, weather-dependent operation and any minimum passenger requirements with UWA or your operator before budgeting. Carry water, sun protection, rain layer and binoculars. The boat is open-sided with a canopy; seating is bench-style and shared with other visitors. Mobility needs should be discussed with your operator before booking.",
+    "hero_image_url": "",
+    "hero_image_alt": "No licensed activity-specific photograph available",
+    "gallery": [],
+    "booking_url": "",
+    "source_url": "https://ugandawildlife.org/national-parks/queen-elizabeth-national-park/",
+    "status": "published",
+    "published_at": "2026-11-30",
+    "featured": false,
+    "sort_order": 104,
+    "last_researched": "2026-11-30",
+    "research_sources": [
+      {
+        "label": "Uganda Wildlife Authority: Queen Elizabeth National Park official page — park overview, Kazinga Channel 40 km, launch cruise 09:00/14:00 2–5 hours, entry fees FNR USD 40 / FR USD 30 / EAC UGX 20,000; checked 30 November 2026",
+        "url": "https://ugandawildlife.org/national-parks/queen-elizabeth-national-park/",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "label": "Tourism Uganda: Queen Elizabeth National Park — launch cruise 09:00/14:00 2–5 hours, game drives Kasenyi Plains, chimpanzee tracking Kyambura Gorge, Maramagambo Forest walks, cultural visits, 5–6 hours from Kampala, accommodation categories; checked 30 November 2026",
+        "url": "https://www.tourismuganda.org/national-parks/queen-elizabeth-national-park/",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "label": "Uganda Wildlife Authority: Conservation Tariff July 2024–Dec 2026 — park entry fee categories; checked 30 November 2026",
+        "url": "https://ugandawildlife.org/uwa-rates/",
+        "checked_at": "2026-11-30"
+      },
+      {
+        "label": "UK FCDO Uganda travel advice — entry requirements, yellow fever, visa, safety, malaria, regional risks; checked 30 November 2026",
+        "url": "https://www.gov.uk/foreign-travel-advice/uganda",
+        "checked_at": "2026-11-30"
+      }
+    ],
+    "meta_description": "A UWA-operated boat cruise on the 40 km Kazinga Channel connecting Lake Edward and Lake George. Departures typically 09:00 and 14:00, duration 2–5 hours. Confirm current fees and schedule with UWA or your operator."
+  }
   ]
 }
