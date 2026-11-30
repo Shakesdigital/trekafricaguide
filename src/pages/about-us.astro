@@ -1,8 +1,10 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
-import { getSiteModel } from '../lib/site-model.mjs';
+import { getRuntimeSiteModel } from '../lib/ssr-content.mjs';
 
-const model = await getSiteModel();
+export const prerender = false;
+
+const model = await getRuntimeSiteModel();
 ---
 <SiteLayout model={model} title="About Trek Africa Guide" description="Learn how Trek Africa Guide helps travellers explore African destinations and plan with useful context.">
   <section class="about-intro section">

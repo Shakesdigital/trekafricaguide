@@ -3,8 +3,11 @@ import DirectoryFilters from '../../components/DirectoryFilters.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import ListingCard from '../../components/ListingCard.astro';
-import { getSiteModel } from '../../lib/site-model.mjs';
-const model = await getSiteModel();
+import { getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
+
+export const prerender = false;
+
+const model = await getRuntimeSiteModel();
 ---
 <SiteLayout model={model} title="Attractions">
   <PageHero eyebrow="Attractions" title="Attractions that shape the trip." text="Compare places by location, route fit, access, and nearby stays before opening the full guide." image="image-slot:attractions-index-hero" />
