@@ -4,10 +4,13 @@ import ImageSlot from '../../components/ImageSlot.astro';
 import VideoStory from '../../components/VideoStory.astro';
 import AfricaFilmGallery from '../../components/AfricaFilmGallery.astro';
 import travelVideos from '../../../content/travel-videos.json';
-import { getSiteModel } from '../../lib/site-model.mjs';
+import { getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
 import { plainText } from '../../lib/content-html.mjs';
 import { pickHero } from '../../lib/images.mjs';
-const model = await getSiteModel();
+
+export const prerender = false;
+
+const model = await getRuntimeSiteModel();
 const stories = model.travelArticles;
 const featured = stories.find((story) => story.featured) || stories[0];
 const others = stories.filter((story) => story !== featured);

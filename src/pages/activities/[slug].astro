@@ -7,15 +7,21 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import Gallery from '../../components/Gallery.astro';
 import CardCarousel from '../../components/CardCarousel.astro';
 import ListingCard from '../../components/ListingCard.astro';
-import { getSiteModel } from '../../lib/site-model.mjs';
+import { getRecordBySlug, getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
 import { normalizeList } from '../../lib/images.mjs';
 import { linkAttractionMentions } from '../../lib/editorial-links.mjs';
-const model = await getSiteModel();
-export async function getStaticPaths() {
-  const model = await getSiteModel();
-  return model.activities.map((activity) => ({ params: { slug: activity.slug }, props: { activity } }));
+
+export const prerender = false;
+
+const { slug } = Astro.params;
+
+const model = await getRuntimeSiteModel();
+const activity = await getRecordBySlug('activities', slug);
+
+if (!activity) {
+  return Astro.redirect('/404');
 }
-const { activity } = Astro.props;
+
 const relatedActivities = model.activities
   .filter((item) => item.slug !== activity.slug && item.country.id === activity.country.id)
   .sort((a, b) => Number(b.attraction_id === activity.attraction_id) - Number(a.attraction_id === activity.attraction_id));

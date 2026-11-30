@@ -4,14 +4,20 @@ import SidebarExtras from '../../components/SidebarExtras.astro';
 import { relatedSidebar } from '../../lib/related-sidebar.mjs';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ImageSlot from '../../components/ImageSlot.astro';
-import { getSiteModel } from '../../lib/site-model.mjs';
+import { getRecordBySlug, getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
 import { sanitizeRichText } from '../../lib/content-html.mjs';
-const model = await getSiteModel();
-export async function getStaticPaths() {
-  const model = await getSiteModel();
-  return model.travelArticles.map((story) => ({ params: { slug: story.slug }, props: { story } }));
+
+export const prerender = false;
+
+const { slug } = Astro.params;
+
+const model = await getRuntimeSiteModel();
+const story = await getRecordBySlug('travel_articles', slug);
+
+if (!story) {
+  return Astro.redirect('/404');
 }
-const { story } = Astro.props;
+
 const sidebar = relatedSidebar(model, story, 'insight');
 ---
 <SiteLayout model={model} title={story.meta_title || story.title} description={story.meta_description || story.excerpt} image={story.meta_image_url || story.hero_image_url}>

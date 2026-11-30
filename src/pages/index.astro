@@ -5,9 +5,11 @@ import ListingCard from '../components/ListingCard.astro';
 import GuideSearch from '../components/GuideSearch.astro';
 import DestinationTabs from '../components/DestinationTabs.astro';
 import ImageSlot from '../components/ImageSlot.astro';
-import { getSiteModel } from '../lib/site-model.mjs';
+import { getRuntimeSiteModel } from '../lib/ssr-content.mjs';
 
-const model = await getSiteModel();
+export const prerender = false;
+
+const model = await getRuntimeSiteModel();
 const hero = model.pageSections.find((section) => section.page_key === 'home' && section.section_key === 'hero');
 const featuredAttractions = [...model.attractions].sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))).slice(0, 8);
 const featuredInsights = [...model.travelArticles].sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))).slice(0, 8);
@@ -36,7 +38,7 @@ const featuredStays = [...model.accommodations].filter((item) => item.hero_image
   <section class="home-intro section section--alt">
     <div class="container home-intro__grid">
       <div class="home-intro__image">
-        <ImageSlot class="home-intro__slot" src="image-slot:home-intro-africa-map" alt="Waterways and islands of Botswana’s Okavango Delta" />
+        <ImageSlot class="home-intro__slot" src="image-slot:home-intro-africa-map" alt="Waterways and islands of Botswana's Okavango Delta" />
         <span class="home-intro__caption">A continent of distinct routes and places</span>
       </div>
       <div class="home-intro__copy">
