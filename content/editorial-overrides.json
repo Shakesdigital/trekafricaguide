@@ -4089,6 +4089,69 @@
       "hero_image_url": "",
       "hero_image_alt": "No licensed property photograph available",
       "gallery": []
+    },
+    {
+      "region_id": 14,
+      "country_id": 55,
+      "attraction_id": "repo:attractions:queen-elizabeth-national-park",
+      "slug": "kyambura-gorge-lodge",
+      "name": "Kyambura Gorge Lodge",
+      "property_type": "Lodge",
+      "location_name": "Kyambura Gorge, Queen Elizabeth National Park, western Uganda",
+      "listing_summary": "An eco-lodge on the edge of Kyambura Gorge with eight bandas, chimpanzee trekking from the door, and a focus on community conservation in the Queen Elizabeth landscape.",
+      "detail_intro": "Kyambura Gorge Lodge sits on the rim of Kyambura Gorge, a sunken rainforest within Queen Elizabeth National Park that is home to an isolated group of chimpanzees known as the 'Lost Chimps of Kyambura'. The lodge is operated by Volcanoes Safaris, a pioneer of great ape ecotourism in Uganda and Rwanda since 1997, and was converted from a coffee store as part of the Kyambura Gorge Ecotourism Project. Its eight hand-built guest bandas -- four deluxe and four standard -- face either the rolling savanna or the gorge itself, with views toward the distant Rwenzori Mountains on clear days.\n\nThe lodge positions itself as a chimpanzee and wildlife base rather than a conventional safari lodge. A private footpath leads directly from the lodge into Kyambura Gorge for chimpanzee trekking, and the Kyambura wetlands and reclaimed buffer zone offer birding and a tree-planting programme. The Kazinga Channel launch cruise (operated by UWA) is accessible from the lodge for a 2-5 hour boat outing on the 40 km channel connecting Lake Edward and Lake George. Guests can also join the Kyambura Lion Monitoring Team for conservation presentations and participate in walking safaris along the Fig Tree Trail. The lodge's Afro-chic bandas feature re-imagined local artefacts, personal butler service, complimentary spa treatments, an all-inclusive premium drinks menu, Wi-Fi throughout, and a swimming pool with savanna views.\n\nThis is a conservation-led stay suited to travellers who want chimp trekking, community engagement and a quieter Queen Elizabeth experience. It is not a vehicle-safari base with game drives from the door; the focus is on the gorge, its chimpanzees and the surrounding landscape. Confirm the exact banda category (deluxe or standard, savanna or gorge view), meal plan and transfer arrangements before booking.",
+      "practical_info": "The lodge is reached via a road transfer from Kasese (approximately 1.5-2 hours on unpaved roads) or by charter flight to the Mweya airstrip (approximately 45 minutes from the lodge). Volcanoes Safaris operates scheduled transfers from Entebbe/Kampala as part of their multi-day safari packages; independent travellers should arrange transfers through the lodge or their tour operator. The private footpath into Kyambura Gorge is for chimpanzee trekking only -- UWA permits are required and must be secured in advance through the lodge or your operator; independent access to the gorge is not permitted. Chimpanzee trekking duration varies (typically 3-4 hours including one hour with the chimps) and the terrain is steep and slippery; a reasonable fitness level is needed. The Kazinga Channel launch cruise departs at 09:00 and 14:00 from the Mweya jetty (approximately 45 minutes' drive from the lodge); park entry fees (Foreign Non-Resident USD 40, Foreign Resident USD 30, East African Community UGX 20,000 per 24 hours) and the cruise fee are separate and subject to change -- confirm current rates with UWA or your operator. The lodge's all-inclusive rate covers accommodation, meals, premium drinks, laundry, spa treatments, Wi-Fi and most activities (chimpanzee trekking permit, park fees and some specialist experiences are typically excluded). Ask for a written breakdown of inclusions and exclusions for your dates. Uganda entry requirements include a yellow fever vaccination certificate, an e-visa (USD 50 single entry, applied at least two weeks before travel via visas.immigration.go.ug), and a passport valid for six months after arrival; malaria risk is present throughout Queen Elizabeth National Park. UK FCDO advice for Uganda should be rechecked before booking and travel.",
+      "amenities": [
+        "Eight hand-built guest bandas (four deluxe, four standard) with savanna or gorge views",
+        "Personal butler service for all guests",
+        "Complimentary spa treatments and massages at Kyambura Spa",
+        "Swimming pool with savanna views",
+        "All-inclusive premium drinks menu",
+        "Wi-Fi throughout the lodge",
+        "Private footpath to Kyambura Gorge for chimpanzee trekking",
+        "Kyambura Lion Monitoring Team conservation presentations",
+        "Fig Tree Trail walking safaris and bush breakfast",
+        "Kyambura wetlands birding and buffer zone tree-planting programme",
+        "Afro-chic design with re-imagined local artefacts"
+      ],
+      "price_label": "Upscale eco-lodge; all-inclusive rate varies by season and occupancy -- confirm with Volcanoes Safaris for current pricing",
+      "booking_url": "https://volcanoessafaris.com/booking",
+      "source_url": "https://www.kyamburagorgelodge.com/",
+      "research_sources": [
+        {
+          "label": "Kyambura Gorge Lodge official website -- overview, bandas, activities, community projects, spa, rates",
+          "url": "https://www.kyamburagorgelodge.com/"
+        },
+        {
+          "label": "Kyambura Gorge Lodge fact sheet (PDF) -- room categories, inclusions, location, conservation programmes",
+          "url": "https://www.kyamburagorgelodge.com/media/stream/2647"
+        },
+        {
+          "label": "Volcanoes Safaris official site -- Kyambura Gorge Lodge brand page, booking portal, special offers",
+          "url": "https://www.volcanoessafaris.com/lodges"
+        },
+        {
+          "label": "Uganda Wildlife Authority: Queen Elizabeth National Park -- park entry fees, Kazinga Channel launch cruise, chimpanzee tracking Kyambura Gorge",
+          "url": "https://ugandawildlife.org/national-parks/queen-elizabeth-national-park/"
+        },
+        {
+          "label": "Tourism Uganda: Queen Elizabeth National Park -- accommodation context, launch cruise 09:00/14:00, 2-5 hours",
+          "url": "https://www.tourismuganda.org/national-parks/queen-elizabeth-national-park/"
+        },
+        {
+          "label": "UK FCDO: Uganda foreign travel advice -- entry requirements, yellow fever, visa, malaria, regional risks",
+          "url": "https://www.gov.uk/foreign-travel-advice/uganda"
+        }
+      ],
+      "traveler_feedback": "No attributable dated guest reviews independently verified at research time. Volcanoes Safaris and Tripadvisor pages exist but their reviews could not be independently checked; readers should confirm current guest experience directly on those platforms for their dates.",
+      "last_researched": "2026-11-30",
+      "status": "published",
+      "published_at": "2026-11-30T00:00:00+03:00",
+      "rating": null,
+      "review_count": 0,
+      "hero_image_url": "",
+      "hero_image_alt": "No licensed property photograph available",
+      "gallery": []
     }
   ],
   "activities": [
