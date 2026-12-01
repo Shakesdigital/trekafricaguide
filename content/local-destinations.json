@@ -2040,6 +2040,75 @@
     "traveler_feedback": "No aggregated traveller reviews for Jinja as a destination on major platforms at time of writing. Individual travel forum reports highlight white-water rafting at Bujagali and Itanda Falls as the primary draw, with the Nile source at Owen Falls Dam as a secondary attraction."
   },
   {
+    "slug": "entebbe",
+    "country_slug": "uganda",
+    "name": "Entebbe",
+    "category": "International gateway",
+    "hero_title": "Entebbe: Uganda's international gateway on Lake Victoria",
+    "listing_summary": "Plan your Uganda arrival around Entebbe's lakeside setting, with time for botanical gardens, wildlife education and shoebill spotting before heading inland.",
+    "overview": "Entebbe sits on a peninsula on the northern shores of Lake Victoria, approximately 36 kilometres (22 miles) southwest of Kampala. It was the seat of government for the Protectorate of Uganda until independence in 1962 and remains the location of State House, the official office and residence of the President of Uganda. For most international visitors, Entebbe is the first and last Ugandan town they see: Entebbe International Airport (EBB), Uganda's only international airport, lies about 6 kilometres from the town centre on the lake shore.\n\nThis geography makes Entebbe a practical arrival base. Staying a night here before transferring to Kampala or onward to Bwindi, Queen Elizabeth or the Rwenzori lets you confirm onward logistics, acclimatise to the time zone and, if time allows, visit the Entebbe Botanical Gardens (established 1898), the Uganda Wildlife Education Centre (UWEC, formerly Entebbe Zoo) or take a boat trip to Mabamba Bay wetland for the shoebill stork. These are distinct, low-effort experiences that fit a short stay without committing to a full-day excursion.\n\nTreat Entebbe as a gateway, not a destination to fill with activities. The published Kampala and Buhoma guides cover the capital and the northern Bwindi base respectively; this guide helps you decide whether an Entebbe overnight suits your route and what is realistic to do in the time you have.",
+    "highlights": [
+      "Uganda's only international airport with direct regional and intercontinental connections",
+      "Entebbe Botanical Gardens on the Lake Victoria shoreline, established 1898",
+      "Uganda Wildlife Education Centre for rescued and rehabilitated wildlife",
+      "Mabamba Bay wetland boat trips for shoebill stork and over 300 bird species",
+      "State House and colonial-era government buildings on the peninsula",
+      "A practical first-night base before transferring to Kampala or inland parks"
+    ],
+    "access_summary": "Entebbe International Airport (EBB) is the sole international gateway. Direct flights operate from Nairobi, Kigali, Addis Ababa, Dar es Salaam, Kilimanjaro, Johannesburg, Dubai, Doha, Istanbul, Amsterdam, Brussels and London (seasonal); confirm current schedules with your carrier. The airport is approximately 6 kilometres from Entebbe town centre and 40 kilometres by road from Kampala central business district.\n\nFor onward travel, arrange a transfer with your lodge or operator before arrival. The Entebbe\u2013Kampala expressway (51 kilometres) reduced typical journey times; allow 45\u201370 minutes depending on traffic. For inland parks (Bwindi, Queen Elizabeth, Kibale, Murchison Falls), most operators collect from Entebbe or Kampala hotels; confirm the collection point, vehicle type and realistic journey time. Domestic flights from Entebbe connect to Kihihi (for Bwindi), Kasese (for Rwenzori and Queen Elizabeth), Mweya, Pakuba and Bugungu (for Murchison Falls); book the domestic sector separately and allow generous connection time.\n\nIf you plan a short Entebbe stay before heading inland, ask your accommodation about boat transfers to Mabamba Bay (departure point is typically a lakeshore jetty near the town) and confirm UWEC and Botanical Gardens opening hours for your dates.",
+    "best_time": "Entebbe shares Lake Victoria's equatorial climate: warm year-round with two wetter seasons (March\u2013May and September\u2013November) and two drier windows (December\u2013February and June\u2013August). Rain can fall in any month; the lake moderates temperatures, with daytime highs typically 25\u201328\u00b0C and night-time lows 16\u201318\u00b0C. For shoebill boat trips at Mabamba, early morning departures (06:30\u201307:30) are standard regardless of season; confirm with the operator the evening before as wind and water levels affect departure. The Botanical Gardens and UWEC are open daily; wetter months mean fewer visitors and lush vegetation. If your main goal is an inland gorilla or safari permit, choose dates around that permit rather than Entebbe's weather.",
+    "planning_tips": "A practical arrival outline is to land, transfer to your Entebbe accommodation, and use the remainder of the day for the Botanical Gardens or UWEC if you arrive in daylight. Add a second night only if a Mabamba Bay shoebill trip (half-day, early start) or a relaxed pace matters to you. This is editorial pacing guidance, not a fixed tour length.\n\nBook domestic flights (Entebbe to Kihihi, Kasese, Mweya, Pakuba, Bugungu) as a separate sector; they are not through-ticketed on most international itineraries. Confirm baggage limits (typically 15 kg soft bags) and check-in times with the domestic carrier.\n\nYellow fever vaccination certificate is mandatory for entry. Uganda e-visa (single-entry tourist USD 50) or East Africa Tourist Visa (Kenya, Rwanda, Uganda USD 100) should be obtained before travel; apply at least two weeks before departure. Passport must be valid for at least six months after your planned arrival date. Malaria risk exists year-round; consult a travel-health professional for prophylaxis.\n\nNo Entebbe-based accommodation guide is currently published on Trek Africa Guide. Choose a property only after verifying its address, transfer arrangements from the airport and inclusions for your dates; a hotel in Kampala would be a separate urban base rather than an Entebbe stay.",
+    "attraction_slugs": [
+      "mabamba-bay"
+    ],
+    "activity_slugs": [
+      "mabamba-shoebill-boat-trip"
+    ],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "choose-uganda-trekking-trio-rwenzori-bwindi-kibale"
+    ],
+    "hero_image_url": "",
+    "hero_image_alt": "Entebbe, Uganda -- international gateway on Lake Victoria",
+    "gallery": [],
+    "last_researched": "2026-12-02",
+    "research_sources": [
+      {
+        "label": "Wikipedia: Entebbe -- city on Lake Victoria peninsula, 36 km SW of Kampala, former seat of government until 1962, location of Entebbe International Airport and State House; population background only",
+        "url": "https://en.wikipedia.org/wiki/Entebbe",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Wikipedia: Entebbe International Airport -- Uganda's only international airport, 6 km SW of Entebbe town, 40 km by road from Kampala CBD; checked 2 December 2026",
+        "url": "https://en.wikipedia.org/wiki/Entebbe_International_Airport",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Wikipedia: Mabamba Bay -- wetland on Lake Victoria NW of Entebbe, 2,424 ha, 300+ bird species, shoebill stork habitat; checked 2 December 2026",
+        "url": "https://en.wikipedia.org/wiki/Mabamba_Bay",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Wikipedia: Lake Victoria -- Africa's largest lake by area, world's largest tropical lake, 59,947 km2, shoreline 7,142 km; checked 2 December 2026",
+        "url": "https://en.wikipedia.org/wiki/Lake_Victoria",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "UK FCDO: Uganda travel advice -- entry requirements (passport 6 months, yellow fever certificate mandatory, e-visa USD 50, East Africa Tourist Visa USD 100), malaria risk, safety; last updated 6 November 2026, checked 2 December 2026",
+        "url": "https://www.gov.uk/foreign-travel-advice/uganda",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Live Trek Africa Guide: Uganda country page, Buhoma destination, Bwindi attraction, Uganda trekking trio insight -- all HTTP 200, cross-linked; checked 2 December 2026",
+        "url": "https://trekafricaguide.com/countries/uganda/",
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "sort_order": 29,
+    "status": "published",
+    "published_at": "2026-12-02T00:00:00+03:00"
+  },
+  {
     "slug": "windhoek",
     "country_slug": "namibia",
     "name": "Windhoek",
