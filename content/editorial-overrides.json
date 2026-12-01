@@ -374,15 +374,16 @@
   "attractions": [
     {
       "slug": "bwindi-impenetrable-national-park",
-      "detail_intro": "Bwindi is a mountain rainforest destination whose appeal reaches beyond the moment a gorilla family comes into view. Steep wooded slopes, birdsong and small settlements at the forest edge shape the journey, while the four trekking sectors make advance planning essential. A stay here works best when the permit, accommodation and arrival route are considered together: a lodge described as being near Bwindi can still be inconvenient for a different sector. For travelers who value wildlife and time outdoors, the strongest visit combines the trek with space to understand the forest and the people whose lives are connected to it.",
-      "full_description": "The main draw is a ranger-led encounter with habituated mountain gorillas. Uganda Wildlife Authority identifies Buhoma, Ruhija, Rushaga and Nkuringo as the principal trekking sectors. These are different starting areas, not interchangeable entrances to a single short walking circuit. Standard tracking and specialist habituation products should also be distinguished when checking a booking.\n\nThe forest deserves more than an overnight stop arranged around a permit. Birdwatching and guided nature walks offer another way to appreciate the habitat, while community-led visits can introduce local livelihoods when the hosts genuinely welcome visitors. Choose experiences whose organizers explain who leads the visit and where the income goes. Our planning recommendation is to arrive before trekking day, keep the following morning flexible, and select any additional activity after considering how demanding the trek has been.",
-      "getting_there": "Confirm the sector named on your permit before arranging a road transfer or domestic flight. Ask the lodge to specify the correct arrival airstrip, final road approach and transfer arrangement; an airport-to-Bwindi quote without a sector is not sufficiently precise. Overland itineraries can combine the forest with western Uganda, but use a dedicated transfer day rather than assuming that a map's driving estimate leaves time for an afternoon activity.",
-      "best_time": "UWA identifies June–August and December–February as generally favorable drier periods for primate tracking. This remains rainforest: rain, slippery ground and variable walking conditions are possible in every month. Prioritize permit availability and a workable sector-based itinerary over promises of a completely dry trek.",
-      "practical_info": "UWA describes standard treks as variable in duration, with one hour observing the gorillas once located. Discuss walking ability and support needs before booking, follow the ranger briefing, and carry the equipment your operator specifies. A practical sequence is arrival and briefing preparation, trekking the next day, then a flexible forest or community day. Compare stays by sector, transfer time, meals and included transport—not by the park name alone.",
+      "detail_intro": "Bwindi Impenetrable National Park protects a mountain rainforest in southwestern Uganda that is home to roughly half the world's remaining mountain gorillas. The forest spans 331 km² across steep ridges and valleys in Kanungu and Kisoro districts, and its four gorilla trekking sectors—Buhoma, Ruhija, Rushaga and Nkuringo—are separate starting points, not interchangeable entrances. A successful visit hinges on matching your permit sector to your accommodation and transfer plan: a lodge convenient for one sector can be hours from another. For travelers who value wildlife and time outdoors, the strongest stay combines the trek with space to appreciate the forest habitat and the communities connected to it.",
+      "full_description": "The principal experience is a ranger-led encounter with habituated mountain gorillas. Uganda Wildlife Authority operates standard tracking (one hour with the gorillas once located) and a longer habituation experience (four hours) in designated sectors; these are distinct products with different permits and booking routes. Gorilla permits are issued per person, per sector, per date and are non-transferable; UWA's current foreign non-resident fee is USD 800 (subject to change—confirm at booking). Minimum age is 15 per UWA's July 2024 guidelines.\n\nBeyond gorilla tracking, the forest supports over 350 bird species, including 23 Albertine Rift endemics, making it a significant birding destination. Guided nature walks on maintained trails offer a different perspective on the habitat. Community-led visits in Buhoma, Ruhija and other sectors can introduce local livelihoods when hosts genuinely welcome visitors; choose organizers who explain who leads the visit and where the income goes.\n\nOur planning recommendation: arrive the day before your trek, keep the trekking morning flexible, and schedule any additional activity after assessing how demanding the walk has been. Sector choice should drive your accommodation and transfer decisions, not the reverse.",
+      "getting_there": "Confirm the sector on your permit before arranging any transfer. Road travel from Kampala or Entebbe takes 8–10 hours depending on the sector; the final approach is on unpaved roads that can be slow after rain. Domestic flights operate to Kihihi airstrip (for Buhoma and Ruhija) and Kisoro airstrip (for Rushaga and Nkuringo); flight time from Entebbe is approximately 1 hour 15 minutes. Ask your lodge to specify the correct airstrip and final road transfer—an airport-to-Bwindi quote without a sector is not sufficiently precise. Overland itineraries can combine Bwindi with Queen Elizabeth National Park or the Rwenzori region, but allocate a dedicated transfer day rather than assuming map estimates leave time for an afternoon activity.",
+      "best_time": "UWA identifies June–August and December–February as generally drier windows for primate tracking. Bwindi is a tropical rainforest: rain, slippery ground and variable walking conditions are possible in every month. Permit availability, not a promised dry month, should drive date selection. The March–May and September–November rainy seasons bring heavier precipitation but can offer greater permit availability.",
+      "practical_info": "Standard treks vary in duration (typically 2–8 hours walking plus one hour with the gorillas). Discuss walking ability, altitude tolerance and support needs (porters, sedan chairs) with your operator before booking; follow the pre-trek briefing at the sector headquarters. Carry the equipment your operator specifies: sturdy boots, gaiters, rain jacket, gloves, water and snacks. A practical sequence is arrival and briefing preparation, trekking the next morning, then a flexible forest walk or community day. Compare stays by sector, transfer time, meals and included transport—not by the park name alone. Uganda entry requires a valid passport (six months beyond arrival), yellow fever vaccination certificate, and an e-visa (USD 50 single-entry tourist visa) or East Africa Tourist Visa (USD 100). Malaria risk is present throughout; consult a travel health professional.",
       "highlights": [
-        "Ranger-led mountain gorilla tracking",
-        "Forest birding and guided nature walks",
-        "Four distinct trekking sectors with different accommodation choices",
+        "Ranger-led mountain gorilla tracking (standard and habituation experiences)",
+        "Forest birding with 350+ species and 23 Albertine Rift endemics",
+        "Four distinct trekking sectors (Buhoma, Ruhija, Rushaga, Nkuringo) with sector-specific accommodation",
+        "Guided nature walks on maintained forest trails",
         "Community-led experiences where visitor participation is welcomed"
       ],
       "research_sources": [
@@ -391,8 +392,24 @@
           "url": "https://ugandawildlife.org/activities/gorilla-tracking/"
         },
         {
-          "label": "Uganda Wildlife Authority: birding and seasons",
-          "url": "https://ugandawildlife.org/animals/birds/"
+          "label": "Uganda Wildlife Authority: UWA rates and tariffs",
+          "url": "https://ugandawildlife.org/uwa-rates/"
+        },
+        {
+          "label": "UWA Guidelines for gorilla and chimpanzee tracking (July 2024)",
+          "url": "https://ugandawildlife.org/wp-content/uploads/2024/07/Guidelines-for-the-management-of-gorilla-and-chimpanzee-tracking-JULY-2024.pdf"
+        },
+        {
+          "label": "UNESCO World Heritage Centre: Bwindi Impenetrable National Park (List 682)",
+          "url": "https://whc.unesco.org/en/list/682/"
+        },
+        {
+          "label": "Wikipedia: Bwindi Impenetrable National Park (area, establishment, governance)",
+          "url": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park"
+        },
+        {
+          "label": "UK FCDO: Uganda travel advice (entry, health, safety)",
+          "url": "https://www.gov.uk/foreign-travel-advice/uganda"
         },
         {
           "label": "SafariBookings: individual traveler reviews",
@@ -401,7 +418,7 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11",
+      "last_researched": "2026-12-01",
       "traveler_feedback": "On SafariBookings, Amanda Holland's review dated 14 July 2026 describes the gorilla encounter as deeply rewarding while also noting steep terrain and dense vegetation. Annette's review dated 6 September 2026 likewise emphasizes the gorillas as the purpose of her visit. These are individual experiences, not a promise of an easy walk or particular sightings.",
       "nearby_stay_options": [
         {
