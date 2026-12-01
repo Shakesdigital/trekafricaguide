@@ -2,9 +2,12 @@
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import ListingCard from '../../components/ListingCard.astro';
-import { getSiteModel } from '../../lib/site-model.mjs';
+import { getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
 import { plainText } from '../../lib/content-html.mjs';
-const model = await getSiteModel();
+
+export const prerender = false;
+
+const model = await getRuntimeSiteModel();
 const hero = model.pageSections.find((section) => section.page_key === 'activities' && section.section_key === 'hero');
 ---
 <SiteLayout model={model} title="Activities">

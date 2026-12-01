@@ -9,17 +9,21 @@ import ListingCard from '../../components/ListingCard.astro';
 import BookingOffers from '../../components/BookingOffers.astro';
 import SidebarExtras from '../../components/SidebarExtras.astro';
 import { relatedSidebar } from '../../lib/related-sidebar.mjs';
-import { getSiteModel } from '../../lib/site-model.mjs';
+import { getRecordBySlug, getRuntimeSiteModel } from '../../lib/ssr-content.mjs';
 import { normalizeList } from '../../lib/images.mjs';
 import { photoContext } from '../../lib/photo-defaults.mjs';
 
-export async function getStaticPaths() {
-  const model = await getSiteModel();
-  return model.accommodations.map((accommodation) => ({ params: { slug: accommodation.slug }, props: { accommodation } }));
+export const prerender = false;
+
+const { slug } = Astro.params;
+
+const model = await getRuntimeSiteModel();
+const accommodation = await getRecordBySlug('accommodations', slug);
+
+if (!accommodation) {
+  return Astro.redirect('/404');
 }
 
-const model = await getSiteModel();
-const { accommodation } = Astro.props;
 const sidebar = relatedSidebar(model, accommodation, 'accommodation');
 ---
 <SiteLayout model={model} title={accommodation.name} description={accommodation.listing_summary || accommodation.detail_intro}>
