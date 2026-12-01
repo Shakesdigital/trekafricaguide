@@ -846,6 +846,20 @@
         "summary": "17 November 2026 scheduled 4-hour audit: exact GetYourGuide product page read in a browser session. Page title Dakar: Saloum Islands Full-Day Tour with Lunch and Drinks, 5.0 from 1 review, Activity provider Travel with ziggy, Product ID 1243074, Duration 10 hours, meeting point Monument de la Renaissance Africaine, Dakar, from EUR 165 per person, free cancellation up to 24 hours.",
         "limits": "Limited review evidence (1 review). No live availability, price at a chosen date, checkout or attribution verified."
       }
+    },
+    "erg-chebbi-merzouga-camel-trek": {
+      "url": "https://www.getyourguide.com/s/?q=Merzouga+overnight+camel+trek",
+      "provider": "getyourguide",
+      "title": "Merzouga overnight camel trek search",
+      "notes": "Search URL for Merzouga-based overnight camel trek products. Exact product URL to be verified. Leading product: \"Merzouga Overnight in a Luxury Camp with Dinner & Camel Trek 1 - 2 days\" 4.9/5 (386 reviews), from €65, pickup available.",
+      "checked_at": "2026-12-01",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/s/?q=Merzouga",
+        "summary": "Search results show multiple Merzouga-based overnight camel trek products. Leading product displays 4.9/5 from 386 reviews, from €65, with pickup available. Exact product URL not yet verified; search URL used as interim.",
+        "verification_2026_12_01": "GetYourGuide search for 'Merzouga' returned 500+ results including Merzouga-based overnight camel trek products. Exact product detail page not yet verified via browser click-through."
+      },
+      "status": "hold",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim. Need browser click-through to confirm exact product detail landing and Stay22 wrapper stability."
     }
   },
   "attractions": {
