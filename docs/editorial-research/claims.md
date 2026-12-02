@@ -71,3 +71,8 @@ All 12 zero-photo travel insight pages now have 7-10 licensed Wikimedia Commons 
 - All stock-serviceable categories (local_destinations, attractions, activities, travel_articles) have every page at or above 7–12 target.
 - accommodations: 25 pages below 10–15 target, all blocked on exact-property photography requiring owner-supplied images.
 - No stock-serviceable pages below target. Nothing to publish.
+
+## Image publish rotation run — 2026-12-02 (EAT) — accommodations
+- Selected `camp-okavango` (Camp Okavango), the first accommodation below target with zero gallery images.
+- Wikimedia Commons searches for Camp Okavango / Okavango Camp returned contextual Okavango-area imagery but no verified exact-property photographs. No stock substitute or OTA image was used.
+- No image was published. Owner-supplied Camp Okavango originals or direct operator permission are required for the 10–15 image gallery target.
