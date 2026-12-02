@@ -87,3 +87,8 @@ All 12 zero-photo travel insight pages now have 7-10 licensed Wikimedia Commons 
 - Wikimedia Commons searches for “Desert Luxury Camp Morocco”, “Desert Luxury Camp” and “Sossusvlei luxury camp Namibia” returned no verified exact-property photograph. PDF/book results and unrelated desert-camp imagery were excluded.
 - Pexels search for “Desert Luxury Camp Morocco” returned generic Moroccan desert-camp context, not the named operator’s Erg Chebbi/Erg Chigaga property. Pexels results were not used because accommodation galleries require exact-property photography; the operator site does not state a reusable image licence.
 - No AI image was generated because a synthetic frame cannot substitute for an exact named-property photograph. No image was published; owner-supplied originals or direct operator permission are required. CMS status: queued; no direct CMS write was attempted.
+
+## Manual image sourcing test run — 2026-12-02T13:54:12Z
+- Opened the live site and checked the five rotation indexes: `/countries/`, `/attractions/`, `/activities/`, `/accommodations/` and `/travel-insights/` all returned HTTP 200.
+- The current ledger shows every stock-serviceable page in local destinations, attractions, activities and travel insights at target. The zero-image accommodation pages have already received exact-property rights reviews; no new unprocessed page was eligible without owner-supplied or directly permitted property photography.
+- No image or website asset was changed. CMS status: queued. Rotation remains `local_destinations` for the next run.
