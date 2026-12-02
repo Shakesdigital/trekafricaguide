@@ -81,3 +81,9 @@ All 12 zero-photo travel insight pages now have 7-10 licensed Wikimedia Commons 
 - Selected `camp-okavango` (Camp Okavango), the first accommodation below target with zero gallery images.
 - Wikimedia Commons searches for Camp Okavango / Okavango Camp returned contextual Okavango-area imagery but no verified exact-property photographs. No stock substitute or OTA image was used.
 - No image was published. Owner-supplied Camp Okavango originals or direct operator permission are required for the 10–15 image gallery target.
+
+## Automated image sourcing run — 2026-12-02T16:43:54+03:00 — Desert Luxury Camp
+- Rotation passed through local destinations, attractions, activities and travel insights; every page in those stock-serviceable categories is already at its 7–12 image target. The next unprocessed accommodation shortfall was `desert-luxury-camp`, with zero dedicated exact-property images.
+- Wikimedia Commons searches for “Desert Luxury Camp Morocco”, “Desert Luxury Camp” and “Sossusvlei luxury camp Namibia” returned no verified exact-property photograph. PDF/book results and unrelated desert-camp imagery were excluded.
+- Pexels search for “Desert Luxury Camp Morocco” returned generic Moroccan desert-camp context, not the named operator’s Erg Chebbi/Erg Chigaga property. Pexels results were not used because accommodation galleries require exact-property photography; the operator site does not state a reusable image licence.
+- No AI image was generated because a synthetic frame cannot substitute for an exact named-property photograph. No image was published; owner-supplied originals or direct operator permission are required. CMS status: queued; no direct CMS write was attempted.
