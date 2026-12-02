@@ -2113,5 +2113,62 @@
       "https://upload.wikimedia.org/wikipedia/commons/1/1a/Train_station_Windhoek_%282018%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/4/44/Vue_a%C3%A9rienne_des_environs_de_Windhoek_%287%29.jpg"
     ]
+  },
+  {
+    "slug": "maasai-mara",
+    "country_slug": "kenya",
+    "name": "Maasai Mara",
+    "category": "Wildlife destination",
+    "hero_title": "Maasai Mara: plan around the reserve and its neighbouring conservancies",
+    "listing_summary": "A wide savannah landscape in Narok County, where the National Reserve and surrounding community conservancies have distinct management and visitor arrangements.",
+    "overview": "The Maasai Mara National Reserve sits within the larger Greater Maasai Mara Ecosystem in south-western Kenya. The reserve is the northern section of the transboundary Mara-Serengeti ecosystem, while the wider landscape also includes community conservancies and non-protected land. That distinction matters when choosing a camp: a stay in the reserve, the Mara Triangle or a neighbouring conservancy can mean different access arrangements and activities.\n\nNarok County Government manages the reserve. The Mara Triangle is managed by the Mara Conservancy on the county's behalf, while the wider ecosystem is coordinated with the Maasai Mara Wildlife Conservancies Association and other public partners. The region is not one uniform safari area, so choose where you want to spend most of your time before settling on accommodation or transfers.\n\nWildlife movement connects the Mara with Tanzania's Serengeti, and the area is known for its grasslands, river systems and seasonal movement of large herbivores. The movement is natural and variable: a particular crossing or sighting cannot be promised for a fixed date or location. A useful itinerary leaves room for the landscape beyond a single migration headline.",
+    "highlights": [
+      "The National Reserve and the surrounding conservancies form different parts of the wider Greater Maasai Mara Ecosystem",
+      "The Mara Triangle is a separately managed sector of the National Reserve",
+      "The Mara-Serengeti ecosystem links wildlife movement across the Kenya-Tanzania border",
+      "The Sand, Talek and Mara rivers shape the reserve's grassland and riverine landscape"
+    ],
+    "access_summary": "The Greater Maasai Mara Ecosystem is a broad area with road and air access networks rather than a single arrival point. Let the location of your camp determine the transfer plan, entrance arrangements and any onward flight or drive. Ask the property or tour operator which management area it is in, which gate or airstrip serves it, and how long the transfer is expected to take on your dates. Confirm current road conditions and entry requirements directly with the responsible authority; do not assume one ticket or set of arrangements covers the reserve and every neighbouring conservancy.",
+    "best_time": "The Narok County ecosystem plan describes long rains generally in April and May and shorter rains in November and December, while noting that rainfall varies across the landscape and between years. Seasonal wildlife movements also vary. If your dates are tied to a particular part of the migration, discuss current conditions and the likely route with your operator, and keep expectations flexible. The Mara remains a broad wildlife landscape beyond any one migration window.",
+    "planning_tips": "First decide whether you want to stay in the National Reserve, the Mara Triangle or a community conservancy around it. Ask the lodge or operator to identify the management area, explain which activities are included, and confirm the applicable tickets, transfers and current rules before paying. Do not assume that arrangements in one area apply everywhere.\n\nAllow enough time for the transfer to your chosen base and for game drives within that area; the region's scale makes a one-night stop a different experience from a multi-night stay. For a balloon flight, check the operator's launch point, weather policy and what the price includes on your dates. The linked attraction, activity and stay records give starting points for comparing the existing catalogue. Confirm all current details with the responsible authority and booking provider before travel.",
+    "attraction_slugs": [
+      "maasai-mara"
+    ],
+    "activity_slugs": [
+      "maasai-mara-balloon-safari"
+    ],
+    "accommodation_slugs": [
+      "governors-camp"
+    ],
+    "travel_insight_slugs": [],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 29,
+    "status": "draft",
+    "last_researched": "2026-12-02",
+    "research_sources": [
+      {
+        "label": "UNESCO World Heritage Centre, State Party Tentative List: Maasai Mara Game Reserve - reserve size, management sectors, Greater Mara landscape and rainfall caveat; checked 2 December 2026",
+        "url": "https://whc.unesco.org/en/tentativelists/6679/",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Narok County Government, Service Charter - county Tourism and Wildlife Department mandate to manage the reserve; checked 2 December 2026",
+        "url": "https://narok.go.ke/wp-content/uploads/2025/02/SERVICE-CHARTER-POSTER-29.7-BY-63CM.pdf",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "County Government of Narok and partner agencies, Greater Maasai Mara Ecosystem Management Plan 2023-2032 - reserve, conservancies and non-protected area as distinct components; road and air access network; checked 2 December 2026",
+        "url": "https://narok.go.ke/wp-content/uploads/2023/04/GMME-Management-Plan-200320238_compressed.pdf",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Trek Africa Guide Kenya catalogue - published Maasai Mara attraction, balloon activity and Governors Camp accommodation record used for internal relationships; checked 2 December 2026",
+        "url": "https://trekafricaguide.com/countries/kenya/",
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "draft_notes": "Research-complete draft, intentionally excluded from publication until a relevant, rights-cleared destination image and gallery are sourced. No booking/affiliate link has been added. Existing same-country attraction, activity and accommodation records are linked; no unverified travel insight is linked. Prices, current gate rules, ticket categories, air services, transfer times and access conditions are deliberately omitted and must be checked with the responsible authority or provider for the travel dates."
   }
 ]
