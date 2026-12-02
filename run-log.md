@@ -1,3 +1,11 @@
+## 2026-12-02 11:00 UTC scheduled image run — Mount Nelson, A Belmond Hotel
+
+- Page: https://trekafricaguide.com/accommodations/mount-nelson-a-belmond-hotel/
+- CMS record: 61; status: queued package (admin authentication redirected to a page reporting missing Supabase configuration).
+- Images: 12 exact-property images total; six newly added from Wikimedia Commons, all with creator, source page and licence metadata. No AI-generated images.
+- Source ledger: `docs/editorial-research/2026-12-02-mount-nelson-image-enrichment.md`.
+- Next category: accommodations.
+- Production deploy: not attempted because the CMS was unavailable.
 
 ## 2026-11-20 18:45 UTC scheduled run — Activities: Djanet and Tassili n'Ajjer rock-art expedition
 - Gap: live /attractions/djanet-and-tassili/ (HTTP 200, 20 Nov 2026) describes Tassili n'Ajjer UNESCO rock-art landscape and lists a GetYourGuide booking option (Cozy Vibes Travel Algeria, 4-day desert adventure) but renders zero Related activities. The attraction page frames the region as an expedition-style journey requiring specialist preparation.
