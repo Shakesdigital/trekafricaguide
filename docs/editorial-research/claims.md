@@ -92,3 +92,9 @@ All 12 zero-photo travel insight pages now have 7-10 licensed Wikimedia Commons 
 - Opened the live site and checked the five rotation indexes: `/countries/`, `/attractions/`, `/activities/`, `/accommodations/` and `/travel-insights/` all returned HTTP 200.
 - The current ledger shows every stock-serviceable page in local destinations, attractions, activities and travel insights at target. The zero-image accommodation pages have already received exact-property rights reviews; no new unprocessed page was eligible without owner-supplied or directly permitted property photography.
 - No image or website asset was changed. CMS status: queued. Rotation remains `local_destinations` for the next run.
+
+## Scheduled image sourcing run — 2026-12-02T15:00:00Z
+- Rechecked the live indexes for countries, attractions, activities, accommodations and travel insights; each returned HTTP 200. The local rotation ledger remains `local_destinations`.
+- Local photo-library counts show every page in `local_destinations`, `attractions`, `activities` and `travel_articles` at or above the 7–12 target. Accommodation pages below the 10–15 target are all already covered by prior exact-property rights reviews; no new page could be processed without repeating a completed review.
+- No new image source was accepted. Commons exact-property searches remain empty or unrelated; Pexels, Unsplash and Pixabay returned generic Cabo Verde/resort context or unrelated hotel imagery, not licensed photographs of a named accommodation. No AI image was generated because synthetic property imagery is not an acceptable substitute.
+- CMS status: queued. The admin route still requires authentication and reports missing Supabase configuration. No image files changed; the next rotation category remains `local_destinations` after the completed cycle.
