@@ -1,5 +1,32 @@
 # Claims & Content Gaps
 
+## Image sourcing run — 2026-12-02 (EAT) — Kruger Shalati
+- Live page `https://trekafricaguide.com/accommodations/kruger-shalati/` has one dedicated exact-property image and no verified additional property set.
+- Wikimedia Commons supplied no additional exact-property file beyond the existing Dietmar Rabich hotel-train photograph (CC BY-SA 4.0). Pexels, Unsplash and Commons Skukuza/Kruger results were contextual wildlife, park or camp imagery and were excluded from the accommodation gallery.
+- No image was published. Owner-supplied originals or written operator permission are required for rooms, pools, dining and grounds; direct CMS publication was unavailable because the admin route reports missing Supabase configuration.
+
+## Image publish rotation run — 2026-12-01 (EAT)
+- All stock-serviceable categories (local_destinations, attractions, activities, travel_articles) have every page at or above 7–12 target.
+- accommodations: 25 pages below 10–15 target, all blocked on exact-property photography requiring owner-supplied images.
+- No stock-serviceable pages below target. Nothing to publish.
+
+## Image publish rotation run — 2026-11-30 (EAT) — third run
+- All stock-serviceable categories (local_destinations, attractions, activities, travel_articles) have every page at or above 7–12 target.
+- accommodations: 12 zero-photo pages blocked on exact-property photography; 18 additional pages at 1–9 images (10–15 target) also require owner-supplied exact-property photography.
+- No stock-serviceable pages below target. Nothing to publish.
+
+## Image publish rotation run — 2026-11-30 (EAT) — second run
+- Completed full rotation cycle: all stock-serviceable categories (local_destinations, attractions, activities, travel_articles) have every page at or above 7–12 target.
+- accommodations: 12 zero-photo pages blocked on exact-property photography; 18 additional pages at 1–9 images (10–15 target) also require owner-supplied exact-property photography.
+- No stock-serviceable pages below target. Nothing to publish.
+
+## Image publish rotation run — 2026-11-30 (EAT)
+- local_destinations: all 11 pages at 7 images (7-12 target) — nothing below target.
+- attractions: all 30 pages at 7+ images — nothing below target.
+- activities: all 18 pages at 7+ images — nothing below target.
+- travel_articles: all 12 pages at 7+ images — nothing below target.
+- accommodations: 12 zero-photo pages blocked on exact-property photography (listed below, unchanged); all remaining pages at 1-9 images (10-15 target) but require owner-supplied exact-property photography.
+
 ## Image publish rotation run — 2026-11-27 (EAT)
 - local_destinations: all 11 pages at 7 images (7-12 target) — nothing below target.
 - attractions: all 30 pages at 7+ images — nothing below target.
@@ -35,3 +62,7 @@ See `docs/image-coverage-audit-2026-11-25.md` for the full list of pages below t
 ## Travel Insights — All Complete (2026-11-25)
 
 All 12 zero-photo travel insight pages now have 7-10 licensed Wikimedia Commons images each (89 images total). No outstanding gaps in this category.
+## Image publish rotation run — 2026-12-02 (EAT)
+- All stock-serviceable categories (local_destinations, attractions, activities, travel_articles) have every page at or above 7–12 target.
+- accommodations: 25 pages below 10–15 target, all blocked on exact-property photography requiring owner-supplied images.
+- No stock-serviceable pages below target. Nothing to publish.
