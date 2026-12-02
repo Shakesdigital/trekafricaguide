@@ -1,7 +1,7 @@
 // Curated source. Run node scripts/sync-photo-library.mjs after editing.
 // Curated free photography; source and licence metadata travel with each image.
 export const photoLibrary = {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-12-02",
   "images": {
     "/images/editorial/marrakech-destination/jemaa-el-fna-market-day.jpg": {
       "kind": "photograph", "slug": "jemaa-el-fna-market-day", "local_path": "/images/editorial/marrakech-destination/jemaa-el-fna-market-day.jpg",
@@ -4797,6 +4797,108 @@ export const photoLibrary = {
       "checked_date": "2026-10-13",
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply.",
       "checked_at": "2026-10-13"
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Entrance_to_Mount_Nelson_Hotel%2C_Cape_Town.jpg/1280px-Entrance_to_Mount_Nelson_Hotel%2C_Cape_Town.jpg": {
+      "title": "File:Entrance to Mount Nelson Hotel, Cape Town.jpg",
+      "description": "Entrance to the Mount Nelson hotel, Cape Town, South Africa.",
+      "creator": "Pavel Špindler",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Mount_Nelson_Hotel,_Cape_Town.jpg",
+      "date": null,
+      "property": true,
+      "exact_subject": true,
+      "exact_subject_evidence": "Wikimedia Commons file title and description identify the Mount Nelson Hotel entrance in Cape Town.",
+      "alt": "Entrance to Mount Nelson, A Belmond Hotel in Cape Town",
+      "subject": "Mount Nelson, A Belmond Hotel",
+      "kind": "photograph",
+      "checked_at": "2026-12-02",
+      "changes": "Wikimedia Commons thumbnail used; no local edits."
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/AHI_Treasures_of_Southern_Africa_C_059_%28556308917%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_059_%28556308917%29.jpg": {
+      "title": "File:AHI Treasures of Southern Africa C 059 (556308917).jpg",
+      "description": "Lawn and porch tables outside the Mount Nelson hotel, Cape Town, South Africa.",
+      "creator": "Joe Ross",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_C_059_(556308917).jpg",
+      "date": null,
+      "property": true,
+      "exact_subject": true,
+      "exact_subject_evidence": "Commons description identifies the lawn and porch tables outside the Mount Nelson hotel in Cape Town.",
+      "alt": "Lawn and porch tables outside Mount Nelson, A Belmond Hotel",
+      "subject": "Mount Nelson, A Belmond Hotel",
+      "kind": "photograph",
+      "checked_at": "2026-12-02",
+      "changes": "Wikimedia Commons thumbnail used; no local edits."
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AHI_Treasures_of_Southern_Africa_C_061_%28556014118%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_061_%28556014118%29.jpg": {
+      "title": "File:AHI Treasures of Southern Africa C 061 (556014118).jpg",
+      "description": "Looking toward the sun room and the back of the Mount Nelson hotel, Cape Town, South Africa.",
+      "creator": "Joe Ross",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_C_061_(556014118).jpg",
+      "date": null,
+      "property": true,
+      "exact_subject": true,
+      "exact_subject_evidence": "Commons description identifies the sun room and rear of the Mount Nelson hotel in Cape Town.",
+      "alt": "Sun room and rear of Mount Nelson, A Belmond Hotel",
+      "subject": "Mount Nelson, A Belmond Hotel",
+      "kind": "photograph",
+      "checked_at": "2026-12-02",
+      "changes": "Wikimedia Commons thumbnail used; no local edits."
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/AHI_Treasures_of_Southern_Africa_C_065_%28556014918%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_065_%28556014918%29.jpg": {
+      "title": "File:AHI Treasures of Southern Africa C 065 (556014918).jpg",
+      "description": "Sun room, Mount Nelson hotel, Cape Town.",
+      "creator": "Joe Ross",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_C_065_(556014918).jpg",
+      "date": null,
+      "property": true,
+      "exact_subject": true,
+      "exact_subject_evidence": "Commons description names the sun room at the Mount Nelson hotel in Cape Town.",
+      "alt": "Sun room at Mount Nelson, A Belmond Hotel",
+      "subject": "Mount Nelson, A Belmond Hotel",
+      "kind": "photograph",
+      "checked_at": "2026-12-02",
+      "changes": "Wikimedia Commons thumbnail used; no local edits."
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/AHI_Treasures_of_Southern_Africa_C_067_%28556015420%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_067_%28556015420%29.jpg": {
+      "title": "File:AHI Treasures of Southern Africa C 067 (556015420).jpg",
+      "description": "View from tea room to deck area at Mount Nelson hotel, Cape Town.",
+      "creator": "Joe Ross",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_C_067_(556015420).jpg",
+      "date": null,
+      "property": true,
+      "exact_subject": true,
+      "exact_subject_evidence": "Commons description identifies the tea room and deck area at the Mount Nelson hotel in Cape Town.",
+      "alt": "Tea room and deck at Mount Nelson, A Belmond Hotel",
+      "subject": "Mount Nelson, A Belmond Hotel",
+      "kind": "photograph",
+      "checked_at": "2026-12-02",
+      "changes": "Wikimedia Commons thumbnail used; no local edits."
+    },
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AHI_Treasures_of_Southern_Africa_C_069_%28556015856%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_069_%28556015856%29.jpg": {
+      "title": "File:AHI Treasures of Southern Africa C 069 (556015856).jpg",
+      "description": "Tea area at Mount Nelson hotel, Cape Town.",
+      "creator": "Joe Ross",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_C_069_(556015856).jpg",
+      "date": null,
+      "property": true,
+      "exact_subject": true,
+      "exact_subject_evidence": "Commons description identifies the tea area at the Mount Nelson hotel in Cape Town.",
+      "alt": "Tea area at Mount Nelson, A Belmond Hotel",
+      "subject": "Mount Nelson, A Belmond Hotel",
+      "kind": "photograph",
+      "checked_at": "2026-12-02",
+      "changes": "Wikimedia Commons thumbnail used; no local edits."
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Victoria_Falls_Hotel.jpg/1280px-The_Victoria_Falls_Hotel.jpg": {
       "title": "File:The Victoria Falls Hotel.jpg",
@@ -15944,7 +16046,13 @@ export const photoLibrary = {
           "https://upload.wikimedia.org/wikipedia/commons/d/d2/Mount_Nelson_Hotel_%283464448937%29.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/7/74/Mount_Nelson_Hotel_%283464450061%29.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mount_Nelson_Hotel_-_Cape_Town_%286191762891%29.jpg/1280px-Mount_Nelson_Hotel_-_Cape_Town_%286191762891%29.jpg",
-          "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mount_Nelson_Hotel_-_Cape_Town_%286191763563%29.jpg/1280px-Mount_Nelson_Hotel_-_Cape_Town_%286191763563%29.jpg"
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Mount_Nelson_Hotel_-_Cape_Town_%286191763563%29.jpg/1280px-Mount_Nelson_Hotel_-_Cape_Town_%286191763563%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Entrance_to_Mount_Nelson_Hotel%2C_Cape_Town.jpg/1280px-Entrance_to_Mount_Nelson_Hotel%2C_Cape_Town.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/AHI_Treasures_of_Southern_Africa_C_059_%28556308917%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_059_%28556308917%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AHI_Treasures_of_Southern_Africa_C_061_%28556014118%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_061_%28556014118%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/AHI_Treasures_of_Southern_Africa_C_065_%28556014918%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_065_%28556014918%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/AHI_Treasures_of_Southern_Africa_C_067_%28556015420%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_067_%28556015420%29.jpg",
+          "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AHI_Treasures_of_Southern_Africa_C_069_%28556015856%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_069_%28556015856%29.jpg"
         ]
       },
       "ol-tukai-lodge-amboseli": {

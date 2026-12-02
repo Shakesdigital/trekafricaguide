@@ -10,6 +10,11 @@
 - accommodations: 25 pages below 10–15 target, all blocked on exact-property photography requiring owner-supplied images.
 - No stock-serviceable pages below target. Nothing to publish.
 
+## Automated image sourcing run — 2026-12-02 (UTC)
+- Selected `/accommodations/mount-nelson-a-belmond-hotel/`, the first below-target accommodation without a prior image-enrichment run entry; the live page had six exact-property images.
+- Added six exact-property Wikimedia Commons sources, taking the assembled gallery to 12 images (within the 10–15 accommodation target). Attribution metadata is recorded in the photo library and the dedicated research ledger.
+- CMS remained unavailable: admin redirected to authentication and reported missing Supabase configuration. Package status is queued; no CMS write or production deploy was made.
+
 ## Image publish rotation run — 2026-11-30 (EAT) — third run
 - All stock-serviceable categories (local_destinations, attractions, activities, travel_articles) have every page at or above 7–12 target.
 - accommodations: 12 zero-photo pages blocked on exact-property photography; 18 additional pages at 1–9 images (10–15 target) also require owner-supplied exact-property photography.
