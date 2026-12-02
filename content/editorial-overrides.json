@@ -6043,6 +6043,62 @@
         }
       ],
       "meta_description": "Spend a night in a desert camp among the Erg Chebbi dunes with a camel trek at sunset and sunrise. Confirm the camp standard, transfer from Merzouga, inclusions and cancellation terms before booking."
+    },
+    {
+      "slug": "chobe-river-cruise",
+      "attraction_id": "repo:attractions:chobe-national-park",
+      "name": "Chobe River cruise",
+      "location_name": "Chobe National Park, Kasane, Botswana",
+      "listing_summary": "A boat cruise on the Chobe River along the northern boundary of Chobe National Park. The riverfront draws one of Africa's largest dry-season elephant concentrations, plus hippos, crocodiles, buffalo and 460+ bird species. Morning and afternoon departures from Kasane; confirm current fees, schedule and operator terms before booking.",
+      "detail_intro": "A boat cruise on the Chobe River along the northern boundary of Chobe National Park. The riverfront draws one of Africa's largest dry-season elephant concentrations, plus hippos, crocodiles, buffalo and 460+ bird species. Morning and afternoon departures from Kasane; confirm current fees, schedule and operator terms before booking.",
+      "full_description": "<p>The Chobe River, rising in the Angolan highlands and flowing along the northern edge of Chobe National Park, is the lifeline that shapes every visit. During the dry winter months (May–October), hundreds of elephants and Cape buffalo converge on the riverfront to drink, bathe and play — a spectacle that has made Chobe famous. River cruises provide a different vantage point from game drives: you view wildlife from the water at close range, often within metres of hippo pods, basking Nile crocodiles, and elephant herds crossing the channel.</p><h3>What the cruise involves</h3><p>Operators based in Kasane typically offer morning and afternoon departures. The morning cruise often coincides with hippos returning to the water after night grazing and can offer better light for photography. The afternoon cruise may show more animals coming to drink as the day warms. Duration varies from two to three hours depending on the route, wildlife distribution and water conditions. A professional guide accompanies each cruise, providing identification and ecological context. The boats are open-sided with a canopy; seating is bench-style and shared with other visitors. The cruise is not a private charter unless arranged separately at additional cost.</p><p>The Chobe Riverfront (Serondella) sector, accessed from Kasane, is the most visited and offers the most reliable dry-season wildlife viewing. Cruises here follow the river along the park boundary, with Botswana on one side and Namibia's Caprivi Strip on the other.</p><h3>Seasonality, weather and operation</h3><p>The cruise runs year-round, but the dry season (May–October) concentrates wildlife along the riverfront — peak elephant and buffalo viewing, optimal cruise conditions, and best access. June–August brings cold mornings and evenings; September–October is hotter but wildlife viewing remains excellent. The green season (November–April) disperses herds inland, transforms the landscape, and brings exceptional birding with migrant species, but riverfront game viewing is less predictable and afternoon thunderstorms are common. Heavy rain or strong winds can lead to cancellation or a shortened route. Treat seasonal guidance as a starting point and reconfirm current conditions with your operator before travel.</p><h3>Who it suits</h3><p>This suits travellers who want a relaxed, water-based wildlife experience to complement game drives. It is accessible to a wide range of fitness levels because there is no walking required beyond boarding. It is less suitable for anyone who needs a private boat, expects a guaranteed wildlife checklist, or has difficulty boarding a low craft from a simple jetty. Discuss mobility needs with your operator before booking.</p><h3>Pack carefully and respect the place</h3><ul><li>Sun hat, high-factor sunscreen, light long sleeves and water in a small bag.</li><li>Binoculars and a camera with a strap; a dry pouch for phone and essential documents is advisable.</li><li>A light rain layer and warm layer for cold mornings (June–August).</li><li>Any personal medication.</li></ul><p>Follow the guide's instructions at all times. Keep hands and objects inside the boat, do not reach for animals or plants, and do not stand while the boat is moving. Ask before photographing the guide or other passengers. The river is a working conservation area, not a staged encounter; the animals are wild and the guide's decisions on approach distance are final.</p><p>For the wider park context, see our <a href=\"/attractions/chobe-national-park\">Chobe National Park guide</a>. For a savannah game drive complement, the park guide describes Riverfront game drives via the Sedudu gate; for a contrasting wilderness experience, it covers the Savuté and Linyanti sectors which require fly-in access.</p>",
+      "highlights": [
+        "Boat cruise on the Chobe River along the park's northern boundary",
+        "Dry-season elephant concentrations — hundreds at the riverfront",
+        "Close-range viewing of hippos, Nile crocodiles, buffalo and 460+ bird species",
+        "Morning and afternoon departures from Kasane, typically 2–3 hours",
+        "Complements Riverfront game drives; different perspective from the water"
+      ],
+      "best_time": "<p>The river cruise operates year-round. Botswana Tourism Organisation and operators note the dry season (May–October) as generally favourable for river cruises, when wildlife concentrates near the Chobe River and afternoon thunderstorms are less frequent. June–August brings cold mornings and evenings; September–October is hotter but wildlife viewing remains excellent. The green season (November–April) brings migrant birds and lush scenery, but herds disperse inland and riverfront viewing is less predictable. Morning departures often offer calmer water and better light; afternoon departures may show more animals coming to drink. Treat seasonal guidance as a starting point and reconfirm current conditions, schedule and any weather-dependent cancellations with your operator for your exact travel dates.</p>",
+      "practical_info": "<p>River cruises are operated by lodges and independent operators based in Kasane. Departures are typically morning and afternoon; duration 2–3 hours. Fees vary by operator and residency category and are subject to change — confirm current rates at booking. The cruise fee is separate from the Chobe National Park entry fee, which is set by the Department of Wildlife and National Parks (DWNP) and varies by citizenship category (citizens, residents, non-residents) and vehicle — confirm current rates at booking or on the DWNP website. A valid passport (6 months beyond arrival, 3 blank pages) is required; most nationalities may visit for up to 90 days without a visa. Yellow fever vaccination certificate is required if arriving from a transmission-risk country. Children under 18 must carry an original or certified copy of their full birth certificate. Malaria prophylaxis is recommended — Chobe is a malaria area. Carry water, sun protection, rain layer, warm layer for cold mornings, and binoculars. The boat is open-sided with a canopy; seating is bench-style and shared with other visitors. Mobility needs should be discussed with your operator before booking. We have not verified a current fixed-pricing third-party booking product for this activity, so no booking card is attached. Reconfirm fees, schedule, weather-dependent operation and any minimum passenger requirements with your operator before budgeting.</p>",
+      "hero_image_url": "",
+      "hero_image_alt": "No licensed activity-specific photograph available — zero-image honest publish",
+      "gallery": [],
+      "booking_url": "",
+      "source_url": "https://www.botswanatourism.co.bw/explore/chobe-national-park/",
+      "status": "published",
+      "published_at": "2026-12-02",
+      "featured": false,
+      "sort_order": 105,
+      "last_researched": "2026-12-02",
+      "research_sources": [
+        {
+          "label": "Botswana Tourism Organisation: Chobe National Park — established 1968, ~11,700 sq km, four ecosystems, Chobe River, wildlife, birding, river cruises; checked 2 December 2026",
+          "url": "https://www.botswanatourism.co.bw/explore/chobe-national-park/",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "Wikipedia: Chobe National Park — elephant population ~50,000, Kalahari elephants, four regions, road conditions, 460+ bird species, UNESCO tentative list Chobe Linyanti System; checked 2 December 2026",
+          "url": "https://en.wikipedia.org/wiki/Chobe_National_Park",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "UK FCDO: Botswana entry requirements — passport 6 months + 3 blank pages, visa-free 90 days, yellow fever if from risk country, birth certificates for under-18s, customs rules; checked 2 December 2026",
+          "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "Live Trek Africa Guide cluster — Botswana country page, Chobe Safari Lodge, Choose Botswana safari insight, Okavango Delta attraction/activity, Kasane destination; all HTTP 200 checked 2 December 2026",
+          "url": "https://trekafricaguide.com/countries/botswana/",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "Chobe Safari Lodge official experiences page — boat cruises marketed as 'Africa's best boat safari', game drives, Victoria Falls day trips; checked 2 December 2026",
+          "url": "https://www.chobesafarilodge.com/experiences",
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "meta_description": "A boat cruise on the Chobe River along Chobe National Park's northern boundary. Dry-season elephant concentrations, hippos, crocodiles, 460+ birds. Morning and afternoon departures from Kasane. Confirm fees and schedule with your operator."
     }
   ],
   "travel_articles": [
