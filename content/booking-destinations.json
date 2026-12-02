@@ -860,6 +860,20 @@
       },
       "status": "hold",
       "hold_reason": "Exact product URL not yet verified; search URL used as interim. Need browser click-through to confirm exact product detail landing and Stay22 wrapper stability."
+    },
+    "kilimanjaro-kibo-summit-trek": {
+      "url": "https://www.getyourguide.com/kilimanjaro-l32590/tanzania-kilimanjaro-climb-and-safari-adventure-t1119619/",
+      "provider": "getyourguide",
+      "title": "Tanzania: Kilimanjaro Climb and Safari Adventure",
+      "operator": "Kilieconomy Safari",
+      "status": "hold",
+      "hold_reason": "The verified replacement product is not approved as the exact Kibo Summit Trek listing. Its current GetYourGuide page describes a 10-hour climb and safari experience and does not specify a five-day itinerary, Marangu route, or Kibo summit objective. Keep the booking CTA suppressed until the exact approved product is verified.",
+      "notes": "This listing is not verified as a match for this guide and is not available as a booking option.",
+      "checked_at": "2026-12-02",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/kilimanjaro-l32590/tanzania-kilimanjaro-climb-and-safari-adventure-t1119619/",
+        "summary": "GetYourGuide identifies product 1119619 as 'Tanzania: Kilimanjaro Climb and Safari Adventure', with a duration of 10 hours. The available product page text does not specify a five-day itinerary, Marangu route, or summit objective. Checked 2 December 2026; not approved as the exact Kibo Summit Trek product."
+      }
     }
   },
   "attractions": {
