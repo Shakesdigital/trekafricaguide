@@ -864,14 +864,15 @@
     "kilimanjaro-kibo-summit-trek": {
       "url": "https://www.getyourguide.com/kilimanjaro-l32590/tanzania-kilimanjaro-climb-and-safari-adventure-t1119619/",
       "provider": "getyourguide",
-      "title": "5-Day Kilimanjaro Summit Trek via Marangu Route",
+      "title": "Tanzania: Kilimanjaro Climb and Safari Adventure",
       "operator": "Kilieconomy Safari",
-      "status": "active",
-      "notes": "This is the five-day Marangu Route summit option, not a flexible booking for every Kilimanjaro route. Confirm that the route, itinerary, inclusions and current terms suit your plans before booking.",
+      "status": "hold",
+      "hold_reason": "The verified replacement product is not approved as the exact Kibo Summit Trek listing. Its current GetYourGuide page describes a 10-hour climb and safari experience and does not specify a five-day itinerary, Marangu route, or Kibo summit objective. Keep the booking CTA suppressed until the exact approved product is verified.",
+      "notes": "This listing is not verified as a match for this guide and is not available as a booking option.",
       "checked_at": "2026-12-02",
       "evidence": {
         "source_url": "https://www.getyourguide.com/kilimanjaro-l32590/tanzania-kilimanjaro-climb-and-safari-adventure-t1119619/",
-        "summary": "GetYourGuide product page identifies product 1119619 as a five-day Kilimanjaro summit trek via the Marangu Route, with Kilieconomy Safari as the activity provider and an ascent to Uhuru Peak (5,895 m). Checked 2 December 2026. Price and availability were not recorded."
+        "summary": "GetYourGuide identifies product 1119619 as 'Tanzania: Kilimanjaro Climb and Safari Adventure', with a duration of 10 hours. The available product page text does not specify a five-day itinerary, Marangu route, or summit objective. Checked 2 December 2026; not approved as the exact Kibo Summit Trek product."
       }
     }
   },
