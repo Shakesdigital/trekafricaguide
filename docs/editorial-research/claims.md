@@ -1,5 +1,10 @@
 # Claims & Content Gaps
 
+## Automated image sourcing run — 2026-12-02T13:24:08Z — Emerson Spice
+- Selected `https://trekafricaguide.com/accommodations/emerson-spice/`, the first below-target accommodation without a prior image-enrichment run entry after the rotation passed through the complete stock-serviceable categories. The live page had six exact-property images.
+- Added six exact-property Flickr photographs under CC BY-SA 2.0, taking the assembled gallery to 12 images: Aida Suite living room, Aida Suite bedroom, interior courtyard, rooftop restaurant view, and two Emerson Spice property views. Source URLs, creators and hashes are in `2026-12-02-emerson-spice-image-enrichment.md` and `src/lib/photo-library.js`.
+- No AI-generated images were used. CMS status is queued because `/admin/auth/` reports missing Supabase configuration; no direct CMS write was attempted. Production deploy remains pending after the PR merge.
+
 ## Image sourcing run — 2026-12-02 (EAT) — Kruger Shalati
 - Live page `https://trekafricaguide.com/accommodations/kruger-shalati/` has one dedicated exact-property image and no verified additional property set.
 - Wikimedia Commons supplied no additional exact-property file beyond the existing Dietmar Rabich hotel-train photograph (CC BY-SA 4.0). Pexels, Unsplash and Commons Skukuza/Kruger results were contextual wildlife, park or camp imagery and were excluded from the accommodation gallery.
