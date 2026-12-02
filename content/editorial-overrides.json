@@ -1712,6 +1712,58 @@
       "sort_order": 32,
       "published_at": "2026-11-30",
       "status": "published"
+    },
+    {
+      "region_id": 14,
+      "country_id": 46,
+      "slug": "mount-kenya-national-park",
+      "name": "Mount Kenya National Park",
+      "location_name": "Central Kenya",
+      "hero_image_url": null,
+      "hero_image_alt": null,
+      "gallery": null,
+      "listing_summary": "A UNESCO-listed mountain landscape of forested slopes, Afro-alpine habitats and glacially shaped peaks. Plan around the experience you want, and confirm current routes, access and conditions with Kenya Wildlife Service before travelling.",
+      "detail_intro": "Mount Kenya is an ancient extinct volcano and Africa's second-highest mountain. The national park protects its high-altitude ecosystems and dramatic transition from forested slopes to alpine terrain; the wider UNESCO property also includes the Mount Kenya Forest Reserve and the Lewa-Ngare Ndare component.",
+      "full_description": "<p>Mount Kenya rises on the equator in central Kenya. UNESCO records Batian at 5,199 metres and Nelion at 5,188 metres, and describes the mountain as an ancient extinct volcano whose valleys and small lakes bear the marks of glaciation. Its rugged upper slopes and forested middle elevations create a landscape that changes markedly with altitude.</p><p>The mountain is also important for its ecology. UNESCO describes a progression from lower forest through bamboo and subalpine woodland to alpine moorland, with plant communities shaped by altitude and rainfall. The broader World Heritage property is serial: it includes Mount Kenya National Park, parts of the Mount Kenya Forest Reserve, and the Lewa Wildlife Conservancy?Ngare Ndare Forest Reserve component, linked by a wildlife corridor. These boundaries matter when reading maps: the World Heritage property is wider than the national park alone.</p><p>For a visit, first decide whether you want a view of the mountain, time in its forest and foothills, or a high-altitude trek. These are different trips and should not be treated as interchangeable. Kenya Wildlife Service identifies Batian, Nelion and Point Lenana as the park's notable peaks; a summit objective therefore needs route-specific planning rather than a generic park visit.</p>",
+      "getting_there": "Kenya Wildlife Service lists three main road approaches: Naro Moru Gate (188 km from Nairobi), Sirimon Gate (200 km) and Chogoria Gate (about 210 km). The nearest commercial airstrip is at Nanyuki. These are KWS-published distances, not travel-time estimates; confirm your gate, road conditions and transfer with KWS or your operator before setting out.",
+      "best_time": "Conditions change with altitude and rainfall, so no month guarantees clear summit weather or dry trails. UNESCO describes distinct vegetation zones shaped by altitude and rainfall and records remnant glaciers. Check the current forecast, route and access conditions with Kenya Wildlife Service before fixing dates.",
+      "practical_info": "KWS lists park gates as open 6:00 am to 6:00 pm; overnight visitors are excepted from the requirement to exit before dusk. Its current published park-entry rates are: East African citizens KES 800 adult / 400 child; Kenya residents KES 1,100 / 550; African citizens USD 30 / 15; and non-residents USD 70 / 35. KWS defines these visitor categories on its rates page. Fees can change; confirm the current rate, eligibility and any separate charges directly with KWS before travel. KWS also requires visitors to stay on established roads and trails and prohibits single-use plastic in its parks. Choose an itinerary that matches your altitude experience and available time. Confirm the exact route, guide requirements, equipment rules and current conditions with KWS or your operator. No booking option is attached: an exact, verified product has not been checked. This draft has no licensed image collection yet and remains unpublished.",
+      "highlights": [
+        "Batian (5,199 m) and Nelion (5,188 m), the mountain's highest peaks",
+        "A volcanic landscape shaped by glaciation, with U-shaped valleys and high-altitude tarns",
+        "A changing vegetation sequence from forest to Afro-alpine habitats",
+        "A wider World Heritage landscape that connects mountain and lower-lying conservation areas"
+      ],
+      "research_sources": [
+        {
+          "label": "Kenya Wildlife Service, Mt. Kenya National Park: peaks, gates, road distances, nearest commercial airstrip, park rules and current listed visitor categories and rates; checked 2 December 2026",
+          "url": "https://kws.go.ke/park/mt-kenya-national-park/",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "Kenya Wildlife Service, Mt. Kenya National Park brochure: official route approaches, road distances and gate hours; checked 2 December 2026",
+          "url": "https://kws.go.ke/wp-content/uploads/2026/02/Mt.-Kenya-National-Park.pdf",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "UNESCO World Heritage Centre, Mount Kenya National Park/Natural Forest: peak elevations, landscape, vegetation, serial property components and location; checked 2 December 2026",
+          "url": "https://whc.unesco.org/en/list/800/",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "label": "Kenya Wildlife Service, Conservation Fees 2025 schedule: Mt. Kenya Mountain Park visitor fee table; checked 2 December 2026",
+          "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf",
+          "checked_at": "2026-12-02"
+        }
+      ],
+      "traveler_feedback": "",
+      "last_researched": "2026-12-02",
+      "featured": false,
+      "sort_order": 99,
+      "published_at": null,
+      "status": "draft",
+      "meta_title": "Mount Kenya National Park: landscape and trek planning",
+      "meta_description": "Plan a visit to Mount Kenya National Park with clear context on its peaks, habitats, access and the details to confirm before travelling."
     }
   ],
   "accommodations": [
