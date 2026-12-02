@@ -280,12 +280,14 @@
   "current_deliverable": {
     "id": "maasai-mara-destination",
     "category": "destinations",
-    "status": "draft_prepared_pr_pending",
+    "status": "pr_open_not_merged",
     "files": [
       "content/local-destinations.json",
       "docs/editorial-research/2026-12-02-maasai-mara-destination.md"
     ],
-    "note": "Research-complete Maasai Mara destination guide; draft excluded from publication pending rights-cleared destination imagery. PR pending."
+    "note": "Research-complete Maasai Mara destination guide; PR #45 is open against main. Record remains draft and excluded from publication pending rights-cleared destination imagery.",
+    "pull_request": 45,
+    "pull_request_url": "https://github.com/Shakesdigital/trekafricaguide/pull/45"
   },
   "destination_kruger_national_park": {
     "id": "kruger",
