@@ -104,7 +104,7 @@ export function offerPresentation({ listing, offer, search = {}, affiliateId, no
   const stay = listingFamily(listing) === 'accommodations';
   return {
     href,
-    label: (stay ? 'Book a stay via ' : 'Book this activity via ') + PROVIDER_NAMES[provider],
+    label: selected?.cta_label || ((stay ? 'Book a stay via ' : 'Book this activity via ') + PROVIDER_NAMES[provider]),
     provider,
     providerDisplay: PROVIDER_NAMES[provider],
     title: selected?.title || listing?.name,

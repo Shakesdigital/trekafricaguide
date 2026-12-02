@@ -862,17 +862,19 @@
       "hold_reason": "Exact product URL not yet verified; search URL used as interim. Need browser click-through to confirm exact product detail landing and Stay22 wrapper stability."
     },
     "kilimanjaro-kibo-summit-trek": {
-      "url": "https://www.getyourguide.com/kilimanjaro-l32590/tanzania-kilimanjaro-climb-and-safari-adventure-t1119619/",
+      "url": "https://www.getyourguide.com/kilimanjaro-national-park-l1202/1-kilimanjaro-5-days-hiking-marangu-joining-tour-t668343/",
       "provider": "getyourguide",
-      "title": "Tanzania: Kilimanjaro Climb and Safari Adventure",
-      "operator": "Kilieconomy Safari",
-      "status": "hold",
-      "hold_reason": "The verified replacement product is not approved as the exact Kibo Summit Trek listing. Its current GetYourGuide page describes a 10-hour climb and safari experience and does not specify a five-day itinerary, Marangu route, or Kibo summit objective. Keep the booking CTA suppressed until the exact approved product is verified.",
-      "notes": "This listing is not verified as a match for this guide and is not available as a booking option.",
+      "title": "1. Kilimanjaro 5-days hiking Marangu joining tour",
+      "cta_label": "Kilimanjaro 5-Day Marangu Joining Tour via Kibo Hut on GetYourGuide",
+      "operator": "KILINGE -ADVENTURES",
+      "status": "active",
+      "notes": "The reviewed listing states that the advertised US$675 price excludes national park fees. Introducing Tanzania reports that one customer described an additional payment of about US$750; this is an unconfirmed customer report, not a verified current or standard fee. Ask the operator for a written all-in price and confirm the currency and final checkout total. The five-day joining-group itinerary is tight for acclimatisation and departures are date-based; confirm the itinerary, selected date, group format and current terms directly before booking.",
       "checked_at": "2026-12-02",
       "evidence": {
-        "source_url": "https://www.getyourguide.com/kilimanjaro-l32590/tanzania-kilimanjaro-climb-and-safari-adventure-t1119619/",
-        "summary": "GetYourGuide identifies product 1119619 as 'Tanzania: Kilimanjaro Climb and Safari Adventure', with a duration of 10 hours. The available product page text does not specify a five-day itinerary, Marangu route, or summit objective. Checked 2 December 2026; not approved as the exact Kibo Summit Trek product."
+        "source_url": "https://www.getyourguide.com/kilimanjaro-national-park-l1202/1-kilimanjaro-5-days-hiking-marangu-joining-tour-t668343/",
+        "summary": "The exact GetYourGuide product URL and product ID 668343 are approved by the Growth Manager for the five-day Marangu joining tour. GetYourGuide's detail page returned an automated access challenge during this check, so the linked page's live price, date availability and checkout total were not directly verified. Introducing Tanzania's independently reviewed page links to this exact GetYourGuide product and reports a US$675 advertised price excluding park fees, a five-day Marangu itinerary, joining-tour format, date selection, and one customer's report of an additional payment of about US$750. The latter is unconfirmed and is not presented as a standard or current fee. Checked 2 December 2026.",
+        "secondary_source_url": "https://introducingtanzania.com/1-kilimanjaro-5-days-hiking-marangu-joining-tour/",
+        "verification_limits": "Direct GetYourGuide product-page inspection was blocked by an automated access challenge. Confirm live dates, current price, currency, required park fees and total at checkout with the provider before booking."
       }
     }
   },
