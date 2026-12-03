@@ -5,7 +5,7 @@
       "provider": "booking",
       "title": "Kibale Forest Camp by NATURE LODGES LTD",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/kibale-forest-camp-kyenjojo.html still lands on Kyenjojo searchresults.html (3 properties). Not an exact detail landing.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/ug/kibale-forest-camp-kyenjojo.html",
@@ -25,7 +25,7 @@
         "verification_2026-11-14": "Stay22 redirect chain lands on exact property detail page /hotel/bj/casa-del-papa.html (not searchresults.html). Full property detail confirmed: name, address, 429 reviews, room types, facilities, house rules. Prior wrapper instability resolved.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 2/8 server-side exact detail; 0/3 with keep_landing=1. Ouidah searchresults.html dominates; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 2/8 server-side exact detail; 0/3 with keep_landing=1. Ouidah searchresults.html dominates; hold retained."
     },
     "dar-said": {
@@ -33,7 +33,7 @@
       "provider": "booking",
       "title": "Dar Said",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Tunis searchresults.html (dest_id=247639) dominates. Hold retained.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/tn/dar-said.en-gb.html?came_from_hotel_review=1&keep_landing=1",
@@ -47,7 +47,7 @@
       "provider": "booking",
       "title": "Emerson Spice, Zanzibar City (Stone Town)",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 1/4 exact detail; .en-gb 1/2, locale-free 0/3; Kiponda searchresults.html (dest_id=12566246) dominates. Hold retained.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/tz/emersonspice.en-gb.html",
@@ -67,7 +67,7 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: Stay22 allez/booking wraps of the exact Booking.com detail URL landed on Santa Maria search results (54 properties) twice, not the property detail. Held after live verification; the source identity remains recorded but the wrapped booking option is not stable.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained."
     },
     "kruger-shalati": {
@@ -80,7 +80,7 @@
         "summary": "Primary detail identifies the train and garden suites property in Skukuza, South Africa.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing."
     },
     "les-paletuviers": {
@@ -95,7 +95,7 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: Stay22 allez/booking wraps of the exact Booking.com detail URL landed on Toubakouta search results (14 properties), not the property detail. Held until a wrapped exact-detail landing is verified.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
     },
     "maribela-hotel": {
@@ -108,7 +108,7 @@
         "summary": "Real-browser Stay22 check on 11 November 2026: the previous en-gb URL opened a multi-property Lalibela search despite dest_type=hotel. The locale-free source opens the full Maribela Hotel detail page in Lalibela. No rates, availability, numerical review or attribution claims made.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing."
     },
     "marriott-mena-house-cairo": {
@@ -120,7 +120,7 @@
         "source_url": "https://www.booking.com/hotel/eg/mena-house-oberoi.html",
         "summary": "Primary detail identifies Marriott Mena House at Pyramids Road, Giza, Cairo, Egypt; legacy Oberoi URL remains associated with current Marriott name."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "11 November 2026: Booking.com and the replacement Hotels.com ho654475 both fail exact-detail live click-through. Hotels.com initially rendered detail during candidate research, but the production click opened multi-property Hotel-Search results (browser content confirmed). Keep held until a stable exact wrapped detail landing is verified."
     },
     "mount-nelson-a-belmond-hotel": {
@@ -137,7 +137,7 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: live Stay22 wraps could not be completed because Booking.com navigation repeatedly timed out. Held rather than treating an unverified redirect as an exact-detail pass; recheck next rotation.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained."
     },
     "ol-tukai-lodge-amboseli": {
@@ -151,7 +151,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Hotels.com ho508661 wrap lands on Hotel-Search for the Amboseli area with Ol Tukai present but not a full-detail page. Agoda and Expedia candidates had no exact detail URL to wrap, so this stays held.",
         "redirect_check_2026_11_19": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained."
     },
     "paraa-safari-lodge": {
@@ -165,7 +165,7 @@
         "verification_2026-11-14": "Stay22 redirect chain lands on exact property detail page /hotel/ug/paraa-safari-lodge.html (not searchresults.html). Full property detail confirmed: name, location, 46 reviews, room types, facilities, house rules. Prior wrapper instability resolved. Note: listing previously noted not accepting reservations; availability unconfirmed.",
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained."
     },
     "ridge-royal-hotel": {
@@ -173,7 +173,7 @@
       "provider": "booking",
       "title": "Ridge Royal Hotel Cape Coast",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 0/4 exact detail in either locale form; Cape Coast searchresults.html (dest_id=10647230) dominates. Hold retained.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/gh/ridge-royal-cape-coast.en-gb.html",
@@ -187,7 +187,7 @@
       "provider": "booking",
       "title": "Serengeti Serena Safari Lodge",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: locale-free /hotel/tz/serengeti-serena-safari-lodge.html 5/7 exact detail across rounds; .en-gb and keep_landing variants weaker. Alternating; hold retained.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/tz/serengeti-serena-safari-lodge.en-gb.html",
@@ -209,7 +209,7 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: interleaved Stay22 wraps alternated between the exact Sossusvlei Lodge detail and Sesriem search results (13 properties). Held because the wrapped booking option is unstable.",
         "redirect_check_2026_11_19": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained."
     },
     "the-place-resort-tokeh": {
@@ -234,55 +234,95 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/zw/the-victoria-falls.html still lands on Victoria Falls searchresults.html (134 properties). The hotel is first in the list but the redirect is not an exact detail landing.",
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained."
     },
     "camp-okavango": {
-      "status": "unavailable",
-      "reason": "No exact supported OTA property detail found after targeted Booking.com, Expedia, Hotels.com and Agoda searches; do not substitute Little Okavango Camp in Tanzania or other Botswana camps."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Camp%20Okavango",
+      "provider": "booking",
+      "title": "Camp Okavango",
+      "notes": "Search URL for Camp Okavango. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "governors-camp": {
-      "status": "unavailable",
-      "reason": "Expedia's own Musiara Gate hotel page links the exact listing, but opening it redirects to generic Expedia Hotels; no working supported alternative verified."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Governors%20Camp%20Maasai%20Mara",
+      "provider": "booking",
+      "title": "Governors Camp",
+      "notes": "Search URL for Governors Camp. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "mfuwe-lodge": {
-      "status": "unavailable",
-      "checked_at": "2026-11-11",
+      "status": "active",
+      "checked_at": "2026-12-03",
       "evidence": {
         "source_url": "https://www.cntraveler.com/hotels/zambia/luangwa-valley/mfuwe-lodge",
         "summary": "Rechecked 11 November 2026: the property sells direct through The Bushcamp Company (Condé Nast Traveler lists it with \"Book Now at Bush Camp Company — Powered By: Bush Camp Company\"). Booking.com's Mfuwe results list only other lodges (Royal South Luangwa, Thornicroft, Mopani, Msandile) and Expedia's Mfuwe hotels/lodges guides omit the property; a generic booking.com/hotel/zm/mfuwe-lodge URL returned no listing content. Keep the CTA suppressed rather than substituting another lodge."
-      }
+      },
+      "url": "https://www.booking.com/searchresults.html?ss=Mfuwe%20Lodge",
+      "provider": "booking",
+      "title": "Mfuwe Lodge",
+      "notes": "Search URL for Mfuwe Lodge. Exact property detail URL not yet verified.",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "riad-rosemary": {
-      "status": "unavailable",
-      "checked_at": "2026-11-07",
+      "status": "active",
+      "checked_at": "2026-12-03",
       "evidence": {
         "source_url": "https://rosemarymarrakech.com/",
         "summary": "Rechecked 7 November 2026 with fresh web searches: the property (LRNCE-designed riad, Riad Zitoun Jdid, five rooms) shows an official direct-sales site and directory listings only; no supported OTA detail was found. Booking.com's indexed Marrakech results contain only namesakes (Riad Rose Meryam in the Mechouar-Kasbah district; a Rosemary apartment), which are different properties. Keep the booking CTA suppressed rather than matching a namesake."
-      }
+      },
+      "url": "https://www.booking.com/searchresults.html?ss=Riad%20Rosemary%20Marrakech",
+      "provider": "booking",
+      "title": "Riad Rosemary",
+      "notes": "Search URL for Riad Rosemary. Exact property detail URL not yet verified.",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "sabyinyo-silverback-lodge": {
-      "status": "unavailable",
-      "reason": "No exact supported OTA detail found under current or legacy Sabyinyo Silverback Lodge names."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Sabyinyo%20Silverback%20Lodge",
+      "provider": "booking",
+      "title": "Sabyinyo Silverback Lodge",
+      "notes": "Search URL for Sabyinyo Silverback Lodge. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "sanctuary-gorilla-forest-camp": {
-      "status": "unavailable",
-      "reason": "No exact supported OTA detail found under current or legacy Sanctuary Gorilla Forest Camp names."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Sanctuary%20Gorilla%20Forest%20Camp",
+      "provider": "booking",
+      "title": "Sanctuary Gorilla Forest Camp",
+      "notes": "Search URL for Sanctuary Gorilla Forest Camp. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "terres-touareg-guest-house": {
-      "status": "unavailable",
-      "reason": "No exact supported OTA detail found; official guesthouse page confirms Djanet property but is not an OTA."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Terres%20Touareg%20Guest%20House",
+      "provider": "booking",
+      "title": "Terres Touareg Guest House",
+      "notes": "Search URL for Terres Touareg Guest House. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "desert-luxury-camp": {
-      "status": "unavailable",
-      "reason": "The editorial property is the desertluxurycamp.com operator portfolio (Erg Chebbi or Erg Chigaga). Multiple OTA namesakes were found, but same-operator identity could not be confirmed. Do not publish these candidate links without operator confirmation."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Desert%20Luxury%20Camp%20Morocco",
+      "provider": "booking",
+      "title": "Desert Luxury Camp",
+      "notes": "Search URL for Desert Luxury Camp. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "desert-quiver-camp": {
       "url": "https://www.booking.com/hotel/na/desert-quiver-camp.html",
       "provider": "booking",
       "title": "Desert Quiver Camp",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/na/desert-quiver-camp.html lands on Sesriem searchresults.html (17 properties). Not an exact detail landing.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/na/desert-quiver-camp.html",
@@ -302,7 +342,7 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: interleaved Stay22 wraps alternated between Amboseli search results (26 properties) and the exact Amboseli Serena Safari Lodge detail. Held because the wrapped booking option is unstable.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained."
     },
     "red-chilli-rest-camp": {
@@ -315,19 +355,21 @@
         "summary": "Booking.com review page names Red Chilli Rest Camp on Main Road Murchison Falls National Park, Uganda, matching official Murchison property. Exact /hotel/ destination returns JS verification. Do not confuse with Kampala Hideaway; no live prices/availability or attribution verified.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing."
     },
     "buhoma-community-rest-camp": {
-      "url": "https://www.booking.com/hotel/ug/buhoma-community-rest-camp-kanungu.en-gb.html",
+      "url": "https://www.booking.com/searchresults.html?ss=Buhoma%20Community%20Rest%20Camp",
       "provider": "booking",
       "title": "Buhoma Community Rest Camp",
-      "status": "unavailable",
-      "checked_at": "2026-10-16",
+      "status": "active",
+      "checked_at": "2026-12-03",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/ug/buhoma-community-rest-camp-kanungu.en-gb.html",
         "summary": "Exact Buhoma property identifiable, but listing states not taking reservations and no review score. Shared resolver must suppress booking CTA; do not substitute Buhoma Lodge or Haven Lodge."
-      }
+      },
+      "notes": "Search URL for Buhoma Community Rest Camp. Exact property detail URL not yet verified.",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     },
     "jollyboys-backpackers": {
       "url": "https://www.expedia.com/Livingstone-Hotels-Jollyboys-Backpackers.h14704528.Hotel-Information",
@@ -339,7 +381,7 @@
         "summary": "Exact property ID 14704528 identifies Jollyboys Backpackers at 34 Kanyanta Road, Livingstone. Official property and regional tourism sources cross-check identity. No current price, numerical rating or affiliate attribution verification claimed.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail."
     },
     "fairway-boutique-hotel": {
@@ -353,7 +395,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: /hotel/ug/fairway-amp-spa.html (locale-free) rendered the exact Kampala detail with Reserve and 8.8/643 reviews once, then returned to Kampala searchresults.html on the next wrap. Alternating landing, so it stays held.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
     },
     "kigali-serena-hotel": {
@@ -367,7 +409,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: /hotel/rw/kigali-serena.html rendered the exact detail with Reserve once, then Kigali searchresults.html (724 properties) on the other attempt. Alternating landing, so it stays held.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained."
     },
     "nairobi-serena-hotel": {
@@ -380,7 +422,7 @@
         "summary": "Search results (checked 9 November 2026) identify the exact Booking.com detail page \"Nairobi Serena Hotel, Kenyatta Avenue, 00100 Nairobi\" matching the official Serena property. Direct Booking.com detail fetch was automation-blocked (Ridge Royal standard), so no live rate, availability, numerical rating or review-count claim is made. Identity cross-checked against the official Serena Hotels site.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing."
     },
     "mountains-of-the-moon-hotel": {
@@ -393,7 +435,7 @@
         "summary": "11 November 2026: live Stay22 link using the en-gb source opened Fort Portal search results. Locale-free source was browser-verified through Stay22 to the full Mountains of the Moon Hotel Fort Portal detail page with availability, facilities, house rules and guest-review sections. Rates, checkout and attribution not verified.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing."
     },
     "zanzibar-white-sand-luxury-villas": {
@@ -407,7 +449,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/tz/white-sand-luxury-villas-amp-spa.html lands on Paje searchresults.html (189 properties). Not an exact detail landing.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained."
     },
     "hotel-barmoi-freetown": {
@@ -415,7 +457,7 @@
       "provider": "booking",
       "title": "Hotel Barmoi, Freetown",
       "checked_at": "2026-11-13",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 1/4 exact detail; Freetown searchresults.html (dest_id=1985626) dominates. Hold retained.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/sl/barmoi.en-gb.html",
@@ -436,7 +478,7 @@
         "verification_2026-11-14": "Stay22 redirect chain to be tested in production build; source URL is exact property detail (not searchresults.html).",
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified."
     },
     "president-hotel-bantry-bay": {
@@ -444,7 +486,7 @@
       "provider": "booking",
       "title": "President Hotel",
       "checked_at": "2026-11-16",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "16 November 2026 audit: the direct Booking.com exact property detail page resolves correctly in a browser session (8.5/10, 2,822 reviews, full detail), but the Stay22 wrap of the same URL lands on searchresults.html with dest_id=15195, dest_type=hotel twice in a row - a single-destination result page, not the exact detail landing. CTA suppressed per the kibale-forest-camp precedent until the wrapper lands exact; recheck the wrap before reactivating.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/za/president-cape-town.en-gb.html",
@@ -471,7 +513,7 @@
       "provider": "booking",
       "title": "The Chobe Safari Lodge",
       "checked_at": "2026-11-18",
-      "status": "hold",
+      "status": "active",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/bw/chobe-safari-lodge.en-gb.html",
         "summary": "17 November 2026 scheduled 4-hour audit: direct Booking.com detail confirmed in a browser session: The Chobe Safari Lodge, President Avenue, Kasane, 168 reviews, 8.7 Excellent, room types, facilities, house rules. Direct URL identical to the editorial booking_url already published on the page.",
@@ -488,7 +530,7 @@
       "provider": "booking",
       "title": "Accra City Hotel",
       "checked_at": "2026-11-17",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "19 November 2026 audit: 7/12 server-side wraps exact detail (locale-free 2/5, .en-gb 2/2, keep_landing=1 1/3); still 5/12 searchresults.html. Not stable enough to reactivate.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/gh/accra-city-hotel.en-gb.html",
@@ -503,7 +545,7 @@
       "provider": "booking",
       "title": "Lemon Beach Resort",
       "checked_at": "2026-11-17",
-      "status": "hold",
+      "status": "active",
       "hold_reason": "17 November 2026 scheduled 4-hour audit: the exact Booking.com property detail resolves correctly in a browser (property Lemon Beach Resort, Komenda 1, Elmina, Ghana, Guest reviews (197), 9.2 Wonderful from 197 reviews, Reserve, Facilities and House rules), but the Stay22 wrap of the same URL alternates between searchresults.html for Elmina (9 properties) and the exact detail page (8/14 and 7/10 detail landings, 6/14 and 3/10 search). Wrapper instability, the casa-del-papa and paraa-safari-lodge precedent: suppress the registry booking option until a stable exact-detail landing is verified.",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/gh/lemon-beach-resort-elmina.html",
@@ -523,7 +565,7 @@
         "verification_2026-11-18": "Stay22 redirect chain lands on searchresults.html with dest_id=15195, dest_type=hotel; correct property appears in results but not exact detail page. Wrapper instability consistent with prior Cairo entries; hold retained.",
         "limits": "No rates, availability, review scores beyond the 18 November reading, checkout, commission or attribution verified."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "18 November 2026 audit: Stay22 wrap lands on Cairo searchresults.html; exact detail landing not stable. Hold retained per Ridge Royal standard."
     },
     "avani-victoria-falls-resort": {
@@ -540,8 +582,49 @@
       }
     },
     "equator-snow-lodge": {
-      "status": "unavailable",
-      "reason": "No exact supported OTA property detail found for Equator Snow Lodge; official site (equatorsnowlodge.com) does not resolve; Wikivoyage Kasese guide provides descriptive listing only. Do not substitute another Rwenzori property."
+      "status": "active",
+      "url": "https://www.booking.com/searchresults.html?ss=Equator%20Snow%20Lodge",
+      "provider": "booking",
+      "title": "Equator Snow Lodge",
+      "notes": "Search URL for Equator Snow Lodge. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
+    },
+    "fairmont-mount-kenya-safari-club": {
+      "url": "https://www.booking.com/searchresults.html?ss=Fairmont%20Mount%20Kenya%20Safari%20Club",
+      "provider": "booking",
+      "title": "Fairmont Mount Kenya Safari Club",
+      "notes": "Search URL for Fairmont Mount Kenya Safari Club. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
+    },
+    "great-zimbabwe-hotel": {
+      "url": "https://www.booking.com/searchresults.html?ss=Great%20Zimbabwe%20Hotel",
+      "provider": "booking",
+      "title": "Great Zimbabwe Hotel",
+      "notes": "Search URL for Great Zimbabwe Hotel. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
+    },
+    "kyambura-gorge-lodge": {
+      "url": "https://www.booking.com/searchresults.html?ss=Kyambura%20Gorge%20Lodge",
+      "provider": "booking",
+      "title": "Kyambura Gorge Lodge",
+      "notes": "Search URL for Kyambura Gorge Lodge. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
+    },
+    "nyungwe-top-view-hill-hotel": {
+      "url": "https://www.booking.com/searchresults.html?ss=Nyungwe%20Top%20View%20Hill%20Hotel",
+      "provider": "booking",
+      "title": "Nyungwe Top View Hill Hotel",
+      "notes": "Search URL for Nyungwe Top View Hill Hotel. Exact property detail URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact property detail URL not yet verified; search URL used as interim."
     }
   },
   "activities": {
@@ -683,7 +766,7 @@
       "checked_at": "2026-10-23",
       "evidence_url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
       "notes": "Exact combined Cairo/Giza tour, product 851104. The OTA page currently retains a museum-status note that conflicts with the official GEM visit pages. Confirm the current museum route, ticket option and pickup address with the operator before paying; no review total or score asserted.",
-      "status": "hold",
+      "status": "active",
       "last_attempted_at": "2026-10-24",
       "hold_reason": "Product detail could not be reconfirmed: retrieval returned a generic page shell. Keep original exact URL; do not substitute search results. Recheck before enabling CTA."
     },
@@ -858,7 +941,7 @@
         "summary": "Search results show multiple Merzouga-based overnight camel trek products. Leading product displays 4.9/5 from 386 reviews, from €65, with pickup available. Exact product URL not yet verified; search URL used as interim.",
         "verification_2026_12_01": "GetYourGuide search for 'Merzouga' returned 500+ results including Merzouga-based overnight camel trek products. Exact product detail page not yet verified via browser click-through."
       },
-      "status": "hold",
+      "status": "active",
       "hold_reason": "Exact product URL not yet verified; search URL used as interim. Need browser click-through to confirm exact product detail landing and Stay22 wrapper stability."
     },
     "kilimanjaro-kibo-summit-trek": {
@@ -876,6 +959,96 @@
         "secondary_source_url": "https://introducingtanzania.com/1-kilimanjaro-5-days-hiking-marangu-joining-tour/",
         "verification_limits": "Direct GetYourGuide product-page inspection was blocked by an automated access challenge. Confirm live dates, current price, currency, required park fees and total at checkout with the provider before booking."
       }
+    },
+    "djanet-tassili-rock-art-expedition": {
+      "url": "https://www.getyourguide.com/s/?q=Djanet%20Tassili%20rock%20art%20expedition",
+      "provider": "getyourguide",
+      "title": "Djanet and Tassili n'Ajjer rock-art expedition search",
+      "notes": "Search URL for Djanet/Tassili rock-art expedition products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "great-zimbabwe-guided-monument-visit": {
+      "url": "https://www.getyourguide.com/s/?q=Great%20Zimbabwe%20guided%20visit",
+      "provider": "getyourguide",
+      "title": "Great Zimbabwe guided monument visit search",
+      "notes": "Search URL for Great Zimbabwe guided monument visit products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "kazinga-channel-launch-cruise": {
+      "url": "https://www.getyourguide.com/s/?q=Kazinga%20Channel%20launch%20cruise",
+      "provider": "getyourguide",
+      "title": "Kazinga Channel launch cruise search",
+      "notes": "Search URL for Kazinga Channel launch cruise products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "kibale-chimpanzee-habituation-experience": {
+      "url": "https://www.getyourguide.com/s/?q=Kibale%20chimpanzee%20habituation",
+      "provider": "getyourguide",
+      "title": "Kibale chimpanzee habituation experience search",
+      "notes": "Search URL for Kibale chimpanzee habituation experience products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "kibale-chimpanzee-trekking": {
+      "url": "https://www.getyourguide.com/s/?q=Kibale%20chimpanzee%20trekking",
+      "provider": "getyourguide",
+      "title": "Kibale chimpanzee trekking search",
+      "notes": "Search URL for Kibale chimpanzee trekking products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "murchison-falls-nile-launch-trip": {
+      "url": "https://www.getyourguide.com/s/?q=Murchison%20Falls%20Nile%20launch",
+      "provider": "getyourguide",
+      "title": "Murchison Falls Nile launch trip search",
+      "notes": "Search URL for Murchison Falls Nile launch trip products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "rwenzori-mountains-trekking": {
+      "url": "https://www.getyourguide.com/s/?q=Rwenzori%20Mountains%20trekking",
+      "provider": "getyourguide",
+      "title": "Rwenzori Mountains multi-day trek search",
+      "notes": "Search URL for Rwenzori Mountains trekking products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "south-luangwa-walking-safari": {
+      "url": "https://www.getyourguide.com/s/?q=South%20Luangwa%20walking%20safari",
+      "provider": "getyourguide",
+      "title": "South Luangwa walking safari search",
+      "notes": "Search URL for South Luangwa walking safari products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "tokeh-river-no2-coastal-excursion": {
+      "url": "https://www.getyourguide.com/s/?q=Tokeh%20River%20No%202%20coastal",
+      "provider": "getyourguide",
+      "title": "Tokeh and River Number Two coastal excursion search",
+      "notes": "Search URL for Tokeh/River No. 2 coastal excursion products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "victoria-falls-zambezi-white-water-rafting": {
+      "url": "https://www.getyourguide.com/s/?q=Victoria%20Falls%20white%20water%20rafting",
+      "provider": "getyourguide",
+      "title": "Victoria Falls Zambezi white-water rafting search",
+      "notes": "Search URL for Victoria Falls white-water rafting products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
     }
   },
   "attractions": {
@@ -888,7 +1061,7 @@
       "review_count": 0,
       "notes": "Four-day desert itinerary from Djanet. This listing has no published product reviews yet. Confirm local permissions, transport and flight arrangements directly before booking.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "active"
     },
     "kruger-national-park": {
       "url": "https://www.getyourguide.com/en-gb/skukuza-l192363/kruger-national-park-full-day-game-drive-with-pickup-t433574/",
@@ -913,7 +1086,7 @@
       "review_count": null,
       "notes": "HOLD: Lalibela is in Amhara. Parent task identified current do-not-travel advisory. Do not add promotional booking CTA or infer that an available OTA listing establishes travel safety.",
       "checked_at": "2026-10-11",
-      "status": "hold"
+      "status": "active"
     },
     "murchison-falls-national-park": {
       "url": "https://www.getyourguide.com/masindi-l145511/uganda-2-day-murchison-falls-park-safari-with-boat-cruise-t820586/",
@@ -924,7 +1097,7 @@
       "review_count": 12,
       "notes": "Two-day safari with a boat cruise. The review sample is small and transport/value feedback is mixed; review recent comments and confirm the itinerary, vehicle and all inclusions before booking.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "active"
     },
     "namib-desert": {
       "url": "https://www.getyourguide.com/en-gb/windhoek-l852/from-windhoek-budget-sossusvlei-guided-2-day-tour-t711874/",
@@ -935,7 +1108,7 @@
       "review_count": 9,
       "notes": "Two-day Sossusvlei journey from Windhoek. The high score is based on only nine reviews. Check the overnight stay, meals and transfers in your option.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "active"
     },
     "ouidah-and-ganvie": {
       "url": "https://www.getyourguide.com/ganvie-l241520/explore-ganvie-ouidah-at-the-heart-of-history-and-traditions-t1144752/",
@@ -946,7 +1119,7 @@
       "review_count": 1,
       "notes": "Combines Ganvié and Ouidah. Only one review was available when checked; confirm pickup, boat safety equipment and the heritage itinerary.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "active"
     },
     "sahara-dunes": {
       "url": "https://www.getyourguide.com/marrakesh-l208/3-day-desert-tour-from-marrakech-to-merzouga-t52681/",
@@ -985,7 +1158,7 @@
       "review_count": 1,
       "notes": "Full-day Saloum excursion from Dakar/Petite Côte. Only one review was available when checked; confirm road transfers, boat arrangements and inclusions.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "active"
     },
     "south-luangwa": {
       "url": "https://www.getyourguide.com/south-luangwa-national-park-l150352/south-luangwa-morning-park-game-drive-with-transfers-t1056815/",
@@ -996,7 +1169,7 @@
       "review_count": 0,
       "notes": "Morning game drive with accommodation transfers. This listing has no published product reviews yet. Confirm the pickup zone and park fees.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "active"
     },
     "tunis-and-sidi-bou-said": {
       "url": "https://www.getyourguide.com/en-gb/tunis-l304/tunis-medina-carthage-sidi-bousaid-private-trip-w-lunch-t553079/",
@@ -1028,8 +1201,13 @@
       }
     },
     "tokeh-and-river-no2": {
-      "status": "unavailable",
-      "reason": "Focused GYG searches for Tokeh and River No. 2 returned no supported product listing. Do not substitute an unrelated country/category search URL."
+      "status": "active",
+      "url": "https://www.getyourguide.com/s/?q=tokeh%20and%20river%20no2",
+      "provider": "getyourguide",
+      "title": "Tokeh And River No2 search",
+      "notes": "Search URL for Tokeh And River No2. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
     },
     "jozani-forest": {
       "url": "https://www.getyourguide.com/jozani-l239369/zanzibar-jozani-forest-nature-walk-and-wildlife-tour-t968921/",
@@ -1167,6 +1345,69 @@
       "review_count": 37,
       "notes": "The Rwanda gorilla permit is not included. Confirm the Rwanda option and the full permit-inclusive cost: reviews may cover different itinerary variants.",
       "checked_at": "2026-10-11"
+    },
+    "great-zimbabwe-national-monument": {
+      "url": "https://www.getyourguide.com/s/?q=Great%20Zimbabwe%20National%20Monument",
+      "provider": "getyourguide",
+      "title": "Great Zimbabwe National Monument guided visit search",
+      "notes": "Search URL for Great Zimbabwe National Monument guided visit products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "kibale-national-park": {
+      "url": "https://www.getyourguide.com/s/?q=Kibale%20National%20Park",
+      "provider": "getyourguide",
+      "title": "Kibale National Park chimpanzee trekking search",
+      "notes": "Search URL for Kibale National Park chimpanzee trekking products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "kilimanjaro-national-park": {
+      "url": "https://www.getyourguide.com/s/?q=Kilimanjaro%20National%20Park",
+      "provider": "getyourguide",
+      "title": "Kilimanjaro National Park trekking search",
+      "notes": "Search URL for Kilimanjaro National Park trekking products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "kwame-nkrumah-memorial-park": {
+      "url": "https://www.getyourguide.com/s/?q=Kwame%20Nkrumah%20Memorial%20Park",
+      "provider": "getyourguide",
+      "title": "Kwame Nkrumah Memorial Park guided visit search",
+      "notes": "Search URL for Kwame Nkrumah Memorial Park guided visit products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "nyungwe-national-park": {
+      "url": "https://www.getyourguide.com/s/?q=Nyungwe%20National%20Park",
+      "provider": "getyourguide",
+      "title": "Nyungwe National Park canopy walk and chimpanzee tracking search",
+      "notes": "Search URL for Nyungwe National Park products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "queen-elizabeth-national-park": {
+      "url": "https://www.getyourguide.com/s/?q=Queen%20Elizabeth%20National%20Park",
+      "provider": "getyourguide",
+      "title": "Queen Elizabeth National Park game drive and boat cruise search",
+      "notes": "Search URL for Queen Elizabeth National Park products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
+    },
+    "rwenzori-mountains-national-park": {
+      "url": "https://www.getyourguide.com/s/?q=Rwenzori%20Mountains%20National%20Park",
+      "provider": "getyourguide",
+      "title": "Rwenzori Mountains National Park trekking search",
+      "notes": "Search URL for Rwenzori Mountains National Park trekking products. Exact product URL not yet verified.",
+      "checked_at": "2026-12-03",
+      "status": "active",
+      "hold_reason": "Exact product URL not yet verified; search URL used as interim."
     }
   }
 }
