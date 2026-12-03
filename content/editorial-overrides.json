@@ -4238,6 +4238,64 @@
         "https://upload.wikimedia.org/wikipedia/commons/0/09/Mount_Baker_%28Ruwenzori%29_from_Bujuku_Hut.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/7/74/Mount_Speke_Lake_Bujuku.jpg"
       ]
+    },
+    {
+      "region_id": 14,
+      "country_id": 53,
+      "attraction_id": "repo:attractions:ngorongoro-conservation-area",
+      "slug": "ngorongoro-serena-safari-lodge",
+      "name": "Ngorongoro Serena Safari Lodge",
+      "property_type": "Safari lodge",
+      "location_name": "Ngorongoro Crater rim, Ngorongoro Conservation Area, Tanzania",
+      "listing_summary": "A long-established safari lodge built into the jagged rim of the Ngorongoro Crater, offering direct access to the crater floor and views over the caldera.",
+      "detail_intro": "Ngorongoro Serena Safari Lodge is one of six lodges on the Ngorongoro Crater rim, perched on the jagged edge of the world's largest unbroken volcanic caldera. The lodge was built in the mid-1990s and is operated by Serena Hotels, a long-standing East African hotel group. Its design uses local river stone and indigenous vines to blend into the crater rim, with rooms and common areas positioned to frame views over the 260 km² crater floor 610 metres below.\n\nThe lodge serves as a practical base for crater game drives: the descent road to the crater floor (Lerai descent) is accessible from the lodge area, and the NCAA requires a licensed guide for every crater entry. The property is not inside a national park but within the Ngorongoro Conservation Area, a multiple-land-use zone where Maasai pastoralism continues alongside wildlife conservation. This means the setting includes both the dramatic crater landscape and the cultural context of a living landscape.\n\nRoom categories are not reprinted here; Serena Hotels describes a range of stone-built rooms with crater or forest views. Guests should confirm the exact room category, view orientation, meal plan and current inclusions with the property or their operator before booking. The lodge is suited to travellers who want a comfortable, amenity-rich overnight stay on the crater rim before an early descent, rather than a remote wilderness camp.",
+      "practical_info": "The lodge sits on the western rim of the Ngorongoro Crater within the Ngorongoro Conservation Area. Access is via the Lodoare Gate (main gate) from the Arusha–Karatu road (approximately 160 km, 2 hours on tarmac from Arusha), then a graded road along the rim. Kilimanjaro International Airport (JRO) is approximately 55 km from Arusha. A 4x4 vehicle is essential for the final approach and for crater descent.\n\nNCAA gate hours are 06:00–18:00; the Lerai descent gate is ascent-only and the Seneto gate is descent-only (closes 16:00). A licensed guide is mandatory for every crater entry, and vehicles must carry standard safari equipment (jack, chain/rope, shovel/hoe, axe/panga). The NCAA conservation fee and Crater service fee (per vehicle, per entry) are separate from TANAPA park fees and are not included in the room rate; specific amounts are not published in accessible NCAA HTML and should be confirmed with the NCAA or your operator at the time of booking.\n\nAsk the lodge to confirm which meals, activities and transfers are included in your rate. Crater game drives typically start at 06:00 to maximise wildlife viewing; the highland rim setting can be cool before dawn and after dark, so bring layers. Tanzania entry requirements (visa, yellow fever certificate, passport validity) should be verified through official immigration sources before travel. Malaria risk is present in the wider northern circuit; discuss prophylaxis with a travel-health professional.",
+      "amenities": [
+        "Stone-built rooms with crater or forest views",
+        "Restaurant and bar",
+        "Lounge with crater rim outlook",
+        "Conference facilities",
+        "Gift shop",
+        "Laundry service"
+      ],
+      "price_label": "Upscale; rates vary by season and occupancy — confirm with Serena Hotels for current pricing",
+      "booking_url": "https://www.serenahotels.com/ngorongoro",
+      "source_url": "https://www.serenahotels.com/ngorongoro",
+      "research_sources": [
+        {
+          "label": "NCAA official site — Craters & Wildlife page listing six crater rim lodges including Ngorongoro Serena Lodge (built mid-1990s), 560 total beds",
+          "url": "https://www.ngorongorocrater.org/craters.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "Serena Hotels official site — Ngorongoro Serena Safari Lodge property page with JSON-LD structured data (location, coordinates, description, contact, 4-star rating, room types count)",
+          "url": "https://www.serenahotels.com/ngorongoro",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA official site — Regulations page (gate hours 06:00–18:00, licensed guide mandatory, speed limit 25 km/h, no off-road, max 5 vehicles at sighting, vehicle equipment requirements)",
+          "url": "https://www.ngorongorocrater.org/regulations.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA official site — Fees page (conservation fee + Crater service fee per vehicle per entry; specific amounts not in accessible HTML)",
+          "url": "https://www.ngorongorocrater.org/fees.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA official site — Information page (access: Arusha–Lodoare 160 km ~2 hours, JRO ~55 km to Arusha, 4x4 essential)",
+          "url": "https://www.ngorongorocrater.org/information.html",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "traveler_feedback": "No independently verified dated guest reviews at research time. Tripadvisor and Booking.com pages exist for this property but their reviews and live availability could not be independently checked; readers should confirm current guest experience directly on those platforms for their dates.",
+      "last_researched": "2026-12-03",
+      "status": "draft",
+      "rating": null,
+      "review_count": 0,
+      "hero_image_url": "",
+      "hero_image_alt": "No licensed property photograph available",
+      "gallery": []
     }
   ],
   "activities": [
@@ -6172,6 +6230,81 @@
         }
       ],
       "meta_description": "A boat cruise on the Chobe River along Chobe National Park's northern boundary. Dry-season elephant concentrations, hippos, crocodiles, 460+ birds. Morning and afternoon departures from Kasane. Confirm fees and schedule with your operator."
+    },
+    {
+      "slug": "ngorongoro-crater-game-drive",
+      "attraction_id": 68,
+      "name": "Ngorongoro Crater game drive",
+      "location_name": "Ngorongoro Conservation Area, Tanzania",
+      "listing_summary": "A full-day game drive into the Ngorongoro Crater from Arusha, Karatu or Mto Wa Mbu. The crater floor hosts 25,000+ resident animals including black rhino and one of Africa's densest lion populations. Confirm NCAA fees, gate hours, mandatory guide and vehicle requirements with your operator before booking.",
+      "detail_intro": "A full-day game drive into the Ngorongoro Crater from Arusha, Karatu or Mto Wa Mbu. The crater floor hosts 25,000+ resident animals including black rhino and one of Africa's densest lion populations. Confirm NCAA fees, gate hours, mandatory guide and vehicle requirements with your operator before booking.",
+      "full_description": "<p>The Ngorongoro Crater is the centrepiece of the Ngorongoro Conservation Area — the world's largest unbroken, unflooded volcanic caldera, 610 m deep with a 260 km² floor. UNESCO inscribed it as a mixed World Heritage Site in 1979. The Ngorongoro Conservation Area Authority (NCAA) reports 25,000+ large resident animals on the crater floor, including 26 black rhinoceros and a lion population of around 62, among the densest known in Africa.</p><h3>How the day runs</h3><p>A typical full-day safari tour departs from Arusha (approx. 3 hours each way), Karatu or Mto Wa Mbu, with pickup from your hotel or lodge. The GetYourGuide product operated by Jaynevy Tours describes a 12-hour day: road transfer to the Lodoare Gate, crater descent, approximately 5 hours of game driving on the crater floor, and the return journey. The operator includes a professional guide, hotel pickup and drop-off, entrance fees, lunch, bottled water and government taxes. The crater tour is a half-day on the floor; NCAA notes the permit is valid for one entry (half day) and the 18:00 exit deadline is strict.</p><p>Confirm your exact pickup location, departure time and whether the operator collects from your specific accommodation. The Jaynevy Tours listing offers pickup from Arusha, Karatu and Mto Wa Mbu — verify that your lodging is in the served area before booking.</p><h3>NCAA rules and requirements</h3><p>The NCAA regulations are specific and enforced: gate hours are 06:00–18:00 (Seneto Descent Gate closes at 16:00); a licensed guide is mandatory for Ngorongoro Crater visits; speed limit is 25 km/h in the NCA; no off-road driving; maximum five vehicles at a sighting. Vehicles must carry standard safari equipment (heavy-duty jack, chain/rope, shovel/hoe, axe/panga). These are not operator preferences — they are NCAA requirements that every visitor must follow.</p><h3>Fees and payment</h3><p>NCAA charges a conservation fee (by residency category) and a Crater service fee (per vehicle, per entry), which are separate from TANAPA park fees. The NCAA fees page lists the fee structure but does not publish specific current amounts in accessible HTML. Payment methods (card, cash, online) should be verified with your operator or NCAA before travel. The GetYourGuide product advertises entrance fees as included; confirm this covers both the conservation fee and the Crater service fee for your party.</p><h3>Seasonality and wildlife</h3><p>The dry season (May–October) concentrates wildlife on the crater floor; the rainy season (November–April) brings the wildebeest–zebra migration across the NCA's western plains (December–June), though the herds do not enter the crater itself. The crater's permanent water in Lake Magadi (often alkaline, attracting flamingos), Lerai Forest and open short-grass plains support year-round resident populations. The black rhino and dense lion population are the standout sightings, but the compact area means wildlife is generally easy to spot even on a short visit.</p><h3>Who it suits and traveller feedback</h3><p>This suits travellers comfortable with a long day (12 hours from Arusha), early starts and vehicle-based wildlife viewing. The compact crater floor makes it accessible for those with limited time, but the 3-hour each-way transfer from Arusha is a significant commitment. GetYourGuide reviews for the Jaynevy Tours product (4.1/5 from 10 reviews, checked 3 Dec 2026) are mixed: positive reviews highlight reliable Big Five sightings and professional guiding; critical reviews cite pickup delays (4:30 am promised, 5:30 am actual), driver distraction, and omitted Maasai cultural stops. Treat individual experiences as indicative, not guaranteed. Confirm current driver quality and pickup reliability with the operator before booking.</p><h3>What to pack</h3><ul><li>Sun hat, high-factor sunscreen, light long sleeves and water in a small bag.</li><li>Warm layer for cool early-morning starts and the crater rim (can be cooler than surrounding areas).</li><li>Binoculars and a camera with strap; dry pouch for phone and documents.</li><li>Comfortable closed shoes (not for walking, but for vehicle boarding and any rim viewpoint stops).</li><li>Any personal medication.</li></ul><p>Follow the guide's instructions at all times. Keep hands and objects inside the vehicle, do not reach for animals, and respect the five-vehicle limit at sightings. The NCAA requirement for a licensed guide means you cannot self-drive the crater descent.</p><p>For the wider conservation area context, see our <a href=\"/attractions/ngorongoro-conservation-area\">Ngorongoro Conservation Area guide</a>. For a gateway base, see the <a href=\"/countries/tanzania/karatu/\">Karatu local-destination guide</a> (draft). Nearby crater rim lodges are listed in the attraction guide.</p>",
+      "highlights": [
+        "Descend into the world's largest unbroken volcanic caldera (610 m deep, 260 km² floor)",
+        "25,000+ resident animals including 26 black rhino and one of Africa's densest lion populations (~62)",
+        "Full-day tour from Arusha, Karatu or Mto Wa Mbu with approximately 5 hours on the crater floor",
+        "Mandatory licensed guide, NCAA gate hours 06:00–18:00, strict 18:00 exit deadline"
+      ],
+      "best_time": "<p>The dry season (May–October) concentrates wildlife on the crater floor and offers reliable viewing. The rainy season (November–April) brings the wildebeest–zebra migration across the NCA's western plains (December–June), though herds do not enter the crater. The crater's permanent water and resident populations support year-round wildlife viewing. NCAA gate hours are 06:00–18:00 year-round; the Seneto Descent Gate closes at 16:00. An early start at gate opening maximises floor time before the 18:00 exit deadline. Treat seasonal guidance as a starting point and reconfirm current conditions, operator schedule and any weather-dependent cancellations with your operator for your exact travel dates.</p>",
+      "practical_info": "<h3>Confirm before you book</h3><ul><li><strong>Pickup and transfer</strong>: exact hotel/lodge pickup, departure time, and whether your accommodation is in the operator's served area (Arusha, Karatu, Mto Wa Mbu). The 3-hour each-way drive from Arusha is a significant part of the day.</li><li><strong>Fees</strong>: NCAA conservation fee (by residency) + Crater service fee (per vehicle, per entry), separate from TANAPA fees. Specific current amounts are not published in accessible HTML on the NCAA fees page — confirm with your operator or NCAA. The GetYourGuide product lists entrance fees as included; verify this covers both fees for your party.</li><li><strong>Guide and vehicle</strong>: licensed guide mandatory (NCAA requirement); vehicle must carry standard safari equipment (jack, chain/rope, shovel/hoe, axe/panga); speed limit 25 km/h; no off-road driving; max 5 vehicles at a sighting.</li><li><strong>Permit validity</strong>: NCAA permit is valid for one entry (half day); the 18:00 exit deadline is strict.</li><li><strong>Inclusions</strong>: the Jaynevy Tours product includes professional guide, hotel pickup/drop-off, entrance fees, lunch, bottled water, government taxes. It excludes flights, visa fees, travel insurance, tips, personal expenses, optional hot air balloon ($460), internal flights, accommodation.</li><li><strong>Cancellation</strong>: free up to 24 hours in advance; reserve-now-pay-later option available.</li></ul><h3>Entry and health</h3><p>Tanzania entry requirements vary by nationality. Check the <a href=\"https://www.immigration.go.tz/\">Tanzania Immigration Service Department</a> for current visa rules. Yellow fever vaccination certificate may be required if arriving from a transmission-risk country. Malaria prophylaxis is recommended — the NCA is a malaria area. The e-Visa portal was unreachable during this check (3 Dec 2026); no visa rules or fees are reprinted here. A confirmed booking is not a visa.</p>",
+      "hero_image_url": null,
+      "hero_image_alt": "No licensed activity-specific photograph available — zero-image honest draft",
+      "gallery": [],
+      "booking_url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+      "source_url": "https://www.ngorongorocrater.org/welcome.html",
+      "status": "draft",
+      "featured": false,
+      "sort_order": 106,
+      "last_researched": "2026-12-03",
+      "traveler_feedback": "<p>GetYourGuide reviews for Jaynevy Tours product 958851 (4.1/5 from 10 reviews, checked 3 Dec 2026): positive — Demetris (Cyprus, Sep 2026) 5/5: amazing tour, saw many animals, professional resolution of hotel miscommunication; Maria (US, Sep 2026) 5/5: saw all Big Five including white rhino; Melek (Switzerland, Sep 2026) 5/5: great guide, highly recommend. Critical — Christopher (US, Sep 2025) 3/5: disorganized pickup (4:30 am promised, 5:30 am actual), long transfers, confusion on return; Ata (Israel, Sep 2025) 2/5: driver distracted/rushed, Maasai culture not delivered; Chile traveler (Sep 2025) 2/5: rude/aggressive driver, Maasai culture missing. These are individual experiences, not guarantees. Confirm current driver quality and pickup reliability with the operator before booking.</p>",
+      "research_sources": [
+        {
+          "label": "NCAA welcome: multiple land use, UNESCO 1979, 8,292 km², Crater 260 km², 610 m deep, 25,000+ animals, 26 black rhino, ~62 lions; checked 3 Dec 2026",
+          "url": "https://www.ngorongorocrater.org/welcome.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA tourist information: access, gates, Lodoare Gate from Karatu ~15 km; checked 3 Dec 2026",
+          "url": "https://www.ngorongorocrater.org/information.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA regulations: gate hours 06:00–18:00 (Seneto 16:00), licensed guide mandatory, speed 25 km/h, no off-road, max 5 vehicles, vehicle equipment requirements; checked 3 Dec 2026",
+          "url": "https://www.ngorongorocrater.org/regulations.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA fees: conservation fee + Crater service fee (per vehicle), separate from TANAPA; specific amounts not in accessible HTML; permit valid half day; tariffs subject to change; checked 3 Dec 2026",
+          "url": "https://www.ngorongorocrater.org/fees.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA season: dry May–Oct, rainy Nov–Apr, migration Dec–Jun on western plains; checked 3 Dec 2026",
+          "url": "https://www.ngorongorocrater.org/season.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA craters: Olmoti, Empakaai, Oldonyo Lengai, Oldupai Gorge, 6 crater rim lodges; checked 3 Dec 2026",
+          "url": "https://www.ngorongorocrater.org/craters.html",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "UNESCO WHC Ngorongoro Conservation Area (ID 39): inscribed 1979, criteria vii, viii, ix, x, mixed site, 8,292 km²; checked 3 Dec 2026",
+          "url": "https://whc.unesco.org/en/list/39/",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "GetYourGuide exact product 958851: Jaynevy Tours, 12h, from €269, pickup Arusha/Karatu/Mto Wa Mbu, includes guide/pickup/entrance fees/lunch/water/taxes, 4.1/5 (10 reviews), free cancellation 24h, reserve now pay later; checked 3 Dec 2026",
+          "url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+          "checked_at": "2026-12-03"
+        },
+        {
+          "label": "Trek Africa Guide live attraction page (draft) and Karatu destination (draft); checked 3 Dec 2026",
+          "url": "https://trekafricaguide.com/attractions/ngorongoro-conservation-area/",
+          "checked_at": "2026-12-03"
+        }
+      ],
+      "meta_description": "A full-day game drive into the Ngorongoro Crater from Arusha, Karatu or Mto Wa Mbu. 25,000+ resident animals, black rhino, dense lions. NCAA fees, gate hours, mandatory guide and vehicle requirements — confirm with operator before booking."
     }
   ],
   "travel_articles": [
