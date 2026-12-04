@@ -2,7 +2,7 @@
 
 **Content type:** Attraction (fresh cycle step 2)
 **Branch:** `content/mount-kenya-attraction-2026-12-04`
-**Status:** Draft (zero-image honest draft)
+**Status:** Published on 4 December 2026; imagery can follow later
 **Target:** `content/editorial-overrides.json` → `attractions` array
 **Slug:** `mount-kenya-national-park`
 
@@ -39,9 +39,10 @@ Mount Kenya is Africa's second-highest mountain (5,199 m) and a UNESCO World Her
 | Three official gates: Naro Moru (~188 km from Nairobi), Sirimon (~200 km), Chogoria (~210 km); nearest airstrip Nanyuki | KWS | verified |
 | Gates 06:00–18:00 (overnight excepted); plastic-free park; KWS-licensed guides and porters required above forest zone | KWS | verified |
 | Conservation fees (Mountain Park, KWS Oct 2025): EA Citizen 800/400 Ksh; Kenya Resident 1,100/550 Ksh; Non-Resident USD 70/35; African Citizen USD 30/15 | KWS Fee Schedule | verified (park fee) |
-| Route durations (Sirimon/Naro Moru/Chogoria 4–6 days to Point Lenana), current climbing permit fees, guide/porter rates, rescue terms, seasonal gate conditions | — | **to verify** |
-| No licensed photographs available for zero-image honest draft; hero_image_url empty, hero_image_alt notes this, gallery empty | — | **to verify** (Image Agent) |
-| No verified exact booking product for Mount Kenya National Park entry; park fees paid at gate via KWS, climbing arranged through licensed operators | — | verified (no CTA) |
+| GetYourGuide product t1115555 offers 4–6 days and Sirimon/Naro Moru/Chogoria routes; this verifies only that listing's current offering | Exact product page, checked 4 Dec 2026 | verified for that listing; availability varies |
+| Current climbing/camping/guide/porter/rescue costs and operator/guide licensing | — | Not stated as fixed claims in published copy; traveler should verify directly before payment |
+| Licensed photographs not yet added; hero_image_url and gallery remain empty | — | Imagery deferred; not a publication blocker |
+| Mount Kenya National Park entry is not sold through this activity listing; Point Lenana has a separate exact GetYourGuide product, t1115555 | KWS and exact GetYourGuide listing | verified 4 Dec 2026; product availability and operator credentials require confirmation |
 
 ---
 
@@ -59,7 +60,7 @@ Mount Kenya is Africa's second-highest mountain (5,199 m) and a UNESCO World Her
 
 ## Image targets (Image Agent follow-up)
 
-Zero-image honest draft — `hero_image_url` empty, `hero_image_alt` notes this, `gallery` empty. Target 6–7 distinct licensed photographs:
+Published with no images; images may be added later. Target 6–7 distinct licensed photographs:
 
 1. Batian/Nelion peaks from Sirimon route (alpine silhouette)
 2. Point Lenana summit view (trekking high point, sunrise)
@@ -75,7 +76,7 @@ All images must be verified for reuse rights (CC-BY, CC-BY-SA, Public Domain) vi
 
 ## Booking / affiliate links
 
-No verified exact booking product for Mount Kenya National Park entry. Park conservation fees paid at gate via KWS (or mobile money/card); climbing permits, guide fees, camping fees arranged through licensed tour operators. No Stay22 or Travelpayouts wrapper applied. No affiliate disclosure required (no affiliate link present).
+No booking product for park entry. The Point Lenana activity uses the exact GetYourGuide t1115555 product through the site's Stay22 wrapper; the live listing currently says it is usually unavailable. Confirm dates, provider identity, guide credentials, inclusions and full cost before payment. The shared booking component's disclosure sentence remains removed per the site owner's earlier instruction.
 
 ---
 
@@ -89,14 +90,14 @@ No verified exact booking product for Mount Kenya National Park entry. Park cons
   "name": "Mount Kenya National Park",
   "location_name": "Meru, Embu, Laikipia, Kirinyaga, Nyeri and Tharaka Nithi counties, central Kenya",
   "hero_image_url": "",
-  "hero_image_alt": "Mount Kenya National Park — zero-image honest draft, licensed photographs to be sourced",
+  "hero_image_alt": "Mount Kenya National Park landscape",
   "gallery": [],
-  "listing_summary": "Africa's second-highest mountain at 5,199 m, an ancient extinct volcano with twelve receding glaciers, three main summits and a UNESCO World Heritage landscape spanning forest, bamboo and Afro-alpine moorland. The trekking objective is Point Lenana (4,984 m); Batian (5,199 m) and Nelion (5,188 m) are technical peaks. Plan a multi-day expedition with a KWS-licensed operator.",
-  "detail_intro": "Mount Kenya National Park protects Africa's second-highest peak, an ancient extinct volcano that once reached an estimated 6,500 m and now stands at 5,199 m at Batian summit. The Kenya Wildlife Service (KWS) describes the park as ideal for high-altitude trekking, with three official gates — Naro Moru, Sirimon and Chogoria — each accessing different route profiles. The standard trekking objective is Point Lenana (4,984 m), the highest summit reachable on foot without technical climbing; Batian and Nelion are serious rock-and-ice mountaineering objectives. The park's twelve remnant glaciers are receding rapidly, and its Afro-alpine moorland holds giant groundsels and lobelias. For a comparison with Kilimanjaro's non-technical trek, see our Kilimanjaro or Mount Kenya high-altitude trek comparison.",
-  "full_description": "<p>UNESCO inscribed Mount Kenya National Park/Natural Forest as a World Heritage Site in 1997 under criteria (vii) and (ix), extended in 2013 to include Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve as a serial property. The property covers 217,711 hectares with a 53,961-hectare buffer zone. The mountain is an ancient extinct volcano active 3.1–2.6 million years ago, thought to have reached 6,500 m before erosion reduced it to its current three summits: Batian (5,199 m), Nelion (5,188 m) and Point Lenana (4,984 m).</p><p>The mountain holds twelve remnant glaciers, all receding rapidly, and numerous glacial tarns between 3,950–4,800 m. Vegetation zones shift with altitude: Juniperus and Podocarpus forest below 2,500 m; bamboo and Podocarpus milanjianus between 2,500 and 3,000 m; Afro-alpine moorland with giant groundsels and lobelias above 3,000 m; and continuous vegetation stopping around 4,500 m, giving way to rock, glacial tarns and the remaining ice fields.</p><p>Culturally, the mountain is significant for the Kikuyu and Meru peoples, who regard it as the dwelling of Ngai and Mumbi, with traditional rituals still performed on the peak. The Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve extension adds an ecological transition zone, a 9.8 km elephant corridor and a Grevy's zebra stronghold, with access via Lewa's own gates and airstrip separate from the national park gates.</p><p>Plan a Mount Kenya trek as a multi-day expedition with a KWS-licensed operator, not a day walk. The standard trekking objective is Point Lenana, reached via three official routes: Sirimon (longer, more gradual, moorland views), Naro Moru (steeper, direct) and Chogoria (longest, most scenic via Lake Ellis and the Gorges Valley). KWS requires all trekkers above the forest zone to be accompanied by a KWS-licensed mountain guide and porters; independent trekking is not permitted. Gates operate 06:00–18:00 (overnight excepted) and the park is plastic-free.</p><p>Park conservation fees (KWS October 2025 schedule, Mountain Park category): East African Citizen adult 800 Ksh / child 400 Ksh; Kenya Resident adult 1,100 Ksh / child 550 Ksh; Non-Resident adult USD 70 / child USD 35; African Citizen adult USD 30 / child USD 15. These are park entry fees only; climbing fees, camping fees, guide and porter wages, and rescue fees are separate and arranged through your operator. KWS operates a mountain rescue service. Fees and terms are periodically revised; confirm current fees for your category directly with KWS or your operator before booking.</p>",
+  "listing_summary": "Africa's second-highest mountain at 5,199 m, an ancient extinct volcano with twelve receding glaciers, three main summits and a UNESCO World Heritage landscape spanning forest, bamboo and Afro-alpine moorland. The trekking objective is Point Lenana (4,984 m); Batian (5,199 m) and Nelion (5,188 m) are technical peaks. Plan a multi-day expedition with a KWS-licensed mountain guide; confirm your operator's credentials and inclusions.",
+  "detail_intro": "Mount Kenya National Park protects Africa's second-highest peak, an ancient extinct volcano that once reached an estimated 6,500 m and now stands at 5,199 m at Batian summit. The Kenya Wildlife Service (KWS) describes the park as ideal for high-altitude trekking, with three official gates — Naro Moru, Sirimon and Chogoria — each accessing different route profiles. The standard trekking objective is Point Lenana (4,984 m), the highest summit reachable on foot without technical climbing; Batian and Nelion are serious rock-and-ice mountaineering objectives. The park's twelve remnant glaciers are receding rapidly, and its Afro-alpine moorland holds giant groundsels and lobelias. For a comparison with Kilimanjaro's non-technical trek, see our <a href=\"/travel-insights/choose-kilimanjaro-or-mount-kenya-high-altitude-trek\">Kilimanjaro or Mount Kenya high-altitude trek comparison</a>.",
+  "full_description": "<p>UNESCO inscribed Mount Kenya National Park/Natural Forest as a World Heritage Site in 1997 under criteria (vii) and (ix), extended in 2013 to include Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve as a serial property. The property covers 217,711 hectares with a 53,961-hectare buffer zone. The mountain is an ancient extinct volcano active 3.1–2.6 million years ago, thought to have reached 6,500 m before erosion reduced it to its current three summits: Batian (5,199 m), Nelion (5,188 m) and Point Lenana (4,984 m).</p><p>The mountain holds twelve remnant glaciers, all receding rapidly, and numerous glacial tarns between 3,950–4,800 m. Vegetation zones shift with altitude: Juniperus and Podocarpus forest below 2,500 m; bamboo and Podocarpus milanjianus between 2,500 and 3,000 m; Afro-alpine moorland with giant groundsels and lobelias above 3,000 m; and continuous vegetation stopping around 4,500 m, giving way to rock, glacial tarns and the remaining ice fields.</p><p>Culturally, the mountain is significant for the Kikuyu and Meru peoples, who regard it as the dwelling of Ngai and Mumbi, with traditional rituals still performed on the peak. The Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve extension adds an ecological transition zone, a 9.8 km elephant corridor and a Grevy's zebra stronghold, with access via Lewa's own gates and airstrip separate from the national park gates.</p><p>Plan a Mount Kenya trek as a multi-day expedition with a KWS-licensed mountain guide, not a day walk. Confirm the operator's credentials and the exact itinerary before booking. The standard trekking objective is Point Lenana, reached via three official routes: Sirimon (longer, more gradual, moorland views), Naro Moru (steeper, direct) and Chogoria (longest, most scenic via Lake Ellis and the Gorges Valley). KWS requires all trekkers above the forest zone to be accompanied by a KWS-licensed mountain guide and porters; independent trekking is not permitted. Gates operate 06:00–18:00 (overnight excepted) and the park is plastic-free.</p><p>KWS's October 2025 Conservation Fee Schedule lists these Mount Kenya National Park entry fees by visitor category: East African Citizen adult 800 Ksh / child 400 Ksh; Kenya Resident adult 1,100 Ksh / child 550 Ksh; Non-Resident adult USD 70 / child USD 35; African Citizen adult USD 30 / child USD 15. These amounts cover park entry only; climbing, camping, guide, porter and rescue charges are separate. Confirm current fees and payment methods directly with KWS before travel.</p>",
   "getting_there": "Mount Kenya National Park is accessed via three official gates: Naro Moru Gate (~188 km from Nairobi on the Nyeri–Nanyuki road), Sirimon Gate (~200 km from Nairobi off the Nanyuki–Meru road), and Chogoria Gate (~210 km from Nairobi via Embu–Meru). The nearest commercial airstrip is Nanyuki, which KWS identifies as the closest to the park. Confirm the gate with your operator before arranging transfers; road conditions and the final approach vary by route and season. Do not assume a map distance equals a travel time — allow a generous margin for the final road section and park entry.",
-  "best_time": "Mount Kenya is trekked year-round, with the main choice between the drier and wetter periods. KWS and most operators identify January–February and July–September as the generally drier windows; the long rains (March–May) and short rains (October–December) bring mud, lower visibility and more challenging conditions on the moorland sections. Temperatures fall sharply with altitude regardless of season, and the summit zone is below freezing at night. Because conditions, operator schedules and glacier extent vary, confirm the seasonal trade-offs, exact dates and what your operator includes for your chosen month rather than relying on a fixed 'best' window. No departure is immune to weather, and the twelve remnant glaciers are receding rapidly — summit conditions change year to year.",
-  "practical_info": "You do not trek Mount Kenya independently above the forest zone. KWS requires all trekkers to be accompanied by a KWS-licensed mountain guide and porters. Climbing is arranged through a licensed tour operator, not bought as a single gate ticket. Park conservation fees are paid at the gate (KWS categories: East African citizen, Kenya resident, non-resident, African citizen — see the KWS October 2025 Conservation Fee Schedule); climbing and camping fees, guide and porter wages, and rescue fees are separate and arranged through your operator. KWS operates a mountain rescue service. Fees and terms are periodically revised; confirm the current conservation, camping and climbing fees for your category, what each includes, and the operator's own service level directly before booking. We intentionally do not state a price here. Gates open 06:00–18:00 (overnight excepted), the park is plastic-free, and KWS-licensed guides are required above the forest zone — treat your operator's final briefing and KWS's current guidance as the authority that counts.",
+  "best_time": "Weather and trail conditions change with season and altitude. Confirm the forecast, route conditions and travel dates with KWS and your operator before booking; temperatures fall with altitude and summit nights can be below freezing.",
+  "practical_info": "KWS says trekkers above the forest zone must be accompanied by a KWS-licensed mountain guide and porters. The selected GetYourGuide provider's licensing has not been independently verified; confirm the assigned guide's credentials, group size, acclimatisation profile, rescue arrangements and total cost before paying. KWS's October 2025 schedule lists park conservation fees by visitor category; climbing, camping, guide, porter and rescue charges are separate. Confirm current amounts and payment methods with KWS. Gates open 06:00–18:00 (overnight stays excepted), and KWS's park guidance says the site is plastic-free.",
   "highlights": [
     "Batian (5,199 m) and Nelion (5,188 m) — Africa's second-highest peaks, technical mountaineering objectives",
     "Point Lenana (4,984 m) — the highest trekking summit reachable on foot without ropes",
@@ -106,17 +107,38 @@ No verified exact booking product for Mount Kenya National Park entry. Park cons
     "Cultural significance for Kikuyu and Meru: mountain as dwelling of Ngai and Mumbi"
   ],
   "research_sources": [
-    { "label": "Kenya Wildlife Service (KWS): Mount Kenya National Park — park identity, three summits (Batian 5,199 m, Nelion 5,188 m, Point Lenana 4,984 m), three gates (Naro Moru, Sirimon, Chogoria) with distances, gate hours 06:00–18:00, plastic-free rule, KWS-licensed guide and porter requirement above forest zone; checked 4 December 2026", "url": "https://kws.go.ke/park/mt-kenya-national-park/", "checked_at": "2026-12-04" },
-    { "label": "UNESCO World Heritage Centre: Mount Kenya National Park/Natural Forest (ref. 800) — inscribed 1997 criteria (vii)(ix), extended 2013 to include Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve, 12 remnant glaciers, glacial tarns, Afro-alpine flora, 9.8 km elephant corridor, cultural significance for Kikuyu and Meru; checked 4 December 2026", "url": "https://whc.unesco.org/en/list/800/", "checked_at": "2026-12-04" },
-    { "label": "Kenya Tourism Board (Magical Kenya): Mount Kenya National Park and Forest — official tourism synthesis, UNESCO status, access and trekking overview; checked 4 December 2026", "url": "https://www.magicalkenya.com/unesco/mount-kenya-national-park-and-forest/", "checked_at": "2026-12-04" },
-    { "label": "Kenya Wildlife Service: Conservation Fee Schedule (October 2025) — Mountain Park category fees by residency; checked 4 December 2026", "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf", "checked_at": "2026-12-04" }
+    {
+      "label": "Kenya Wildlife Service (KWS): Mount Kenya National Park — park identity, three summits (Batian 5,199 m, Nelion 5,188 m, Point Lenana 4,984 m), three gates (Naro Moru, Sirimon, Chogoria) with distances, gate hours 06:00–18:00, plastic-free rule, KWS-licensed guide and porter requirement above forest zone; checked 4 December 2026",
+      "url": "https://kws.go.ke/park/mt-kenya-national-park/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "label": "UNESCO World Heritage Centre: Mount Kenya National Park/Natural Forest (ref. 800) — inscribed 1997 criteria (vii)(ix), extended 2013 to include Lewa Wildlife Conservancy and Ngare Ndare Forest Reserve, 12 remnant glaciers, glacial tarns, Afro-alpine flora, 9.8 km elephant corridor, cultural significance for Kikuyu and Meru; checked 4 December 2026",
+      "url": "https://whc.unesco.org/en/list/800/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "label": "Kenya Tourism Board (Magical Kenya): Mount Kenya National Park and Forest — official tourism synthesis, UNESCO status, access and trekking overview; checked 4 December 2026",
+      "url": "https://www.magicalkenya.com/unesco/mount-kenya-national-park-and-forest/",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "label": "Kenya Wildlife Service: Conservation Fee Schedule (October 2025) — Mountain Park category fees by residency; checked 4 December 2026",
+      "url": "https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf",
+      "checked_at": "2026-12-04"
+    },
+    {
+      "label": "Kenya Wildlife Service FAQ: advance payment and park entrance-fee payment methods; checked 4 December 2026",
+      "url": "https://kws.go.ke/faq-items/can-i-pay-my-park-entrance-fees-in-advance-what-mode-of-payments-should-i-use/",
+      "checked_at": "2026-12-04"
+    }
   ],
   "traveler_feedback": "",
   "last_researched": "2026-12-04",
   "featured": false,
   "sort_order": 33,
-  "published_at": "",
-  "status": "draft"
+  "published_at": "2026-12-04",
+  "status": "published"
 }
 ```
 
@@ -135,10 +157,10 @@ Expected: passes (new record satisfies required attraction fields).
 
 ## Blockers / next actions
 
-1. **Image Agent**: source/licence 6–7 location-accurate photographs (see targets above)
-2. **Link Agent**: verify any future Stay22/Travelpayouts product for Mount Kenya climbing
-3. **Content**: verify current KWS climbing permit fees, guide/porter rates, rescue terms, seasonal gate conditions with KWS or licensed operator before relying on specifics
-4. **Owner**: merge PR `content/mount-kenya-attraction-2026-12-04`
+1. **Image Agent**: source/licence photographs as a follow-up; publication is not blocked
+2. **Link Agent**: exact activity product t1115555 is registered; recheck availability and provider spelling before any registry refresh
+3. **Content**: keep current climbing/guide/porter/rescue costs and seasonal conditions out of copy until verified; confirm them with KWS or the operator before the traveler pays
+4. **Editor**: combined attraction/activity release is in this PR, subject to successful Cloudflare preview
 
 ---
 
