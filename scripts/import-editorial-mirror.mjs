@@ -1,9 +1,9 @@
-import { execFileSync } from 'node:child_process';
+// Server/build only. Never import this module from a browser script.
 import { loadPublishedTables } from '../src/lib/content-repository.mjs';
 
-if (process.env.CONTEXT === 'production' && process.env.BRANCH === 'main') {
-  const subject = execFileSync('git', ['log', '-1', '--format=%s'], { encoding: 'utf8' }).trim();
-  if (subject === 'Sync Trek Africa Guide CMS batch') {
-    await loadPublishedTables(undefined, new Date(), { importMirror: true });
-  }
+const isNetlifyProductionMain = process.env.CONTEXT === 'production' && process.env.BRANCH === 'main';
+const isCloudflareProductionMain = process.env.CF_PAGES === '1' && process.env.CF_PAGES_BRANCH === 'main';
+
+if (isNetlifyProductionMain || isCloudflareProductionMain) {
+  await loadPublishedTables(undefined, new Date(), { importMirror: true });
 }
