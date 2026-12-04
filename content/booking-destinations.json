@@ -86,11 +86,11 @@
     "les-paletuviers": {
       "url": "https://www.booking.com/hotel/sn/les-pala-c-tuviers.en-gb.html",
       "provider": "booking",
-      "title": "Les Palétuviers — Toubakouta, Senegal",
+      "title": "Les Pal\u00e9tuviers \u2014 Toubakouta, Senegal",
       "checked_at": "2026-11-18",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/sn/les-pala-c-tuviers.en-gb.html",
-        "summary": "Exact property detail identifies Les Palétuviers at Sine Saloum, Toubakouta, Senegal. 7.7/10 from 149 reviews.",
+        "summary": "Exact property detail identifies Les Pal\u00e9tuviers at Sine Saloum, Toubakouta, Senegal. 7.7/10 from 149 reviews.",
         "verification_2026-11-14": "Stay22 redirect chain lands on exact property detail page /hotel/sn/les-pala-c-tuviers.html (not searchresults.html). Full property detail confirmed: name, address, 149 reviews, room types (Bungalow, Family Room, Suite, Villa), facilities. Prior wrapper instability resolved.",
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: Stay22 allez/booking wraps of the exact Booking.com detail URL landed on Toubakouta search results (14 properties), not the property detail. Held until a wrapped exact-detail landing is verified.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
@@ -250,7 +250,7 @@
       "checked_at": "2026-11-11",
       "evidence": {
         "source_url": "https://www.cntraveler.com/hotels/zambia/luangwa-valley/mfuwe-lodge",
-        "summary": "Rechecked 11 November 2026: the property sells direct through The Bushcamp Company (Condé Nast Traveler lists it with \"Book Now at Bush Camp Company — Powered By: Bush Camp Company\"). Booking.com's Mfuwe results list only other lodges (Royal South Luangwa, Thornicroft, Mopani, Msandile) and Expedia's Mfuwe hotels/lodges guides omit the property; a generic booking.com/hotel/zm/mfuwe-lodge URL returned no listing content. Keep the CTA suppressed rather than substituting another lodge."
+        "summary": "Rechecked 11 November 2026: the property sells direct through The Bushcamp Company (Cond\u00e9 Nast Traveler lists it with \"Book Now at Bush Camp Company \u2014 Powered By: Bush Camp Company\"). Booking.com's Mfuwe results list only other lodges (Royal South Luangwa, Thornicroft, Mopani, Msandile) and Expedia's Mfuwe hotels/lodges guides omit the property; a generic booking.com/hotel/zm/mfuwe-lodge URL returned no listing content. Keep the CTA suppressed rather than substituting another lodge."
       }
     },
     "riad-rosemary": {
@@ -349,7 +349,7 @@
       "checked_at": "2026-11-12",
       "evidence": {
         "source_url": "https://www.booking.com/hotel/ug/fairway-amp-spa.en-gb.html",
-        "summary": "The exact Booking.com detail page identifies Fairway Boutique Hotel in Kampala, Uganda. Its property name and city were cross-checked against Fairway Hotel’s official site and the Agoda listing at Plot 3 Kafu Road, Nakasero. No live rate, availability, Booking.com review score or review count is used.",
+        "summary": "The exact Booking.com detail page identifies Fairway Boutique Hotel in Kampala, Uganda. Its property name and city were cross-checked against Fairway Hotel\u2019s official site and the Agoda listing at Plot 3 Kafu Road, Nakasero. No live rate, availability, Booking.com review score or review count is used.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: /hotel/ug/fairway-amp-spa.html (locale-free) rendered the exact Kampala detail with Reserve and 8.8/643 reviews once, then returned to Kampala searchresults.html on the next wrap. Alternating landing, so it stays held.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
       },
@@ -703,14 +703,14 @@
       "url": "https://www.getyourguide.com/en-gb/argana-l191087/marrakech-street-food-tour-with-a-local-guide-t490970/",
       "provider": "getyourguide",
       "title": "Marrakech: Street Food Tour with a Local Guide",
-      "operator": "Reiseführer Abdo",
+      "operator": "Reisef\u00fchrer Abdo",
       "rating": 4.8,
       "review_count": 4299,
       "checked_at": "2026-10-24",
-      "notes": "Exact product 490970. About three hours; Café Restaurant Argana start/finish; food and drinks included. Confirm selected date, accessibility and dietary arrangements; current price and availability vary.",
+      "notes": "Exact product 490970. About three hours; Caf\u00e9 Restaurant Argana start/finish; food and drinks included. Confirm selected date, accessibility and dietary arrangements; current price and availability vary.",
       "evidence": {
         "source_url": "https://www.getyourguide.com/en-gb/argana-l191087/marrakech-street-food-tour-with-a-local-guide-t490970/",
-        "summary": "Exact detail checked 2026-10-17 identifies product 490970 and provider Reiseführer Abdo, itinerary, duration, meeting point and inclusions. Displayed 4.8/5 from 4,104 reviews; September 2026 feedback includes positive experiences and practical caveats.",
+        "summary": "Exact detail checked 2026-10-17 identifies product 490970 and provider Reisef\u00fchrer Abdo, itinerary, duration, meeting point and inclusions. Displayed 4.8/5 from 4,104 reviews; September 2026 feedback includes positive experiences and practical caveats.",
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
       }
     },
@@ -762,7 +762,7 @@
       "notes": "Jozani-only nature walk with the entrance fee, guided forest and mangrove walk; earlier metadata places the meeting point at Jozani Forest itself while the current listing advertises pickup. Very small review sample (2 reviews); private group. Confirm pickup coverage and meeting arrangements before booking. No rate or availability claims published.",
       "checked_at": "2026-11-10",
       "evidence": {
-        "review_check": "Exact product (t968921) retrieved in a browser session 8 November 2026: 5/5 from 2 reviews, entrance fee + guided forest and mangrove walk. Platform's Jozani category listings confirmed the same product live 10 November 2026 (2–5 h, private group, pickup advertised, from USD 45). Direct fetch 403 (bot wall). Scores may change."
+        "review_check": "Exact product (t968921) retrieved in a browser session 8 November 2026: 5/5 from 2 reviews, entrance fee + guided forest and mangrove walk. Platform's Jozani category listings confirmed the same product live 10 November 2026 (2\u20135 h, private group, pickup advertised, from USD 45). Direct fetch 403 (bot wall). Scores may change."
       }
     },
     "sossusvlei-guided-dune-excursion": {
@@ -801,20 +801,20 @@
       "notes": "Half-day city circuit including Makola Market (45 min), Kwame Nkrumah Memorial Park & Mausoleum guided tour (45 min), Black Star Square guided tour (45 min), Arts Centre. Meeting point HQ9M+6V Accra. Not suitable for mobility impairments. Memorial Park portion is 45 minutes of a 6-hour tour.",
       "checked_at": "2026-11-13",
       "evidence": {
-        "review_check": "Exact product page opened and read live in a browser session 13 November 2026 (product ID 642241); 5.0/5 from 1 review (Alecia, US, 18 Apr 2026); From €60 per person, 6 hours, English host, free cancellation 24h; scores may change. Sample too small to be representative."
+        "review_check": "Exact product page opened and read live in a browser session 13 November 2026 (product ID 642241); 5.0/5 from 1 review (Alecia, US, 18 Apr 2026); From \u20ac60 per person, 6 hours, English host, free cancellation 24h; scores may change. Sample too small to be representative."
       }
     },
     "ouidah-ganvie-heritage-excursion": {
       "url": "https://www.getyourguide.com/ganvie-l241520/explore-ganvie-ouidah-at-the-heart-of-history-and-traditions-t1144752/",
       "provider": "getyourguide",
-      "title": "Explore Ganvié & Ouidah, at the heart of history and traditions",
+      "title": "Explore Ganvi\u00e9 & Ouidah, at the heart of history and traditions",
       "operator": "Wa Africa",
       "rating": 5,
       "review_count": 2,
-      "notes": "Seven-hour combined Cotonou departure: Ganvié and marine-life viewing for 2.5 hours, then lunch and a guided Ouidah walk for 4.5 hours. The exact product is review-limited; confirm pickup, boat, lifejackets, walking, admissions, accessibility and cancellation terms.",
+      "notes": "Seven-hour combined Cotonou departure: Ganvi\u00e9 and marine-life viewing for 2.5 hours, then lunch and a guided Ouidah walk for 4.5 hours. The exact product is review-limited; confirm pickup, boat, lifejackets, walking, admissions, accessibility and cancellation terms.",
       "checked_at": "2026-11-15",
       "evidence": {
-        "review_check": "Exact product page checked 15 November 2026: provider Wa Africa; 7 hours; small group max 5; pickup from eight Cotonou hotels; 2.5-hour Ganvié visit and 4.5-hour Ouidah visit; free cancellation up to 24 hours; displayed 5/5 from 2 reviews. Sample is too small to infer broad quality."
+        "review_check": "Exact product page checked 15 November 2026: provider Wa Africa; 7 hours; small group max 5; pickup from eight Cotonou hotels; 2.5-hour Ganvi\u00e9 visit and 4.5-hour Ouidah visit; free cancellation up to 24 hours; displayed 5/5 from 2 reviews. Sample is too small to infer broad quality."
       }
     },
     "tunis-carthage-sidi-bou-said-guided-walk": {
@@ -851,11 +851,11 @@
       "url": "https://www.getyourguide.com/s/?q=Merzouga+overnight+camel+trek",
       "provider": "getyourguide",
       "title": "Merzouga overnight camel trek search",
-      "notes": "Search URL for Merzouga-based overnight camel trek products. Exact product URL to be verified. Leading product: \"Merzouga Overnight in a Luxury Camp with Dinner & Camel Trek 1 - 2 days\" 4.9/5 (386 reviews), from €65, pickup available.",
+      "notes": "Search URL for Merzouga-based overnight camel trek products. Exact product URL to be verified. Leading product: \"Merzouga Overnight in a Luxury Camp with Dinner & Camel Trek 1 - 2 days\" 4.9/5 (386 reviews), from \u20ac65, pickup available.",
       "checked_at": "2026-12-01",
       "evidence": {
         "source_url": "https://www.getyourguide.com/s/?q=Merzouga",
-        "summary": "Search results show multiple Merzouga-based overnight camel trek products. Leading product displays 4.9/5 from 386 reviews, from €65, with pickup available. Exact product URL not yet verified; search URL used as interim.",
+        "summary": "Search results show multiple Merzouga-based overnight camel trek products. Leading product displays 4.9/5 from 386 reviews, from \u20ac65, with pickup available. Exact product URL not yet verified; search URL used as interim.",
         "verification_2026_12_01": "GetYourGuide search for 'Merzouga' returned 500+ results including Merzouga-based overnight camel trek products. Exact product detail page not yet verified via browser click-through."
       },
       "status": "hold",
@@ -876,13 +876,30 @@
         "secondary_source_url": "https://introducingtanzania.com/1-kilimanjaro-5-days-hiking-marangu-joining-tour/",
         "verification_limits": "Direct GetYourGuide product-page inspection was blocked by an automated access challenge. Confirm live dates, current price, currency, required park fees and total at checkout with the provider before booking."
       }
+    },
+    "ngorongoro-crater-game-drive": {
+      "url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+      "provider": "getyourguide",
+      "title": "Ngorongoro Crater full-day safari tour",
+      "operator": "Jaynevy Tours",
+      "rating": 4.1,
+      "review_count": 10,
+      "notes": "Pickup from Arusha, Karatu or Mto Wa Mbu. Includes guide, pickup/drop-off, entrance fees, lunch, water, taxes. NCAA fees not itemised \u2014 confirm scope with operator. Pickup reliability issues reported in reviews (4:30am promised, 5:30am actual).",
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+        "review_check": "GYG product t958851: Jaynevy Tours, 12h, from \u20ac269, pickup Arusha/Karatu/Mto Wa Mbu, includes guide/pickup/entrance fees/lunch/water/taxes, 4.1/5 from 10 reviews, free cancellation 24h, reserve now pay later; checked 4 Dec 2026",
+        "ncaa_verification": "NCAA regulations (gate hours 06:00\u201318:00, licensed guide mandatory, speed 25 km/h, no off-road, max 5 vehicles, vehicle equipment) \u2014 checked 4 Dec 2026 via https://www.ngorongorocrater.org/regulations.html",
+        "fee_structure": "NCAA conservation fee + Crater service fee (per vehicle, per entry), separate from TANAPA; specific amounts not in accessible HTML \u2014 checked 4 Dec 2026 via https://www.ngorongorocrater.org/fees.html"
+      }
     }
   },
   "attractions": {
     "djanet-and-tassili": {
       "url": "https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/",
       "provider": "getyourguide",
-      "title": "Djanet: 4-Day Desert Adventure in Tassili N’Ajjer",
+      "title": "Djanet: 4-Day Desert Adventure in Tassili N\u2019Ajjer",
       "operator": "Cozy Vibes Travel Algeria",
       "rating": null,
       "review_count": 0,
@@ -940,11 +957,11 @@
     "ouidah-and-ganvie": {
       "url": "https://www.getyourguide.com/ganvie-l241520/explore-ganvie-ouidah-at-the-heart-of-history-and-traditions-t1144752/",
       "provider": "getyourguide",
-      "title": "Explore Ganvié & Ouidah, at the heart of memory and traditions",
+      "title": "Explore Ganvi\u00e9 & Ouidah, at the heart of memory and traditions",
       "operator": "Wa Africa",
       "rating": 5,
       "review_count": 1,
-      "notes": "Combines Ganvié and Ouidah. Only one review was available when checked; confirm pickup, boat safety equipment and the heritage itinerary.",
+      "notes": "Combines Ganvi\u00e9 and Ouidah. Only one review was available when checked; confirm pickup, boat safety equipment and the heritage itinerary.",
       "checked_at": "2026-10-11",
       "status": "review-limited"
     },
@@ -983,7 +1000,7 @@
       "operator": "Travel with ziggy",
       "rating": 5,
       "review_count": 1,
-      "notes": "Full-day Saloum excursion from Dakar/Petite Côte. Only one review was available when checked; confirm road transfers, boat arrangements and inclusions.",
+      "notes": "Full-day Saloum excursion from Dakar/Petite C\u00f4te. Only one review was available when checked; confirm road transfers, boat arrangements and inclusions.",
       "checked_at": "2026-10-11",
       "status": "review-limited"
     },
