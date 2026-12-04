@@ -2227,5 +2227,70 @@
       }
     ],
     "published_at": "2026-12-04"
+  },
+  {
+    "slug": "mto-wa-mbu",
+    "country_slug": "tanzania",
+    "name": "Mto wa Mbu",
+    "category": "Town and safari gateway",
+    "hero_title": "Mto wa Mbu: a working town beside Lake Manyara",
+    "listing_summary": "A practical northern Tanzania stop for Lake Manyara access, locally arranged cultural visits and onward safari travel towards Karatu.",
+    "overview": "Mto wa Mbu is a working town at the entrance to Lake Manyara National Park. Tanzania National Parks’ 2023 Lake Manyara visitor material lists guesthouses in Mto wa Mbu outside the park, while its facilities map shows the park and nearby localities as part of one travel area. That makes Mto wa Mbu a useful place to consider when you want to sleep near a Lake Manyara visit rather than treating the park as a short detour from a more distant base.\n\nThe town also has locally organised cultural tourism. Mto wa Mbu Cultural Tourism describes guided walks and visits connected with farms, markets, local food and artisans. These are arranged experiences, not a general invitation to enter homes or photograph people; ask the local organiser what is appropriate and available, and follow each participant's lead. The practical choice is between a park-focused stop, a locally guided visit, or a night that helps break up a longer northern-circuit transfer.",
+    "highlights": [
+      "A town-side base at the entrance to Lake Manyara National Park",
+      "TANAPA’s 2023 Lake Manyara visitor material lists guesthouses outside the park in Mto wa Mbu",
+      "Locally arranged walks and farm or market visits through Mto wa Mbu Cultural Tourism",
+      "A pickup point for the published Ngorongoro Crater day-drive activity"
+    ],
+    "access_summary": "Tanzania National Parks 2024 Lake Manyara facilities map places Mto wa Mbu among the settlements and park facilities in the area. The Mto wa Mbu Cultural Tourism organisation describes the town as being at the park entrance, and its guide office is in the town centre. Confirm your current transfer, exact meeting point and road conditions with your lodge or operator; this guide does not state a drive time. The published Ngorongoro Crater game-drive activity lists Mto wa Mbu among its pickup areas, but travellers should confirm that their specific accommodation is served before booking.",
+    "best_time": "No single best month is claimed here. Choose dates around the park visit and your wider northern Tanzania route, then check current park conditions and the local organiser's availability for any cultural visit. Tour schedules, access and transport can change; confirm them directly for your dates.",
+    "planning_tips": "Decide first whether your priority is Lake Manyara, a locally guided town visit, or a transfer day towards Karatu and the Ngorongoro area. Ask the community tourism organiser directly what a visit includes, how long it takes, what it costs and whether the route suits your group; none of those details are assumed here. For a park stay, compare the town's guesthouses with accommodation inside the park and check each property's location and transfer arrangement. For the Ngorongoro day drive, use the linked activity page and confirm pickup from your exact lodging. Treat cultural visits as hosted experiences: ask before taking photographs, respect requests to keep areas private, and do not expect residents to perform for visitors.",
+    "attraction_slugs": [],
+    "activity_slugs": [
+      "ngorongoro-crater-game-drive"
+    ],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "plan-first-ngorongoro-crater-visit"
+    ],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 31,
+    "status": "published",
+    "last_researched": "2026-12-04",
+    "research_sources": [
+      {
+        "label": "Tanzania National Parks: Lake Manyara National Park visitor material - outside-park guesthouses in Mto wa Mbu and Karatu; checked 4 December 2026",
+        "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1689747542-TNPGENBROCHSWA2023.pdf",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Tanzania National Parks: Lake Manyara National Park existing tourist facilities map (GIS unit, May 2024) - Mto wa Mbu and surrounding park facilities; checked 4 December 2026",
+        "url": "https://tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf#page=42",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Mto wa Mbu Cultural Tourism: organisation description and visit themes - town at the park entrance; locally guided farm, market and artisan visits; checked 4 December 2026",
+        "url": "https://mtowambuculturaltourism.org/mission-poverty-alleviation-in-rural-communities-while-maintaining-gender-balance-and-raising-local-community-participation-in-the-tourism-in-order-to-enhance-economic-empowerment-ecological-cult/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Trek Africa Guide: published Ngorongoro Crater game-drive activity - lists Mto wa Mbu among pickup areas; checked 4 December 2026",
+        "url": "https://trekafricaguide.com/activities/ngorongoro-crater-game-drive/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Trek Africa Guide: published first-visit Ngorongoro travel insight - relevant planning context and Karatu comparison; checked 4 December 2026",
+        "url": "https://trekafricaguide.com/travel-insights/plan-first-ngorongoro-crater-visit/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "GetYourGuide: Ngorongoro Crater: Full-Day Safari Tour (product 958851) - current listing includes Mto Wa Mbu pickup and drop-off options; checked 4 December 2026",
+        "url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "published_at": "2026-12-04"
   }
 ]
