@@ -520,6 +520,10 @@
     },
     {
       "slug": "ngorongoro-conservation-area",
+      "region_id": 14,
+      "country_id": 53,
+      "name": "Ngorongoro Conservation Area",
+      "listing_summary": "Explore Tanzania’s Ngorongoro Conservation Area, a living highland landscape centred on the crater, Oldupai Gorge and Maasai pastoralism.",
       "detail_intro": "The Ngorongoro Conservation Area is a rare protected landscape where wildlife, semi-nomadic Maasai pastoralists and human history share the same 8,292 km². The centrepiece is the Ngorongoro Crater — the world's largest unbroken, unflooded volcanic caldera — whose 260 km² floor supports one of Africa's densest predator populations, including a small but significant black rhino group. Unlike a national park, the NCA operates on a multiple-land-use model established in 1959: conservation, tourism and Maasai livestock grazing coexist by design. A visit here is less about ticking off a checklist and more about understanding how that balance works in practice.",
       "full_description": "Ngorongoro's main crater formed when a giant volcano, possibly as high as Kilimanjaro, exploded and collapsed around three million years ago. The crater floor sits 610 m below the rim and holds permanent water in Lake Magadi (often alkaline, attracting flamingos), Lerai Forest and open short-grass plains where most of the 25,000+ large resident animals concentrate. The NCAA reports 26 black rhinoceros and a lion population of around 62 — among the densest known anywhere. Outside the main crater, the NCA includes Olmoti Crater (known for waterfalls), Empakaai Crater (with a deep soda lake), the active volcano Oldonyo Lengai (Mountain of God, last major eruption 2007), and the Oldupai Gorge archaeological site where the Leakeys uncovered some of the earliest hominid remains. The legendary wildebeest–zebra migration crosses the NCA's western plains between December and June, though the herds do not enter the crater itself.\n\nThe multiple-land-use philosophy is not a slogan: Maasai cattle graze alongside zebra on the crater rim and highland pastures, and NCAA policy gives equal weight to pastoralist welfare, conservation and tourism revenue. Visitors should understand that this is a living landscape, not a fenced sanctuary. Cultural visits to Maasai bomas are offered near the crater rim and at Gibbs Farm near Karatu; choose hosts who explain the arrangement and agree photography expectations in advance.",
       "getting_there": "The main road gateway is Lodoare Entrance Gate on the eastern rim, 160 km from Arusha (about two hours on tarmac as of the NCAA's latest guidance). From Karatu on the western side, Loduare Gate is roughly 15 km. The Seneto Descent Gate (descent only, closes 16:00) and Lerai Ascent Gate (ascent only) serve the crater floor; Lemala (Sopa) Gate allows both descent and ascent. A 4x4 vehicle is essential once you leave the main tarmac. Fly-in travellers use Kilimanjaro International Airport (JRO), ~55 km from Arusha, then charter to Lake Manyara (LKY) or Seronera airstrips, followed by road transfer. Confirm the correct gate and airstrip with your lodge or operator before booking flights.",
@@ -6321,7 +6325,7 @@
     },
     {
       "slug": "ngorongoro-crater-game-drive",
-      "attraction_id": 68,
+      "attraction_id": "repo:attractions:ngorongoro-conservation-area",
       "name": "Ngorongoro Crater game drive",
       "location_name": "Ngorongoro Conservation Area, Tanzania",
       "listing_summary": "A full-day game drive into the Ngorongoro Crater from Arusha, Karatu or Mto Wa Mbu. The crater floor hosts 25,000+ resident animals including black rhino and one of Africa's densest lion populations. Confirm NCAA fees, gate hours, mandatory guide and vehicle requirements with your operator before booking.",
