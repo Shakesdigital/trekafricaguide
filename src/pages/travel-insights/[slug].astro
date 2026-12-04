@@ -13,13 +13,17 @@ export async function getStaticPaths() {
 }
 const { story } = Astro.props;
 const sidebar = relatedSidebar(model, story, 'insight');
+const hasAffiliateLink = /stay22\.com\/allez\//i.test(story.body || '');
 ---
 <SiteLayout model={model} title={story.meta_title || story.title} description={story.meta_description || story.excerpt} image={story.meta_image_url || story.hero_image_url}>
   <section class="section"><div class="container article-container"><Breadcrumbs items={[{ label: 'Travel Insights', href: '/travel-insights' }, { label: story.title }]} />
     <header class="article-heading"><p class="eyebrow">{story.category}{story.read_time ? ` · ${story.read_time}` : ''}</p><h1>{story.title}</h1><p class="article-deck">{story.excerpt}</p></header>
     <ImageSlot src={story.hero_image_url} alt={story.hero_image_alt || story.title} class="article-cover" />
     <div class="detail-grid article-detail-grid">
-      <div class="article-body rich-text" set:html={sanitizeRichText(story.body || '', { allowImages: true })} />
+      <div>
+        {hasAffiliateLink && <p class="affiliate-disclosure">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>}
+        <div class="article-body rich-text" set:html={sanitizeRichText(story.body || '', { allowImages: true })} />
+      </div>
       {(sidebar.stories.length > 0 || sidebar.video) && <aside class="detail-rail" aria-label="Related reading and video"><SidebarExtras {...sidebar} /></aside>}
     </div>
   </div></section>
@@ -28,6 +32,7 @@ const sidebar = relatedSidebar(model, story, 'insight');
 <style>
   .article-detail-grid { margin-top: 2.5rem; }
   .article-body { margin: 0; min-width: 0; }
+  .affiliate-disclosure { margin: 0 0 1rem; font-size: .875rem; line-height: 1.5; color: var(--muted); }
   @media (max-width: 819px) { .article-detail-grid { display: flex; flex-direction: column; } .article-detail-grid .detail-rail { order: 1; } }
   .article-body :global(figure) { margin: 2rem 0; }
   .article-body :global(img) { display: block; max-width: 100%; width: 100%; height: auto; max-height: 44rem; object-fit: contain; border-radius: .75rem; }
