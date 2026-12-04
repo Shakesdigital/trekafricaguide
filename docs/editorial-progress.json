@@ -3138,6 +3138,10 @@
     ],
     "status": "draft_excluded_from_publication",
     "next_category": "destination",
-    "next_action": "Source the image set and verify current local visit logistics before any publication; keep this record draft until then."
+    "next_action": "Source the image set and verify current local visit logistics before any publication; keep this record draft until then.",
+    "branch": "content/mto-wa-mbu-destination-2026-12-04",
+    "pull_request": 59,
+    "pull_request_url": "https://github.com/Shakesdigital/trekafricaguide/pull/59",
+    "merged": false
   }
 }
