@@ -3102,5 +3102,46 @@
         "archive_home": "Travel insights archive and homepage should list the new story after Netlify unblocks"
       }
     }
+  },
+  "destination_mto_wa_mbu": {
+    "id": "mto-wa-mbu",
+    "category": "local-destinations",
+    "started": "2026-12-04",
+    "latest_run_note": "Scheduled 4.5-hour editorial run; destination selected after today's five-type Ngorongoro publication completed the prior cycle.",
+    "selection_evidence": "No Mto wa Mbu local-destination record existed on origin/main; TANAPA visitor material identifies guesthouses in the town outside Lake Manyara National Park, the TANAPA facilities map places the town in the park area, and the local cultural tourism organisation documents hosted visits. Published Ngorongoro game-drive activity lists Mto wa Mbu pickups.",
+    "scope": "New Mto wa Mbu destination draft focused on choosing a town-side Lake Manyara base, arranging community-hosted visits respectfully, and confirming exact pickup for the Ngorongoro day drive. No unsupported rates, schedules, visitor rules or transfer durations stated.",
+    "files": [
+      "content/local-destinations.json",
+      "docs/editorial-research/2026-12-04-mto-wa-mbu-destination.md",
+      "docs/editorial-progress.json"
+    ],
+    "images": 0,
+    "image_followup": "Source and license six distinct Mto wa Mbu destination images: town/market street, Lake Manyara park entrance area, rice-growing landscape, red bananas/market produce, locally guided farm walk (with permission), and town view towards the Rift Valley escarpment. Verify identity, location, creator, license and alt text for every image.",
+    "booking_cta": "No direct destination booking link; destination templates have no booking surrogate. Links to the published Ngorongoro day-drive activity, which lists Mto wa Mbu pickups, and the related first-visit planning insight.",
+    "relationships": {
+      "country_slug": "tanzania",
+      "attraction_slugs": [],
+      "activity_slugs": [
+        "ngorongoro-crater-game-drive"
+      ],
+      "accommodation_slugs": [],
+      "travel_insight_slugs": [
+        "plan-first-ngorongoro-crater-visit"
+      ]
+    },
+    "key_facts_checked": "TANAPA visitor material (guesthouses in Mto wa Mbu and Karatu outside Lake Manyara NP) and TANAPA GIS facilities map checked 4 Dec 2026; Mto wa Mbu Cultural Tourism organisation page (town at park entrance and its own locally guided visit themes) checked 4 Dec 2026; live activity and insight re-read 4 Dec 2026.",
+    "to_verify_before_publication": [
+      "Current transfer/road conditions and exact meeting points",
+      "Community-tour route, duration, schedule, fees and group arrangements for intended dates",
+      "Current guesthouse locations and booking terms",
+      "Six destination-specific licensed images"
+    ],
+    "status": "draft_excluded_from_publication",
+    "next_category": "destination",
+    "next_action": "Source the image set and verify current local visit logistics before any publication; keep this record draft until then.",
+    "branch": "content/mto-wa-mbu-destination-2026-12-04",
+    "pull_request": 59,
+    "pull_request_url": "https://github.com/Shakesdigital/trekafricaguide/pull/59",
+    "merged": false
   }
 }
