@@ -6,4 +6,6 @@ const isCloudflareProductionMain = process.env.CF_PAGES === '1' && process.env.C
 
 if (isNetlifyProductionMain || isCloudflareProductionMain) {
   await loadPublishedTables(undefined, new Date(), { importMirror: true });
+} else {
+  console.info('CMS mirror skipped: outside a production main build.');
 }
