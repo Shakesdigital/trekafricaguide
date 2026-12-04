@@ -17,7 +17,6 @@ const views = bookingPresentations(listing, offers, { affiliateId });
         </details>}
       </div>)}
     </div>
-    <p class="booking-panel__disclosure">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>
     <p class="booking-panel__terms">Check current availability, inclusions, permits and cancellation terms before booking.</p>
   </> : <p>A verified booking link for this specific listing is not yet available.</p>}
 </div>
@@ -27,7 +26,6 @@ const views = bookingPresentations(listing, offers, { affiliateId });
   .booking-panel__actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .booking-panel .booking-panel__cta { display: flex; width: 100%; min-height: 3.1rem; height: auto; padding: .85rem 1rem; border-radius: .55rem; box-sizing: border-box; line-height: 1.4; white-space: normal; overflow-wrap: normal; }
   .booking-panel__terms { font-size: .85rem; line-height: 1.6; margin: 1rem 0 0; color: var(--muted); }
-  .booking-panel__disclosure { font-size: .85rem; line-height: 1.6; margin: 1rem 0 0; color: var(--muted); }
   .booking-panel__details { margin-top: .85rem; font-size: .85rem; }
   .booking-panel__details summary { cursor: pointer; font-weight: 700; }
 </style>

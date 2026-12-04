@@ -2113,5 +2113,179 @@
       "https://upload.wikimedia.org/wikipedia/commons/1/1a/Train_station_Windhoek_%282018%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/4/44/Vue_a%C3%A9rienne_des_environs_de_Windhoek_%287%29.jpg"
     ]
+  },
+  {
+    "slug": "karatu",
+    "country_slug": "tanzania",
+    "name": "Karatu",
+    "category": "Safari gateway",
+    "hero_title": "Karatu: the highland gateway to Ngorongoro Crater",
+    "listing_summary": "A small farming town on the western rim of the Ngorongoro Conservation Area, where most Crater visits start and where the Iraqw market adds a weekly cultural dimension.",
+    "overview": "Karatu sits at around 1,800 m on the volcanic highlands that form the western edge of the Ngorongoro Conservation Area in northern Tanzania. It is the practical gateway for most visitors entering the Ngorongoro Crater via the Loduare Gate, which is roughly 15 km from town. The town grew around the crossroads between the Arusha–Karatu road (B144) and the tracks leading to Lake Manyara National Park and the Serengeti, making it a natural overnight stop for the northern circuit.\n\nThe Ngorongoro Conservation Area, inscribed as a UNESCO World Heritage Site in 1979 (extended 2010), is a multiple-land-use area where wildlife coexists with semi-nomadic Maasai pastoralists. The Crater itself is a 260 km² caldera floor teeming with resident wildlife, including one of East Africa's densest lion populations and a small but significant black rhino population. Unlike a national park, the NCA allows human settlement and grazing; the distinction matters for understanding permitted activities and fee structures.\n\nKaratu's weekly Iraqw market (on the 7th and 25th of each month) brings livestock, handicrafts, food and pottery from surrounding villages and is a rare opportunity to see a functioning highland market rather than a tourist-oriented craft stall. Coffee farms dot the surrounding slopes, and several lodges offer plantation walks. The town has basic services — banks, a hospital, fuel, supermarkets and a busy bus station — but it is a working agricultural centre, not a tourist hub.",
+    "highlights": [
+      "Primary road gateway to Ngorongoro Crater via Loduare Gate (~15 km from town)",
+      "Iraqw market on the 7th and 25th of each month — livestock, handicrafts, pottery, food",
+      "Coffee farm visits on the surrounding volcanic slopes",
+      "Elephant Cave (nearby) — a cultural and historical site used by the Iraqw",
+      "Convenient overnight base for combining Ngorongoro Crater with Lake Manyara and the Serengeti"
+    ],
+    "access_summary": "By road: Karatu is about 160 km (2.5–3 hours) from Arusha on the B144, and ~90 km (1.5–2 hours) from the Serengeti's Naabi Hill Gate area via the Olduvai Gorge road. The Loduare Gate to Ngorongoro Crater is ~15 km from town on a surfaced road; allow 30–45 minutes for the gate formalities and the descent road. By air: the nearest airstrip is Lake Manyara (LKY), ~30 km from Karatu, with scheduled flights from Arusha, Zanzibar and Dar es Salaam; Manyara airstrip transfers to Karatu lodges take ~45 minutes. There is no commercial airport in Karatu itself.\n\nNCAA (Ngorongoro Conservation Area Authority) entry fees and Crater service fees are separate from TANAPA park fees and are paid at Loduare Gate or via the NCAA online portal. The Crater service fee (per vehicle, per entry) is additional to the conservation fee. Fee schedules change; confirm current rates with your operator or NCAA before travel. The Wikivoyage guide for Karatu notes that the TANAPA card for Ngorongoro entry can only be paid at the Exim Bank branch in Karatu — verify current payment methods with NCAA.",
+    "best_time": "The Ngorongoro Conservation Area is a year-round destination, but conditions on the Crater floor and the highland roads vary. Dry season (June–October) offers reliable road access, shorter grass for wildlife viewing and cold highland nights (can drop below 10 °C at Karatu's elevation). The short rains (November–December) and long rains (March–May) can make the Crater descent road slippery and the highland tracks muddy, but the Crater floor remains accessible and the landscape is green. The migration does not enter the Crater; resident populations are the draw. Match your dates to the wider northern circuit plan — if combining with Serengeti, the Serengeti seasonal window drives the decision.",
+    "planning_tips": "Plan at least one full day for the Crater: an early start (gate opens 06:00) maximises floor time before the mandatory exit by 18:00. The Crater service fee is per vehicle per entry; a half-day visit still pays the full fee. If your itinerary includes Lake Manyara, the park gate is ~45 minutes from Karatu and works well as a morning or afternoon add-on. For Serengeti combinations, the Naabi Hill Gate is ~1.5–2 hours from Karatu; do not attempt a same-day Crater-to-Serengeti transfer with a game drive in between.\n\nConfirm with your operator: current NCAA conservation fee, Crater service fee, payment method (card/cash/online), Loduare Gate hours, and whether your lodge includes any fees. Carry warm layers for early Crater descents and highland evenings. If visiting the Iraqw market (7th/25th), allow a morning in town and ask before photographing people or livestock. Book lodges well ahead for July–September and December–January; Karatu's lodge inventory is limited and fills early.",
+    "attraction_slugs": [
+      "ngorongoro-conservation-area"
+    ],
+    "activity_slugs": [],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "plan-first-east-africa-safari"
+    ],
+    "last_researched": "2026-12-03",
+    "research_sources": [
+      {
+        "label": "UNESCO World Heritage Centre: Ngorongoro Conservation Area (ID 39) — inscribed 1979, extended 2010, multiple land use, 8,292 km², wildlife and Maasai coexistence, Crater 260 km², black rhino, lion density; checked 3 December 2026",
+        "url": "https://whc.unesco.org/en/list/39/",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "label": "Wikivoyage: Karatu — gateway town at ~1,800 m, Loduare Gate ~15 km, Iraqw market 7th/25th monthly, bus station, banks (Exim Bank for TANAPA card), Giraffe Executive Inn, Kudu Campsite, Octagon Safari Lodge, Elephant Cave, coffee farms; checked 3 December 2026",
+        "url": "https://en.wikivoyage.org/wiki/Karatu",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "label": "Tanzania Tourism: Northern Circuit destinations — Ngorongoro Conservation Area, Lake Manyara, Serengeti, Tarangire; Karatu as gateway town; checked 3 December 2026",
+        "url": "https://www.tanzaniatourism.com/destinations/northern-circuit",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "label": "Tanzania Tourism: Conservation Areas — Ngorongoro Conservation Area overview, multiple land use, UNESCO listing; checked 3 December 2026",
+        "url": "https://www.tanzaniatourism.com/destinations/conservation-areas/ngorongoro",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "sort_order": 30,
+    "status": "published",
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "draft_notes": "Research-complete draft, intentionally excluded from publication until a relevant, rights-cleared destination image and gallery are sourced. No booking/affiliate link has been added. Ngorongoro Conservation Area attraction record does not yet exist in the catalogue (to be created in a future attraction run); current relationships reference a placeholder slug. Prices, current NCAA fee schedule, gate hours, payment methods, road conditions and Crater descent rules must be checked with NCAA or a licensed operator for the travel dates.",
+    "published_at": "2026-12-04"
+  },
+  {
+    "slug": "maasai-mara",
+    "country_slug": "kenya",
+    "name": "Maasai Mara",
+    "category": "Wildlife destination",
+    "hero_title": "Maasai Mara: plan around the reserve and its neighbouring conservancies",
+    "listing_summary": "A wide savannah landscape in Narok County, where the National Reserve and surrounding community conservancies have distinct management and visitor arrangements.",
+    "overview": "The Maasai Mara National Reserve sits within the larger Greater Maasai Mara Ecosystem in south-western Kenya. The reserve is the northern section of the transboundary Mara-Serengeti ecosystem, while the wider landscape also includes community conservancies and non-protected land. That distinction matters when choosing a camp: a stay in the reserve, the Mara Triangle or a neighbouring conservancy can mean different access arrangements and activities.\n\nNarok County Government manages the reserve. The Mara Triangle is managed by the Mara Conservancy on the county's behalf, while the wider ecosystem is coordinated with the Maasai Mara Wildlife Conservancies Association and other public partners. The region is not one uniform safari area, so choose where you want to spend most of your time before settling on accommodation or transfers.\n\nWildlife movement connects the Mara with Tanzania's Serengeti, and the area is known for its grasslands, river systems and seasonal movement of large herbivores. The movement is natural and variable: a particular crossing or sighting cannot be promised for a fixed date or location. A useful itinerary leaves room for the landscape beyond a single migration headline.",
+    "highlights": [
+      "The National Reserve and the surrounding conservancies form different parts of the wider Greater Maasai Mara Ecosystem",
+      "The Mara Triangle is a separately managed sector of the National Reserve",
+      "The Mara-Serengeti ecosystem links wildlife movement across the Kenya-Tanzania border",
+      "The Sand, Talek and Mara rivers shape the reserve's grassland and riverine landscape"
+    ],
+    "access_summary": "The Greater Maasai Mara Ecosystem is a broad area with road and air access networks rather than a single arrival point. Let the location of your camp determine the transfer plan, entrance arrangements and any onward flight or drive. Ask the property or tour operator which management area it is in, which gate or airstrip serves it, and how long the transfer is expected to take on your dates. Confirm current road conditions and entry requirements directly with the responsible authority; do not assume one ticket or set of arrangements covers the reserve and every neighbouring conservancy.",
+    "best_time": "The Narok County ecosystem plan describes long rains generally in April and May and shorter rains in November and December, while noting that rainfall varies across the landscape and between years. Seasonal wildlife movements also vary. If your dates are tied to a particular part of the migration, discuss current conditions and the likely route with your operator, and keep expectations flexible. The Mara remains a broad wildlife landscape beyond any one migration window.",
+    "planning_tips": "First decide whether you want to stay in the National Reserve, the Mara Triangle or a community conservancy around it. Ask the lodge or operator to identify the management area, explain which activities are included, and confirm the applicable tickets, transfers and current rules before paying. Do not assume that arrangements in one area apply everywhere.\n\nAllow enough time for the transfer to your chosen base and for game drives within that area; the region's scale makes a one-night stop a different experience from a multi-night stay. For a balloon flight, check the operator's launch point, weather policy and what the price includes on your dates. The linked attraction, activity and stay records give starting points for comparing the existing catalogue. Confirm all current details with the responsible authority and booking provider before travel.",
+    "attraction_slugs": [
+      "maasai-mara"
+    ],
+    "activity_slugs": [
+      "maasai-mara-balloon-safari"
+    ],
+    "accommodation_slugs": [
+      "governors-camp"
+    ],
+    "travel_insight_slugs": [],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 29,
+    "status": "published",
+    "last_researched": "2026-12-02",
+    "research_sources": [
+      {
+        "label": "UNESCO World Heritage Centre, State Party Tentative List: Maasai Mara Game Reserve - reserve size, management sectors, Greater Mara landscape and rainfall caveat; checked 2 December 2026",
+        "url": "https://whc.unesco.org/en/tentativelists/6679/",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Narok County Government, Service Charter - county Tourism and Wildlife Department mandate to manage the reserve; checked 2 December 2026",
+        "url": "https://narok.go.ke/wp-content/uploads/2025/02/SERVICE-CHARTER-POSTER-29.7-BY-63CM.pdf",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "County Government of Narok and partner agencies, Greater Maasai Mara Ecosystem Management Plan 2023-2032 - reserve, conservancies and non-protected area as distinct components; road and air access network; checked 2 December 2026",
+        "url": "https://narok.go.ke/wp-content/uploads/2023/04/GMME-Management-Plan-200320238_compressed.pdf",
+        "checked_at": "2026-12-02"
+      },
+      {
+        "label": "Trek Africa Guide Kenya catalogue - published Maasai Mara attraction, balloon activity and Governors Camp accommodation record used for internal relationships; checked 2 December 2026",
+        "url": "https://trekafricaguide.com/countries/kenya/",
+        "checked_at": "2026-12-02"
+      }
+    ],
+    "published_at": "2026-12-04"
+  },
+  {
+    "slug": "mto-wa-mbu",
+    "country_slug": "tanzania",
+    "name": "Mto wa Mbu",
+    "category": "Town and safari gateway",
+    "hero_title": "Mto wa Mbu: a working town beside Lake Manyara",
+    "listing_summary": "A practical northern Tanzania stop for Lake Manyara access, locally arranged cultural visits and onward safari travel towards Karatu.",
+    "overview": "Mto wa Mbu is a working town beside Lake Manyara National Park. Tanzania National Parks’ 2024 facilities map shows the town and nearby park facilities within one travel area. If you want to stay near a Lake Manyara visit, consider the town as a possible base and confirm current accommodation and access directly.\n\nThe town also has locally organised cultural tourism. Mto wa Mbu Cultural Tourism describes guided walks and visits connected with farms, markets, local food and artisans. These are arranged experiences, not a general invitation to enter homes or photograph people; ask the local organiser what is appropriate and available, and follow each participant's lead. The practical choice is between a park-focused stop, a locally guided visit, or a night that helps break up a longer northern-circuit transfer.",
+    "highlights": [
+      "A town-side base at the entrance to Lake Manyara National Park",
+      "A town-side option to compare for a Lake Manyara visit; confirm current accommodation and access",
+      "Locally arranged walks and farm or market visits through Mto wa Mbu Cultural Tourism",
+      "A pickup point for the published Ngorongoro Crater day-drive activity"
+    ],
+    "access_summary": "Tanzania National Parks 2024 Lake Manyara facilities map places Mto wa Mbu among the settlements and park facilities in the area. The Mto wa Mbu Cultural Tourism organisation describes the town as being at the park entrance, and its guide office is in the town centre. Confirm your current transfer, exact meeting point and road conditions with your lodge or operator; this guide does not state a drive time. The published Ngorongoro Crater game-drive activity lists Mto wa Mbu among its pickup areas, but travellers should confirm that their specific accommodation is served before booking.",
+    "best_time": "No single best month is claimed here. Choose dates around the park visit and your wider northern Tanzania route, then check current park conditions and the local organiser's availability for any cultural visit. Tour schedules, access and transport can change; confirm them directly for your dates.",
+    "planning_tips": "Decide first whether your priority is Lake Manyara, a locally guided town visit, or a transfer day towards Karatu and the Ngorongoro area. Ask the community tourism organiser directly what a visit includes, how long it takes, what it costs and whether the route suits your group; none of those details are assumed here. For a park stay, compare accommodation in Mto wa Mbu with options in the surrounding area; check each property's current location, park access and transfer arrangement directly. This guide does not verify individual properties or current availability. For the Ngorongoro day drive, use the linked activity page and confirm pickup from your exact lodging. Treat cultural visits as hosted experiences: ask before taking photographs, respect requests to keep areas private, and do not expect residents to perform for visitors.",
+    "attraction_slugs": [],
+    "activity_slugs": [
+      "ngorongoro-crater-game-drive"
+    ],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "plan-first-ngorongoro-crater-visit"
+    ],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 31,
+    "status": "published",
+    "last_researched": "2026-12-04",
+    "research_sources": [
+      {
+        "label": "Tanzania National Parks: Lake Manyara National Park existing tourist facilities map (GIS unit, May 2024) - Mto wa Mbu and surrounding park facilities; checked 4 December 2026",
+        "url": "https://tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf#page=42",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Mto wa Mbu Cultural Tourism: organisation description and visit themes - town at the park entrance; locally guided farm, market and artisan visits; checked 4 December 2026",
+        "url": "https://mtowambuculturaltourism.org/mission-poverty-alleviation-in-rural-communities-while-maintaining-gender-balance-and-raising-local-community-participation-in-the-tourism-in-order-to-enhance-economic-empowerment-ecological-cult/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Trek Africa Guide: published Ngorongoro Crater game-drive activity - lists Mto wa Mbu among pickup areas; checked 4 December 2026",
+        "url": "https://trekafricaguide.com/activities/ngorongoro-crater-game-drive/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Trek Africa Guide: published first-visit Ngorongoro travel insight - relevant planning context and Karatu comparison; checked 4 December 2026",
+        "url": "https://trekafricaguide.com/travel-insights/plan-first-ngorongoro-crater-visit/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "GetYourGuide: Ngorongoro Crater: Full-Day Safari Tour (product 958851) - current listing includes Mto Wa Mbu pickup and drop-off options; checked 4 December 2026",
+        "url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "published_at": "2026-12-04"
   }
 ]
