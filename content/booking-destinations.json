@@ -891,6 +891,23 @@
         "summary": "Exact product 958851, Jaynevy Tours, 12h, from €269, pickup Arusha/Karatu/Mto Wa Mbu. Includes: professional guide, hotel pickup/drop-off, entrance fees, lunch, bottled water, government taxes. Excludes: flights, visa fees, travel insurance, tips, personal expenses, optional hot air balloon ($460), internal flights, accommodation. Free cancellation up to 24 hours. Reserve now & pay later. Rating 4.1/5 from 10 reviews (checked 3 Dec 2026). Mixed feedback: positive on Big Five sightings and guiding; critical on pickup delays (4:30am→5:30am), driver distraction, omitted Maasai culture. Confirm current driver quality and pickup reliability with operator before booking.",
         "review_check": "Exact product and review aggregate retrieved 3 December 2026; scores may change. Individual reviews recorded in research ledger 2026-12-03-ngorongoro-crater-game-drive-activity.md."
       }
+    },
+    "mount-kenya-point-lenana-trek": {
+      "url": "https://www.getyourguide.com/chogoria-l218639/mount-kenya-4-day-guided-hike-to-point-lenana-t1115555/",
+      "provider": "getyourguide",
+      "title": "Mount Kenya: 4-Day Guided Hike to Point Lenana",
+      "operator": "Go Mountkenya Expedition",
+      "rating": null,
+      "review_count": null,
+      "notes": "Choice of Sirimon, Naro Moru, or Chogoria routes; 4–6 day duration. Operator licensing (KWS) not independently verified via official KWS directory. Confirm guide licensing, group size, acclimatisation profile, and total cost including park fees before booking.",
+      "checked_at": "2026-12-04",
+      "status": "active",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/chogoria-l218639/mount-kenya-4-day-guided-hike-to-point-lenana-t1115555/",
+        "verification_2026_12_04": "GYG product t1115555: Go Mountkenya Expedition, 4–6 days, from €1,387, choice of Sirimon/Naro Moru/Chogoria routes, reaches Point Lenana (4,985m), private group, pickup included, live tour guide (EN/FR/IT/ES/SW), free cancellation 24h, reserve now pay later; checked 4 Dec 2026 via browser",
+        "operator_licensing_note": "KWS official site (kws.go.ke) does not publish a directory of licensed trekking operators. Operator claims KWS-licensed guides on GYG listing; not independently verified via authoritative KWS source.",
+        "kws_fee_structure": "KWS Conservation Fee Schedule (Oct 2025): Park entry USD 70 non-resident adult; climbing/camping/guide/porter/rescue fees separate and arranged through operator — confirmed via kws.go.ke/park/mt-kenya-national-park/ checked 4 Dec 2026"
+      }
     }
   },
   "attractions": {
