@@ -2113,5 +2113,61 @@
       "https://upload.wikimedia.org/wikipedia/commons/1/1a/Train_station_Windhoek_%282018%29.jpg",
       "https://upload.wikimedia.org/wikipedia/commons/4/44/Vue_a%C3%A9rienne_des_environs_de_Windhoek_%287%29.jpg"
     ]
+  },
+  {
+    "slug": "karatu",
+    "country_slug": "tanzania",
+    "name": "Karatu",
+    "category": "Safari gateway",
+    "hero_title": "Karatu: the highland gateway to Ngorongoro Crater",
+    "listing_summary": "A small farming town on the western rim of the Ngorongoro Conservation Area, where most Crater visits start and where the Iraqw market adds a weekly cultural dimension.",
+    "overview": "Karatu sits at around 1,800 m on the volcanic highlands that form the western edge of the Ngorongoro Conservation Area in northern Tanzania. It is the practical gateway for most visitors entering the Ngorongoro Crater via the Loduare Gate, which is roughly 15 km from town. The town grew around the crossroads between the Arusha–Karatu road (B144) and the tracks leading to Lake Manyara National Park and the Serengeti, making it a natural overnight stop for the northern circuit.\n\nThe Ngorongoro Conservation Area, inscribed as a UNESCO World Heritage Site in 1979 (extended 2010), is a multiple-land-use area where wildlife coexists with semi-nomadic Maasai pastoralists. The Crater itself is a 260 km² caldera floor teeming with resident wildlife, including one of East Africa's densest lion populations and a small but significant black rhino population. Unlike a national park, the NCA allows human settlement and grazing; the distinction matters for understanding permitted activities and fee structures.\n\nKaratu's weekly Iraqw market (on the 7th and 25th of each month) brings livestock, handicrafts, food and pottery from surrounding villages and is a rare opportunity to see a functioning highland market rather than a tourist-oriented craft stall. Coffee farms dot the surrounding slopes, and several lodges offer plantation walks. The town has basic services — banks, a hospital, fuel, supermarkets and a busy bus station — but it is a working agricultural centre, not a tourist hub.",
+    "highlights": [
+      "Primary road gateway to Ngorongoro Crater via Loduare Gate (~15 km from town)",
+      "Iraqw market on the 7th and 25th of each month — livestock, handicrafts, pottery, food",
+      "Coffee farm visits on the surrounding volcanic slopes",
+      "Elephant Cave (nearby) — a cultural and historical site used by the Iraqw",
+      "Convenient overnight base for combining Ngorongoro Crater with Lake Manyara and the Serengeti"
+    ],
+    "access_summary": "By road: Karatu is about 160 km (2.5–3 hours) from Arusha on the B144, and ~90 km (1.5–2 hours) from the Serengeti's Naabi Hill Gate area via the Olduvai Gorge road. The Loduare Gate to Ngorongoro Crater is ~15 km from town on a surfaced road; allow 30–45 minutes for the gate formalities and the descent road. By air: the nearest airstrip is Lake Manyara (LKY), ~30 km from Karatu, with scheduled flights from Arusha, Zanzibar and Dar es Salaam; Manyara airstrip transfers to Karatu lodges take ~45 minutes. There is no commercial airport in Karatu itself.\n\nNCAA (Ngorongoro Conservation Area Authority) entry fees and Crater service fees are separate from TANAPA park fees and are paid at Loduare Gate or via the NCAA online portal. The Crater service fee (per vehicle, per entry) is additional to the conservation fee. Fee schedules change; confirm current rates with your operator or NCAA before travel. The Wikivoyage guide for Karatu notes that the TANAPA card for Ngorongoro entry can only be paid at the Exim Bank branch in Karatu — verify current payment methods with NCAA.",
+    "best_time": "The Ngorongoro Conservation Area is a year-round destination, but conditions on the Crater floor and the highland roads vary. Dry season (June–October) offers reliable road access, shorter grass for wildlife viewing and cold highland nights (can drop below 10 °C at Karatu's elevation). The short rains (November–December) and long rains (March–May) can make the Crater descent road slippery and the highland tracks muddy, but the Crater floor remains accessible and the landscape is green. The migration does not enter the Crater; resident populations are the draw. Match your dates to the wider northern circuit plan — if combining with Serengeti, the Serengeti seasonal window drives the decision.",
+    "planning_tips": "Plan at least one full day for the Crater: an early start (gate opens 06:00) maximises floor time before the mandatory exit by 18:00. The Crater service fee is per vehicle per entry; a half-day visit still pays the full fee. If your itinerary includes Lake Manyara, the park gate is ~45 minutes from Karatu and works well as a morning or afternoon add-on. For Serengeti combinations, the Naabi Hill Gate is ~1.5–2 hours from Karatu; do not attempt a same-day Crater-to-Serengeti transfer with a game drive in between.\n\nConfirm with your operator: current NCAA conservation fee, Crater service fee, payment method (card/cash/online), Loduare Gate hours, and whether your lodge includes any fees. Carry warm layers for early Crater descents and highland evenings. If visiting the Iraqw market (7th/25th), allow a morning in town and ask before photographing people or livestock. Book lodges well ahead for July–September and December–January; Karatu's lodge inventory is limited and fills early.",
+    "attraction_slugs": [
+      "ngorongoro-conservation-area"
+    ],
+    "activity_slugs": [],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "plan-first-east-africa-safari"
+    ],
+    "last_researched": "2026-12-03",
+    "research_sources": [
+      {
+        "label": "UNESCO World Heritage Centre: Ngorongoro Conservation Area (ID 39) — inscribed 1979, extended 2010, multiple land use, 8,292 km², wildlife and Maasai coexistence, Crater 260 km², black rhino, lion density; checked 3 December 2026",
+        "url": "https://whc.unesco.org/en/list/39/",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "label": "Wikivoyage: Karatu — gateway town at ~1,800 m, Loduare Gate ~15 km, Iraqw market 7th/25th monthly, bus station, banks (Exim Bank for TANAPA card), Giraffe Executive Inn, Kudu Campsite, Octagon Safari Lodge, Elephant Cave, coffee farms; checked 3 December 2026",
+        "url": "https://en.wikivoyage.org/wiki/Karatu",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "label": "Tanzania Tourism: Northern Circuit destinations — Ngorongoro Conservation Area, Lake Manyara, Serengeti, Tarangire; Karatu as gateway town; checked 3 December 2026",
+        "url": "https://www.tanzaniatourism.com/destinations/northern-circuit",
+        "checked_at": "2026-12-03"
+      },
+      {
+        "label": "Tanzania Tourism: Conservation Areas — Ngorongoro Conservation Area overview, multiple land use, UNESCO listing; checked 3 December 2026",
+        "url": "https://www.tanzaniatourism.com/destinations/conservation-areas/ngorongoro",
+        "checked_at": "2026-12-03"
+      }
+    ],
+    "sort_order": 30,
+    "status": "draft",
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "draft_notes": "Research-complete draft, intentionally excluded from publication until a relevant, rights-cleared destination image and gallery are sourced. No booking/affiliate link has been added. Ngorongoro Conservation Area attraction record does not yet exist in the catalogue (to be created in a future attraction run); current relationships reference a placeholder slug. Prices, current NCAA fee schedule, gate hours, payment methods, road conditions and Crater descent rules must be checked with NCAA or a licensed operator for the travel dates."
   }
 ]
