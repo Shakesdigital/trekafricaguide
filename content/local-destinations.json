@@ -1755,7 +1755,7 @@
       "Historical and archaeological sites (Masorini, Thulamela) beyond game viewing",
       "Day-visitor caps at peak times -- advance booking essential"
     ],
-    "access_summary": "Choose the entrance gate after choosing the camp, then arrange the flight or road transfer that serves it. SANParks publishes gate details, distances and travel-time guidance. Do not use a road-navigation arrival estimate as permission to drive after gate closure. Skukuza Airport (SZK) has scheduled flights from Johannesburg and Cape Town; Hoedspruit (HDS) and Phalaborwa (PHW) serve the central and northern gates. If combining Kruger with Cape Town or another distant region, allow for the domestic connection and an overnight buffer where needed. A current operational note: SANParks advised the Skukuza Rest Camp Main Gate will be temporarily closed from 2 November to 4 December 2026 for maintenance -- check SANParks notifications for your dates.",
+    "access_summary": "Choose the entrance gate after choosing the camp, then arrange the flight or road transfer that serves it. SANParks publishes gate details, distances and travel-time guidance. Do not use a road-navigation arrival estimate as permission to drive after gate closure. Skukuza Airport (SZK) has scheduled flights from Johannesburg and Cape Town; Hoedspruit (HDS) and Phalaborwa (PHW) serve the central and northern gates. If combining Kruger with Cape Town or another distant region, allow for the domestic connection and an overnight buffer where needed. SANParks announced that the Skukuza Rest Camp Gate reopened on 20 November 2026 after structural repairs. Check SANParks notices for any later operational changes.",
     "best_time": "Ask about the seasonal conditions in the area you plan to use, rather than assuming the whole park behaves identically. Wildlife is free-ranging throughout the year. Day length and gate hours change seasonally: SANParks' gate table opens entrances at 05:30 in summer months and 06:00 in winter, closing between 17:30 and 18:30 by month. Public holidays and long weekends are when the daily visitor threshold can exclude non-resident day guests, so the authority's advance-booking advice matters most then. Kruger sits in a malaria-endemic area; SANParks asks visitors to consult a travel doctor before their trip. Resident doctors are based at Skukuza (+27 13 735 5638) for visitors who fall ill in the park.",
     "planning_tips": "SANParks limits day-visitor numbers and offers advance day bookings. Overnight bookings and day visits have different arrangements. Carry the identification required for entry: a completed Gate Registration and Indemnity Form handed to the gate official with identification (ID or passport) for South African, SADC and international visitors. Remain in vehicles except at designated places and respect camp closing times. For self-catering accommodation, plan shopping and meals before arrival. Quote comparisons should separate conservation fees, accommodation, food, vehicle hire and guided activities. Confirm current park notices before finalizing a route. A guided drive moves the navigation, timing and animal-spotting work to a local guide; it does not remove the park rules, conservation fees or gate logistics.",
     "attraction_slugs": [
@@ -1774,7 +1774,7 @@
     "hero_image_url": "",
     "hero_image_alt": "",
     "gallery": [],
-    "last_researched": "2026-11-21",
+    "last_researched": "2026-12-05",
     "research_sources": [
       {
         "label": "SANParks: Kruger National Park -- area, history, rest camps, gates, self-drive model, gate hours, day-visitor rules, malaria, wildlife (checked 21 November 2026)",
@@ -1789,11 +1789,11 @@
         "url": "https://www.gov.uk/foreign-travel-advice/south-africa/entry-requirements"
       },
       {
-        "label": "Live Trek Africa Guide: Kruger National Park attraction -- self-drive model, gate hours, SANParks day-visit rules, Skukuza gate closure notice, 9-image gallery (checked 21 November 2026)",
+        "label": "Live Trek Africa Guide: Kruger National Park attraction - live route and linked content checked 5 December 2026",
         "url": "https://trekafricaguide.com/attractions/kruger-national-park/"
       },
       {
-        "label": "Live Trek Africa Guide: Kruger National Park game drive activity -- SANParks self-drive vs guided, gate registration, day-visit caps, Skukuza maintenance closure, GetYourGuide t433574 booking (checked 21 November 2026)",
+        "label": "Live Trek Africa Guide: Kruger National Park game drive activity - live route and booking CTA checked 5 December 2026",
         "url": "https://trekafricaguide.com/activities/kruger-national-park-game-drive/"
       },
       {
@@ -1803,6 +1803,11 @@
       {
         "label": "Live Trek Africa Guide: South Africa country page -- frames Kruger as major safari destination, Destinations rail shows only Cape Town (checked 21 November 2026)",
         "url": "https://trekafricaguide.com/countries/south-africa/"
+      },
+      {
+        "label": "SANParks: Skukuza Rest Camp Gate reopened on 20 November 2026 after structural repairs; checked 5 December 2026",
+        "url": "https://www.sanparks.org/news/skukuza-rest-camp-gate-re-opens-to-visitors",
+        "checked_at": "2026-12-05"
       }
     ],
     "sort_order": 2,
