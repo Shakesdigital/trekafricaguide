@@ -298,8 +298,8 @@
     "image_followup": "Six distinct licensed subjects: Skukuza rest camp riverfront, self-drive vehicle on tarred road with wildlife, Olifants River viewpoint, Masorini archaeological site, white rhino on basalt flats, Lake Panic bird hide. Licensed-reuse review only; no substitutes.",
     "booking_cta": "None by design: destination pages carry no hotel-booking surrogate; booking texture flows through Kruger Shalati stay guide and Kruger game drive activity GetYourGuide link.",
     "key_facts_checked": "SANParks Kruger page (area 19,485 km², 12 main rest camps, self-drive model, gate hours, day-visitor caps, malaria) and Wikipedia (147 mammals, 507 birds, four veld types, rivers, Skukuza) — both checked 21 Nov 2026. UK FCDO South Africa entry requirements (passport 30 days post-departure, 2 blank pages, visa-free 90 days, yellow fever if from risk country, traveller declaration from 1 Jul 2026, cash declaration) — checked 21 Nov 2026. Live Trek pages (South Africa country, Kruger attraction, Kruger game drive, Kruger Shalati) — all checked 21 Nov 2026. SANParks reopening notice checked 5 Dec 2026: Skukuza Rest Camp Gate reopened 20 Nov 2026 after structural repairs.",
-    "build_checks": "No new build was needed for this live-status reconciliation. Latest Cloudflare Pages production deployment 4aeb0c18 succeeded from main commit b1cac259; route returned HTTP 200.",
-    "cms": "Supabase editorial_documents shows local_destinations/kruger as published with source_commit b1cac259.",
+    "build_checks": "Cloudflare Pages production deployment eb22d582-6253-4846-93cf-aa81f27a74fc succeeded from main commit 527ef55ecfc512a11660e97750322da2171ef50f. Kruger destination and game-drive routes returned HTTP 200; the outdated closure notice is absent. JSON/source assertions passed; no test suite run.",
+    "cms": "Supabase editorial_documents confirms local_destinations/kruger and activities/kruger-national-park-game-drive are published with source_commit 527ef55ecfc512a11660e97750322da2171ef50f.",
     "next_category": "attraction",
     "next_action": "Kruger live notice corrected; attraction is next in the daily cycle. Six-subject image follow-up remains open.",
     "status": "published_live_verified",
@@ -310,16 +310,16 @@
       "push_result": "success",
       "pushed_at": "2026-11-21",
       "live_url": "https://trekafricaguide.com/countries/south-africa/kruger/",
-      "live_http_status": "200 (Cloudflare Pages production)",
+      "live_http_status": "200 (Cloudflare Pages production; content release verified 2026-12-05)",
       "checked_at": "2026-12-05",
       "live_checks": {
-        "detail": "HTTP 200 at the published Kruger destination route; served by Cloudflare Pages production deployment 4aeb0c18 from main commit b1cac259.",
-        "country_rail": "South Africa country page route was not part of this status check.",
-        "cards": "Source record status is published; existing related attraction, activity and accommodation slugs remain in source."
+        "detail": "Kruger destination and game-drive routes both return HTTP 200; both state the Skukuza Rest Camp Gate reopened on 20 November 2026 and omit the obsolete 2 Nov?4 Dec closure. Verified after Cloudflare production deployment eb22d582-6253-4846-93cf-aa81f27a74fc.",
+        "country_rail": "South Africa country page route not checked in this correction.",
+        "cards": "Game-drive Stay22 CTA still encodes exact GetYourGuide product t433574."
       },
-      "current_production_commit": "b1cac2592df966cd495c913fd690c1114724e68b",
-      "cloudflare_deployment_id": "4aeb0c18-72d4-45ba-8272-f7ff46b64396",
-      "cloudflare_deployment_url": "https://4aeb0c18.trekafricaguide.pages.dev"
+      "content_release_commit": "527ef55ecfc512a11660e97750322da2171ef50f",
+      "content_release_deployment_id": "eb22d582-6253-4846-93cf-aa81f27a74fc",
+      "content_release_deployment_url": "https://eb22d582.trekafricaguide.pages.dev"
     }
   },
   "previous_deliverable_correction": {
