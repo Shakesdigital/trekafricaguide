@@ -42,19 +42,18 @@ const bookableActivities = destination.activities.filter((activity) =>
       <div class="detail-section"><h2>Best time to visit</h2><EditorialText text={destination.best_time} /></div>
       <div class="detail-section"><h2>Planning your stay</h2><EditorialText text={destination.planning_tips} attractions={destination.attractions} /></div>
     </div>
-    <aside class="detail-rail"><div class="info-panel"><p class="eyebrow">Country guide</p><h3><a href={country.internalUrl}>{country.name}</a></h3><p>Plan the wider route, then choose the places and stays that fit your visit.</p></div><SidebarExtras {...sidebar} /></aside>
+    <aside class="detail-rail">
+      {bookableActivities.map((activity) => <div class="info-panel">
+        <p class="eyebrow">{activity.name || activity.title}</p>
+        <BookingOffers listing={activity} offers={activity.bookingOffers || []} />
+      </div>)}
+      <div class="info-panel"><p class="eyebrow">Country guide</p><h3><a href={country.internalUrl}>{country.name}</a></h3><p>Plan the wider route, then choose the places and stays that fit your visit.</p></div>
+      <SidebarExtras {...sidebar} />
+    </aside>
   </div></section>
   {destination.attractions.length > 0 && <section class="section section--alt"><div class="container"><h2>Attractions to explore</h2><CardCarousel label={`Attractions around ${destination.name}`}>{destination.attractions.map((item) => <ListingCard item={item} type="attraction" />)}</CardCarousel></div></section>}
   {destination.activities.length > 0 && <section class="section"><div class="container">
     <h2>Things to do</h2>
-    {bookableActivities.length > 0 && <div class="detail-section">
-      <h3>Book a related activity</h3>
-      {bookableActivities.map((activity) => <div class="info-panel">
-        <h4>{activity.name || activity.title}</h4>
-        <p>Review the activity details and confirm pickup arrangements, inclusions and current terms with the operator for your dates.</p>
-        <BookingOffers listing={activity} offers={activity.bookingOffers || []} />
-      </div>)}
-    </div>}
     <CardCarousel label={`Things to do around ${destination.name}`}>{destination.activities.map((item) => <ListingCard item={item} type="activity" />)}</CardCarousel>
   </div></section>}
   {destination.accommodations.length > 0 && <section class="section section--alt"><div class="container"><h2>Where to stay</h2><CardCarousel label={`Stays around ${destination.name}`}>{destination.accommodations.map((item) => <ListingCard item={item} type="accommodation" />)}</CardCarousel></div></section>}
