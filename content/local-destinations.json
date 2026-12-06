@@ -1831,8 +1831,12 @@
     "access_summary": "Nanyuki sits on the A2 highway in Laikipia County, northwest of Mount Kenya, with the branch railway from Nairobi terminating in town. Kenya Wildlife Service identifies the Nanyuki airstrip as the closest commercial airstrip to Mount Kenya National Park, and places the Sirimon Gate on the Nanyuki-Meru road, so a Sirimon start usually means an overnight in or near town before the morning drive to the gate. Confirm the current road and transfer time with your operator, since the gate approach and conditions change with the rains. Within town, arrange conservancy transfers and park-gate drop-offs with your lodge or guide rather than assuming a same-day return is easy.",
     "best_time": "Nanyuki is relatively cool all year, with weakly trimodal rainfall and a distinct dry season in January and February. For a Mount Kenya climb, match your dates to the published trekking guidance and your confirmed route rather than to the town alone, and keep a spare day for weather. For conservancy game drives on the Laikipia plateau, the drier months are generally more comfortable, but confirm current conditions and what each conservancy is running on your dates.",
     "planning_tips": "Treat Nanyuki as a staging base: sleep here before a Sirimon or Naro Moru start, then move up the mountain. Build the climb around your confirmed route and the park's gate and fee rules, and check the current Mount Kenya approach before booking. Add a day or two for Ol Pejeta or another Laikipia conservancy, booking the conservancy entry and any behind-the-scenes experiences directly and confirming current rates, since these change. Carry warm layers for cool highland evenings even though the town sits on the Equator, and keep cash and supplies topped up in town before heading to the gate.",
-    "attraction_slugs": [],
-    "activity_slugs": [],
+    "attraction_slugs": [
+      "mount-kenya-national-park"
+    ],
+    "activity_slugs": [
+      "mount-kenya-point-lenana-trek"
+    ],
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
     "hero_image_url": "",
@@ -1841,7 +1845,7 @@
     "sort_order": 26,
     "status": "published",
     "published_at": "2026-11-27T00:00:00+03:00",
-    "last_researched": "2026-11-26",
+    "last_researched": "2026-12-06",
     "research_sources": [
       {
         "label": "Magical Kenya (Kenya Tourism Board): Nanyuki -- Equator-line sign, landscapes and Mount Kenya views; checked 26 November 2026",
@@ -1849,9 +1853,9 @@
         "checked_at": "2026-11-26"
       },
       {
-        "label": "Kenya Wildlife Service: Mt. Kenya National Park -- Nanyuki airstrip is the closest commercial airstrip; Sirimon Gate 200 km from Nairobi on the Nanyuki-Meru road; Naro Moru Gate 188 km on the Nyeri-Nanyuki road; gates 06:00-18:00; plastic-free park; checked 26 November 2026",
+        "label": "Kenya Wildlife Service: Mt. Kenya National Park -- Nanyuki airstrip is the closest commercial airstrip; Sirimon Gate 200 km from Nairobi on the Nanyuki-Meru road; Naro Moru Gate 188 km on the Nyeri-Nanyuki road; gates 06:00-18:00; plastic-free park; checked 6 December 2026",
         "url": "https://kws.go.ke/park/mt-kenya-national-park/",
-        "checked_at": "2026-11-26"
+        "checked_at": "2026-12-06"
       },
       {
         "label": "Ol Pejeta Conservancy: official site -- registered in Nanyuki; last two northern white rhinos; chimpanzee sanctuary; game drives; checked 26 November 2026",
@@ -1864,7 +1868,7 @@
         "checked_at": "2026-11-26"
       }
     ],
-    "draft_notes": "Published 27 November 2026 without a hero image or gallery; Image Agent to add licensed photos later. No attraction/activity/accommodation/travel-insight links attached yet because Mount Kenya has no dedicated attraction/activity page and no Nanyuki property guides are published. To verify before the image pass: Ol Pejeta current entry fees and behind-the-scenes experience availability; current Sirimon/Naro Moru road and transfer times; whether to add Mount Kenya as an attraction record to populate the related sections."
+    "draft_notes": "Published 27 November 2026 without a hero image or gallery; Image Agent can add licensed photos later. Related links added 6 December 2026: Mount Kenya National Park attraction and Point Lenana trek activity. The activity page's Stay22 CTA was checked against GetYourGuide product t1115555; its listing says availability is usually limited, so travellers should check dates. To verify before a future logistics refresh: Ol Pejeta current entry fees and behind-the-scenes experience availability; current Sirimon/Naro Moru road and transfer times."
   },
   {
     "slug": "arusha",
