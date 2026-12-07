@@ -494,6 +494,93 @@
     ]
   },
   {
+    "slug": "kasese",
+    "country_slug": "uganda",
+    "name": "Kasese",
+    "category": "Mountain gateway",
+    "hero_title": "Kasese: gateway to the Rwenzori Mountains and Queen Elizabeth National Park",
+    "listing_summary": "Plan a western Uganda stay around the Rwenzori trailheads, the Queen Elizabeth savannah and the working town that connects them.",
+    "overview": "Kasese is the chief town of Kasese District in Uganda's Western Region, set at the foothills of the Rwenzori Mountains and on the doorstep of Queen Elizabeth National Park. The 2024 census recorded a district population of about 533,000, with the town itself at 133,629. The town grew around the Kilembe copper and cobalt mine, established in the 1930s, and remains the administrative and commercial centre of the Rwenzururu sub-region; the Omusinga's palace is in town.\n\nFor travellers, Kasese is the practical gateway to two distinct Uganda experiences. Rwenzori Mountains National Park -- inscribed by UNESCO in 1994 (criteria vii and x), covering 99,600 hectares with Africa's third-highest peak Margherita at 5,109 m, five vegetation zones and 217 bird species -- has its two main trailheads at Nyakalengija (the original Uganda Wildlife Authority gateway) and Kilembe (the longer Nyamwamba valley approach). Rwenzori Mountaineering Services (RMS) has been the UWA concessionaire since 2013 and operates both trailheads with licensed guides and porters. Separately, Queen Elizabeth National Park, Uganda's second-largest savannah park at 1,978 km², offers the Kazinga Channel launch cruise, Ishasha tree-climbing lions, Kyambura Gorge chimpanzee tracking and Maramagambo Forest walks, with its northern sectors accessed from the Kasese area.\n\nKasese itself is a working Ugandan town, not a tourist resort. The weekly market, the Kilembe mining landscape and the Omusinga's palace reflect a living regional centre. Use it as a base to organise permits, meet guides and acclimatise before a Rwenzori trek, or as a road junction when combining the mountains with the savannah.",
+    "highlights": [
+      "Two Rwenzori trailheads: Nyakalengija (UWA gateway) and Kilembe (Nyamwamba valley), both operated by RMS with licensed guides and porters",
+      "Queen Elizabeth National Park northern access: Kazinga Channel, Ishasha, Kyambura Gorge and Maramagambo Forest within reach",
+      "Town services: ATMs, fuel, markets, accommodation range and the Omusinga palace as a cultural landmark",
+      "Lake Katwe salt works: traditional salt extraction on a crater lake, visited with local arrangement"
+    ],
+    "access_summary": "By air: Aerolink Uganda operates scheduled flights from Entebbe to Kasese airstrip (approximately 1 hour 15 minutes); confirm current schedule and luggage allowance with the airline before booking. By road: the Kampala--Fort Portal--Kasese route is about 360 km (5--6 hours from Kampala, 1 hour from Fort Portal) on surfaced highway; the Fort Portal--Kasese section runs along the Rwenzori foothills with mountain views. Seasonal rains (March--May, September--November) can affect road conditions and flight reliability; confirm current status with your operator. Within Kasese, arrange transfers to the Nyakalengija or Kilembe trailheads and to Queen Elizabeth park gates with your lodge or guide -- distances are short but vehicles and drivers should be confirmed in advance.",
+    "best_time": "Match your dates to the primary activity. For Rwenzori trekking, Tourism Uganda identifies December--February and June--August as the main trekking windows; high rainfall occurs March--May and September--November, though mountain weather is independent and rain is possible any day. For Queen Elizabeth wildlife viewing, the drier months (June--August, December--February) concentrate game around water sources; the green season brings migrant birds and lush scenery. Kasese town itself is usable year-round. Keep a flexible day in your plan for weather or permit adjustments.",
+    "planning_tips": "A practical western Uganda structure is three to five nights: one night in Kasese to organise and acclimatise, then either a multi-day Rwenzori trek (7--10 days for the central circuit to Margherita Peak) or a two-to-three-night Queen Elizabeth stay (Kazinga Channel cruise, Kyambura chimpanzee tracking, Ishasha game drive). If combining both, allow a full transfer day between the mountain and savannah sectors.\n\nConfirm in writing before travel: Rwenzori trekking permit (separate from park entry), trailhead (Nyakalengija or Kilembe), guide and porter arrangements through RMS or a licensed operator; Queen Elizabeth park entry fees (Foreign Non-Resident USD 40, Foreign Resident USD 30, East African Community UGX 20,000 per 24 hours as per UWA 2026 rates), chimpanzee permit (USD 50 foreign non-resident at Kyambura Gorge), launch cruise schedule and cost. Uganda entry requires a passport valid six months beyond arrival, yellow fever vaccination certificate, and an e-visa (single-entry tourist USD 50) or East Africa Tourist Visa (USD 100 for Kenya, Rwanda, Uganda) -- apply at least two weeks before travel via visas.immigration.go.ug. Malaria is endemic; consult a travel health professional for prophylaxis.\n\nPack for both mountain and savannah conditions: sturdy walking boots, gaiters, layered warm clothing, waterproof shell, sun protection, binoculars, headlamp and a small daypack. Carry Ugandan shillings for town purchases and tips; major lodges accept cards. Check UK FCDO Uganda travel advice before departure.",
+    "attraction_slugs": [
+      "rwenzori-mountains-national-park",
+      "queen-elizabeth-national-park"
+    ],
+    "activity_slugs": [
+      "rwenzori-mountains-trekking",
+      "kazinga-channel-launch-cruise"
+    ],
+    "accommodation_slugs": [
+      "equator-snow-lodge",
+      "kyambura-gorge-lodge"
+    ],
+    "travel_insight_slugs": [
+      "choose-uganda-trekking-trio-rwenzori-bwindi-kibale"
+    ],
+    "last_researched": "2026-12-04",
+    "research_sources": [
+      {
+        "label": "Wikipedia: Kasese -- chief town of Kasese District, population 133,629 (2024 census), Kilembe mine history, Rwenzururu sub-region, Omusinga palace (background only)",
+        "url": "https://en.wikipedia.org/wiki/Kasese",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Wikivoyage: Kasese -- gateway role, market, Kilembe mine, crater lakes, salt mining, cycling, town exploration",
+        "url": "https://en.wikivoyage.org/wiki/Kasese",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "UNESCO World Heritage Centre: Rwenzori Mountains National Park (ID 684) -- inscribed 1994, criteria (vii)(x), 99,600 ha, Margherita Peak 5,109 m, five vegetation zones, 217 bird species, Nile source",
+        "url": "https://whc.unesco.org/en/list/684/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Tourism Uganda: Rwenzori Mountains National Park -- park overview, access, trailheads (Nyakalengija, Kilembe), multi-day trekking",
+        "url": "https://www.tourismuganda.org/national-parks/rwenzori-mountains-national-park/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Rwenzori Mountaineering Services (RMS): UWA concessionaire since 2013, operates Nyakalengija and Kilembe trailheads with licensed guides/porters",
+        "url": "https://www.rwenzorimountaineering.com/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Uganda Wildlife Authority: Queen Elizabeth National Park -- area 1,978 km², 95 mammals, 600+ birds, tree-climbing lions Ishasha, Kazinga Channel, entry fees",
+        "url": "https://ugandawildlife.org/national-parks/queen-elizabeth-national-park/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Uganda Wildlife Authority: UWA rates -- park entry fees, chimpanzee permits",
+        "url": "https://ugandawildlife.org/uwa-rates/",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "UK FCDO: Uganda entry requirements -- passport 6 months, e-visa, yellow fever, visa-free for British citizens, KAZA UNIVISA, malaria",
+        "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements",
+        "checked_at": "2026-12-04"
+      },
+      {
+        "label": "Tourism Uganda: Kasese District attractions -- location, population 533,000 (district), main town Kasese, Kilembe mine, Lake Katwe salt works",
+        "url": "https://www.tourismuganda.org/uganda-towns/attractions-in-kasese/",
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "sort_order": 9,
+    "status": "draft",
+    "hero_image_url": "",
+    "hero_image_alt": "Kasese, Uganda -- Rwenzori Mountains foothills",
+    "gallery": [],
+    "draft_notes": "Draft created 4 December 2026 without hero image or gallery; Image Agent to add licensed photos. Links to published Rwenzori Mountains and Queen Elizabeth attraction records, published Rwenzori trekking and Kazinga Channel activity records, published Equator Snow Lodge and Kyambura Gorge Lodge accommodations, and published Uganda trekking trio insight. To verify before image pass: current Aerolink flight schedule and luggage allowance; current UWA Rwenzori permit fees and Queen Elizabeth entry fees; Kilembe and Nyakalengija trailhead conditions; Lake Katwe visiting arrangements with local operator."
+  },
+  {
     "slug": "kigali",
     "country_slug": "rwanda",
     "name": "Kigali",
