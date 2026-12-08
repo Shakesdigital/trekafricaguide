@@ -3,7 +3,7 @@ const { stories = [], video, toc = [] } = Astro.props;
 ---
 {toc.length > 0 && <section class="info-panel sidebar-extra" aria-labelledby="article-toc-title">
   <h2 id="article-toc-title">In this article</h2>
-  <ul>{toc.map((item) => <li data-level={item.level}><a href={\`#${item.id}\`}>{item.title}</a></li>)}</ul>
+  <ul>{toc.map((item) => <li data-level={item.level}><a href={`#${item.id}`}>{item.title}</a></li>)}</ul>
 </section>}
 {stories.length > 0 && <section class="info-panel sidebar-extra" aria-labelledby="related-insights-title">
   <h2 id="related-insights-title">Related travel insights</h2>

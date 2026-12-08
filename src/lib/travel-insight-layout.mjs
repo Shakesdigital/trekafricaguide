@@ -10,7 +10,7 @@ function headingId(value, used) {
     .replace(/^-+|-+$/g, '') || 'section';
   let id = base;
   let suffix = 2;
-  while (used.has(id)) id = \`${base}-${suffix++}\`;
+  while (used.has(id)) id = `${base}-${suffix++}`;
   used.add(id);
   return id;
 }
@@ -20,7 +20,7 @@ export function prepareTravelInsightBody(value) {
   const images = [];
 
   html = html.replace(/<figure\b[^>]*>[\s\S]*?<\/figure>|<img\b[^>]*\/?>/gi, (block) => {
-    images.push(/^<img\b/i.test(block) ? \`<figure>${block}</figure>\` : block);
+    images.push(/^<img\b/i.test(block) ? `<figure>${block}</figure>` : block);
     return '';
   }).replace(/<p\b[^>]*>\s*<\/p>/gi, '');
 
@@ -31,7 +31,7 @@ export function prepareTravelInsightBody(value) {
     if (!title) return match;
     const id = headingId(title, usedIds);
     headings.push({ id, title, level: Number(level) });
-    return \`<h${level} id="${id}" tabindex="-1">${content}</h${level}>\`;
+    return `<h${level} id="${id}" tabindex="-1">${content}</h${level}>`;
   });
 
   const paragraphCount = (html.match(/<\/p>/gi) || []).length;
