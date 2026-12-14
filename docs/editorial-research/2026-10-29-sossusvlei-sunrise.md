@@ -37,6 +37,12 @@ The new published Travel Insight record is in `content/editorial-overrides.json`
 - Owner report sent to the configured address on 29 October 2026; Gmail message ID `1a186aeff55ad4a2`.
 - No tests, local build or browser QA were run. The authorized main push triggered the production build. Six accurate, licensed image subjects remain tracked separately; current image count is zero.
 
+## Revalidation and refresh — 14 December 2026
+
+Rechecked the Namibia Ministry of Environment, Forestry and Tourism Namib-Naukluft Park page and Namibia Wildlife Resorts' Sossus Dune Lodge page. The lodge page still says the property is inside the park and describes early access for its guests. Re-read the Ministry's 13 December 2025 concession clarification and NWR's 14 October 2024 shuttle update. These are dated notices and do not establish a universal vehicle rule or the current shuttle departure point, so the refreshed article tells readers to confirm the day's access, eligibility and pickup directly with the park, NWR or their operator. The ministry permit FAQ and NWR Sesriem Campsite detail were not relied on because their current content could not be independently read during this check.
+
+The refreshed body removes the unverifiable claim about which office issues park permits, removes visa guidance that was not rechecked, fixes the duplicated transfer-confirmation sentence, and links the newly published Sossusvlei attraction, Sesriem & Sossusvlei destination and the existing guided excursion. Link Agent verified the activity's booking wrapper to GetYourGuide product t1314104 on 14 December. No current prices, fees, opening times, availability, review counts or new image rights are claimed. The zero-image follow-up remains open.
+
 ## Review correction — 29 October 2026
 
 Reviewed the original live body and tightened two factual issues without changing the story, pacing, or rotation priority. The internal attraction link now points to the existing Namib Desert guide rather than the Morocco-focused Sahara Dunes guide. Lodging claims now distinguish NWR’s named properties: its official page places Sossus Dune Lodge inside the park and says guests can reach Sossusvlei before sunrise and stay after sunset; its official Sesriem Campsite page locates it by Sesriem Canyon at the Sossusvlei gateway and lists its Deadvlei shuttle. The former `nwrnamibiawildliferesorts.com` and `namibianwildliferesorts.com` pages were removed as official sources. MEFT’s reservation FAQ directs visitors to `www.nwr.com.na`, confirming the official provider domain.
