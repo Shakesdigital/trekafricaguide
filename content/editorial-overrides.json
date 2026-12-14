@@ -1919,6 +1919,57 @@
       "sort_order": 34,
       "published_at": "2026-12-14",
       "status": "published"
+    },
+    {
+      "region_id": 16,
+      "country_id": 48,
+      "slug": "sossusvlei",
+      "name": "Sossusvlei",
+      "location_name": "Namib-Naukluft Park, Namibia",
+      "hero_image_url": null,
+      "hero_image_alt": null,
+      "gallery": [],
+      "listing_summary": "Plan a Sossusvlei visit from Sesriem with a clear access plan, an early start, and time for exposed walking among the dunes and pans.",
+      "detail_intro": "Sossusvlei lies within Namib-Naukluft Park and the Namib Sand Sea. Treat it as a remote, exposed outing from the Sesriem area: confirm how you will reach the dune field, what the final transfer requires, and which walks suit your group before setting out.",
+      "full_description": "<p>Sossusvlei is part of the Namib-Naukluft Park landscape, within the Namib Sand Sea World Heritage property. Sesriem is the practical gateway for planning a visit, while the dunes and pans lie beyond the entrance. Give the outing its own time rather than treating it as a quick stop on a long transfer day.</p><h3>Plan access from Sesriem</h3><p>Before you travel, confirm the current entry arrangements, road conditions and final access to the dune area with Namibia's environment ministry, Namibia Wildlife Resorts or your operator. Ask whether your plan uses your own vehicle, a shuttle or a guided transfer, where that service starts, and whether park entry is included. Do not assume a booking for a guided outing covers every fee or transfer.</p><h3>Choose a walk that fits</h3><p>The pans and dunes make for exposed walking in open terrain. Decide in advance whether a level walk or a dune climb suits your fitness, mobility and available time. Carry water and sun protection, follow marked or locally advised routes, and adjust the plan to the day's heat and wind. Keep the schedule flexible if conditions make walking uncomfortable.</p><h3>Build a practical visit</h3><p>Stay in or near Sesriem if you want to reduce the pressure of combining a long arrival drive with the main outing. Compare each property's exact location and confirm the morning transfer it requires. Allow time to rest after the dunes, and choose another nearby stop only if the access plan and conditions leave room.</p><p>For a bookable guided option, see our <a href=\"/activities/sossusvlei-guided-dune-excursion/\">Sossusvlei guided dune excursion</a>. For the local base and trip connections, read the <a href=\"/countries/namibia/sesriem-sossusvlei/\">Sesriem and Sossusvlei destination guide</a> and our <a href=\"/travel-insights/plan-sossusvlei-sunrise-from-sesriem/\">Sossusvlei sunrise planning guide</a>.</p>",
+      "getting_there": "Use Sesriem as your planning base and confirm the route and entry process with your accommodation or operator. Before departure, check which roads suit your vehicle, where any shuttle or guided transfer begins, and how the final sandy section is handled. Do not rely on an old access report for current park or transfer rules.",
+      "best_time": "Plan exposed walks for cooler hours and check the day's heat and wind conditions before leaving. Access schedules depend on current park arrangements and where you stay, so confirm the applicable entry and transfer plan close to your visit rather than relying on a fixed sunrise schedule.",
+      "practical_info": "Bring water, sun protection and footwear suited to sand and uneven ground. Ask the operator about walking distance, shade, vehicle access, mobility needs, park entry and the final transfer. Current rules, services and fees can change; confirm them directly before travel.",
+      "highlights": [
+        "Dunes and pans in the Namib Sand Sea",
+        "Sesriem as a practical base for planning access",
+        "A choice of open-pan walks or more demanding dune climbs",
+        "A focused desert outing that rewards a flexible schedule"
+      ],
+      "research_sources": [
+        {
+          "label": "Namibia Ministry of Environment, Forestry and Tourism: Namib-Naukluft Park; checked 14 December 2026",
+          "url": "https://www.meft.gov.na/national-parks/namib-naukluft-park/224",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Namibia Wildlife Resorts: Sesriem Campsite and gateway context; checked 14 December 2026",
+          "url": "https://www.nwr.com.na/resorts/sesriem-campsite/",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Namibia Tourism Board: Namib Sand Sea World Heritage property; checked 14 December 2026",
+          "url": "https://visitnamibia.com.na/explore/world-heritage-sites/namib-sand-sea/",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Trek Africa Guide: Sossusvlei guided excursion route and booking disclosure; verified 14 December 2026",
+          "url": "https://trekafricaguide.com/activities/sossusvlei-guided-dune-excursion/",
+          "checked_at": "2026-12-14"
+        }
+      ],
+      "rating": null,
+      "review_count": 0,
+      "last_researched": "2026-12-14",
+      "featured": false,
+      "sort_order": 35,
+      "published_at": "2026-12-14",
+      "status": "published"
     }
   ],
   "accommodations": [
@@ -5536,7 +5587,7 @@
     },
     {
       "slug": "sossusvlei-guided-dune-excursion",
-      "attraction_id": 60,
+      "attraction_id": "repo:attractions:sossusvlei",
       "name": "Sossusvlei guided dune excursion",
       "location_name": "Sesriem, Namib-Naukluft Park, Namibia",
       "listing_summary": "A guided morning out from Sesriem: the gated drive into the dune field, the change of transport at the 2x4 parking, then walking Deadvlei's white pan among dead camelthorn trees, with an optional dune climb on Big Daddy. Confirm the 2026 shuttle and 4x4 rules before you go.",
