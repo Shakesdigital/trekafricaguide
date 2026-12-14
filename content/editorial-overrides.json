@@ -1865,6 +1865,60 @@
       "sort_order": 33,
       "published_at": "2026-12-04",
       "status": "published"
+    },
+    {
+      "region_id": 16,
+      "country_id": 52,
+      "slug": "table-mountain",
+      "name": "Table Mountain",
+      "location_name": "Cape Town, Western Cape, South Africa",
+      "hero_image_url": null,
+      "hero_image_alt": null,
+      "gallery": [],
+      "listing_summary": "Plan Table Mountain as a weather-dependent Cape Town outing: compare the cableway with a demanding hike, and leave time and energy for the descent.",
+      "detail_intro": "Table Mountain rises above Cape Town within a much larger national park. The mountain visit is easier to plan when you choose one approach in advance: a cableway trip with summit walks, or a hike whose ascent and descent remain your responsibility even if the weather changes.",
+      "full_description": "<p>Table Mountain is one of the named attractions in Table Mountain National Park, which SANParks describes as a walking park with routes for different levels of walker. For a first visit, decide whether your priority is the summit experience with a cableway option or a hike under your own effort; they are different days, not interchangeable tickets.</p><h3>Cableway or walking route?</h3><p>The Table Mountain Aerial Cableway takes visitors from the lower station to the summit area, where the operator describes short walks between viewpoints. Its service is weather-dependent and may close in bad conditions. Check live status and the operator's current ticketing instructions close to your visit, and keep a flexible alternative if wind, cloud or rain changes the plan.</p><p>SANParks describes Platteklip Gorge as the most direct popular walking ascent, but says it is strenuous. It also warns hikers to allow enough time to walk back down even when planning to use the cableway, because rapid weather changes can stop the service unexpectedly. Choose a route that matches your group's experience and leave daylight for the return.</p><h3>Getting to the lower station</h3><p>The cableway operator lists taxis, City Sightseeing, MyCiTi and e-hailing as ways to reach the lower station. Visitors using public transport can get off at the Lower Tafelberg Road stop and use the operator's free shuttle to the station. Confirm the current shuttle and access arrangements before departure.</p><p>For a guided scramble on India Venster, see our <a href=\"/activities/table-mountain-guided-hike/\">Table Mountain guided-hike page</a>. For trail choice, weather and descent planning, read our <a href=\"/travel-insights/table-mountain-weather-cableway-or-hike/\">Table Mountain hiking and cableway guide</a>. The broader <a href=\"/countries/south-africa/cape-town/\">Cape Town destination guide</a> helps fit the outing into a longer stay.</p>",
+      "getting_there": "The cableway operator lists taxis, City Sightseeing, MyCiTi and e-hailing as ways to reach the lower station. From the Lower Tafelberg Road stop, public-transport users can take the operator's free shuttle. Check current access instructions and weather status before setting out.",
+      "best_time": "Choose your day around the forecast and the operator's live service status rather than relying on a fixed month. Wind, cloud and rain can affect the cableway and exposed walking routes. Leave flexibility in your Cape Town schedule so a closure does not force a rushed hike or descent.",
+      "practical_info": "The cableway can close in bad weather. If you hike up while planning to ride down, keep enough time, fitness and daylight to walk down instead. SANParks describes Platteklip Gorge as strenuous. Check current trail notices, access and ticketing with SANParks and the cableway operator shortly before visiting; no current prices are quoted here.",
+      "highlights": [
+        "Choose between a cableway visit and a planned mountain hike",
+        "Summit walks and viewpoints above Cape Town",
+        "A mountain outing that can be paired with a separate city or peninsula day"
+      ],
+      "research_sources": [
+        {
+          "label": "SANParks: Table Mountain National Park attractions and park overview; checked 14 December 2026",
+          "url": "https://www.sanparks.org/parks/table-mountain/what-to-do/attractions",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "SANParks: Table Mountain National Park hikes, walks and trails; checked 14 December 2026",
+          "url": "https://www.sanparks.org/parks/table-mountain/what-to-do/activities/hikes-walks-trails",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Table Mountain Aerial Cableway: getting here, shuttle and summit visitor sequence; checked 14 December 2026",
+          "url": "https://www.tablemountain.net/plan-your-visit/getting-here",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Table Mountain Aerial Cableway: operating hours and weather-dependent service; checked 14 December 2026",
+          "url": "https://www.tablemountain.net/plan-your-visit/operating-hours/",
+          "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Trek Africa Guide live activity and insight pages; internal routes checked 14 December 2026",
+          "url": "https://trekafricaguide.com/activities/table-mountain-guided-hike/",
+          "checked_at": "2026-12-14"
+        }
+      ],
+      "traveler_feedback": "",
+      "last_researched": "2026-12-14",
+      "featured": false,
+      "sort_order": 34,
+      "published_at": "2026-12-14",
+      "status": "published"
     }
   ],
   "accommodations": [
@@ -4785,6 +4839,7 @@
     },
     {
       "slug": "table-mountain-guided-hike",
+      "attraction_id": "repo:attractions:table-mountain",
       "listing_summary": "Climb Table Mountain with a guide on India Venster, a route involving hands-on scrambling. Plan for exposure, changing weather and a confirmed descent rather than treating this as an easy summit stroll.",
       "detail_intro": "Climb Table Mountain with a guide on India Venster, a route involving hands-on scrambling. Plan for exposure, changing weather and a confirmed descent rather than treating this as an easy summit stroll.",
       "full_description": "<p>India Venster changes the way you approach Table Mountain: the ascent includes rock steps where you use your hands, as well as walking. The Atlantic Outlook booking option is specifically this scrambling route, not a general botanical stroll or the stepped ascent of Platteklip Gorge. Choose it because the movement itself appeals to you, with summit views an added pleasure when the cloud allows.</p><h3>Meet, climb and return</h3><p>The seller places the meeting point near the pedestrian crossing below the lower cableway building and lists four hours. Its description also discusses a walking descent via Platteklip or another agreed route. Ask whether the quoted duration includes the descent, and confirm the final meeting pin, pace and return plan. Do not assume a cableway ride or hotel transfer is included.</p><p>Suggested pacing: keep this as your main outing for the day, arrive with time to meet the guide and discuss conditions, then make any afternoon plan flexible. If heights or scrambling worry you, discuss a different route before paying. Switching routes at the rock steps is a poor substitute for choosing a suitable walk in advance.</p><h3>The descent is part of the decision</h3><p>SANParks warns hikers to leave time to walk down even when intending to use the cableway, because weather can stop it unexpectedly. A summit arrival therefore does not end the physical commitment. Ask your guide how a cableway closure changes the day and whether everyone in your group can manage that alternative.</p><p>Platteklip Gorge is a more direct walking route from Tafelberg Road, but SANParks describes it as strenuous too. The distinction is between routes with different demands, not between a challenging route and an effortless one. See our <a href=\"/travel-insights/table-mountain-weather-cableway-or-hike\">Table Mountain weather, cableway and hiking guide</a> before selecting.</p><h3>What other hikers reported</h3><p>GetYourGuide reviewer Emma, from Australia, praised the guide’s support on 10 July 2026. Sven, from Germany, described climbing sections and the need for fitness on 6 January 2024. These individual accounts reinforce the importance of route suitability; they do not make conditions or comfort predictable.</p>",
