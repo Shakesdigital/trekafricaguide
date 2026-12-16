@@ -2298,5 +2298,55 @@
       }
     ],
     "published_at": "2026-12-04"
+  },
+  {
+    "slug": "stone-town",
+    "country_slug": "tanzania",
+    "name": "Stone Town",
+    "category": "Heritage town",
+    "hero_title": "Stone Town: a heritage-led stay on Unguja",
+    "meta_title": "Stone Town, Zanzibar: planning a heritage-led stay | Trek Africa Guide",
+    "meta_description": "Plan a Stone Town stay around its Swahili coastal heritage, a guided old-town walk and the choice of where to stay on Unguja.",
+    "listing_summary": "Give Stone Town its own chapter in an Unguja stay, with time for its historic streets and a guided walk through the old town.",
+    "overview": "Stone Town sits on the western side of Unguja, the island often called Zanzibar. UNESCO describes it as a Swahili coastal trading town whose buildings and urban form reflect African, Arab, Indian and European influences. Its narrow streets and varied historic buildings make the town itself the focus: take time to notice the layers of architecture and the way the old urban fabric remains part of a living town.\n\nThis guide focuses on a heritage-led stay in Stone Town. The wider Unguja guide covers the island as a whole, including the choice between time in town and a coastal base. Treat the two guides as complementary rather than as the same itinerary.",
+    "highlights": [
+      "A UNESCO-listed historic town on the western side of Unguja",
+      "A Swahili coastal trading-town heritage shaped by African, Arab, Indian and European influences",
+      "Historic streets and buildings that reward an unhurried walk",
+      "A published guided walking tour to consider for orientation"
+    ],
+    "access_summary": "Confirm arrival transfers, meeting points and onward travel with your accommodation or provider for your dates. This guide does not publish current flight, ferry or transfer schedules. If you plan to join the linked walking tour, check the activity page and confirm its current route and meeting point directly with the operator.",
+    "best_time": "No month-specific or seasonal recommendation is made here. Give the historic town enough time for an unhurried walk, then confirm tour availability and current conditions against your travel dates.",
+    "planning_tips": "Keep the Stone Town portion distinct from the wider island itinerary: decide how much time you want for the historic town before choosing a coastal base or onward plans. The published Stone Town historical walking tour is a starting point for a guided visit; confirm its current route, meeting point, inclusions and availability with the provider. Allow flexibility around any transfers rather than assuming a particular schedule.",
+    "attraction_slugs": [],
+    "activity_slugs": [
+      "stone-town-historical-walking-tour"
+    ],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 32,
+    "status": "published",
+    "last_researched": "2026-12-16",
+    "research_sources": [
+      {
+        "label": "UNESCO World Heritage Centre: Stone Town location, Swahili coastal trading-town heritage, cultural influences, management context and inscription date; checked 16 December 2026",
+        "url": "https://whc.unesco.org/en/list/173/",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "label": "Stone Town Conservation and Development Authority: official conservation resource; checked 16 December 2026; current visitor schedules and access details not reviewed",
+        "url": "https://stcda.go.tz/",
+        "checked_at": "2026-12-16"
+      },
+      {
+        "label": "Trek Africa Guide: published Stone Town historical walking tour; checked 16 December 2026 for the internal relationship",
+        "url": "https://trekafricaguide.com/activities/stone-town-historical-walking-tour/",
+        "checked_at": "2026-12-16"
+      }
+    ],
+    "published_at": "2026-12-16"
   }
 ]
