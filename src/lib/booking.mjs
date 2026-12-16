@@ -46,6 +46,35 @@ export function isOfferFresh(offer, now = new Date(), maxAgeDays = DEFAULT_MAX_A
 
 const PROVIDER_NAMES = { booking: 'Booking.com', expedia: 'Expedia', hotelscom: 'Hotels.com', agoda: 'Agoda', vrbo: 'Vrbo', kayak: 'Kayak', getyourguide: 'GetYourGuide' };
 
+function travelpayoutsPresentation(listing, selected, now = new Date()) {
+  const href = safeExternalUrl(selected?.travelpayouts_url);
+  if (!href) return null;
+  const host = new URL(href).hostname.toLowerCase();
+  if (!host.endsWith('.tpk.lv')) return null;
+  const provider = selected?.provider;
+  const providerDisplay = PROVIDER_NAMES[provider];
+  if (!providerDisplay) return null;
+  const checkedAt = Date.parse(selected.checked_at);
+  const reviewLabel = selected.rating && selected.review_count && Number.isFinite(checkedAt)
+    && checkedAt <= Number(now) && Number(now) - checkedAt < 90 * 86400000
+    ? `${selected.rating}/5 from ${selected.review_count} reviews on ${providerDisplay} (checked ${selected.checked_at}). Ratings can change.`
+    : null;
+  return {
+    href,
+    label: `Check availability on ${providerDisplay}`,
+    provider,
+    providerDisplay,
+    title: selected.title || listing?.name,
+    operator: selected.operator || null,
+    notes: selected.notes || null,
+    reviewLabel,
+    priceLabel: 'Check live availability and prices',
+    rel: 'nofollow sponsored noopener noreferrer',
+    target: '_blank',
+    affiliateSupported: true,
+  };
+}
+
 function listingFamily(listing) {
   return listing?.routeFamily || (listing?.property_type ? 'accommodations' : null)
     || Object.keys(destinations).find((family) => Object.hasOwn(destinations[family], listing?.slug || ''))
@@ -97,9 +126,11 @@ export function buildStay22Url({ listing, offer, search = {}, affiliateId } = {}
 }
 
 export function offerPresentation({ listing, offer, search = {}, affiliateId, now = new Date() } = {}) {
+  const selected = bookingDestination(listing);
+  const travelpayoutsView = travelpayoutsPresentation(listing, selected, now);
+  if (travelpayoutsView) return travelpayoutsView;
   const href = buildStay22Url({ listing, offer, search, affiliateId });
   if (!href) return null;
-  const selected = bookingDestination(listing);
   const provider = new URL(href).pathname.split('/').pop();
   const stay = listingFamily(listing) === 'accommodations';
   return {

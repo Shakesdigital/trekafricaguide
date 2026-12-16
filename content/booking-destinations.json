@@ -12,7 +12,10 @@
         "summary": "12 November 2026 (Kampala), scheduled routine: browser search for 'Kibale Forest Camp Uganda' returned the exact property detail page at /hotel/ug/kibale-forest-camp-kyenjojo.html (locale-free), identifying Kibale Forest Camp by NATURE LODGES LTD in Kyenjojo, Uganda. Switched from .en-gb variant which redirected to search. Direct detail content bot-walled; no OTA rating, review count, rates, availability or attribution claims made.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=3678955, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/kibale-forest-camp-kyenjojo.html still lands on Kyenjojo searchresults.html (3 properties). Not an exact detail landing."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/DBqk3JFY",
+      "travelpayouts_link_created_at": "2026-12-16",
+      "travelpayouts_redirect_checked_at": "2026-12-16"
     },
     "casa-del-papa": {
       "url": "https://www.booking.com/hotel/bj/casa-del-papa.html",
@@ -26,7 +29,10 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 2/8 server-side exact detail; 0/3 with keep_landing=1. Ouidah searchresults.html dominates; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 2/8 server-side exact detail; 0/3 with keep_landing=1. Ouidah searchresults.html dominates; hold retained."
+      "hold_reason": "19 November 2026 audit: 2/8 server-side exact detail; 0/3 with keep_landing=1. Ouidah searchresults.html dominates; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/xAdsPcwe",
+      "travelpayouts_link_created_at": "2026-12-16",
+      "travelpayouts_redirect_checked_at": "2026-12-16"
     },
     "dar-said": {
       "url": "https://www.booking.com/hotel/tn/dar-said.en-gb.html",
@@ -40,7 +46,9 @@
         "summary": "Primary detail identifies Rue Toumi, Sidi Bou Said, Tunisia; rejected Morocco namesakes.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=247639, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Tunis searchresults.html (dest_id=247639) dominates. Hold retained."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/UvUXLFK3",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "emerson-spice": {
       "url": "https://www.booking.com/hotel/tz/emersonspice.en-gb.html",
@@ -54,7 +62,9 @@
         "summary": "8 November 2026: the Expedia property-detail URL (property ID 31570310, rooms Belle, Violetta and Mimi) demoted in real-browser click-throughs through the Stay22 wrapper to an Expedia Hotel-Search page for Kiponda/Zanzibar rather than the property page; server-side retries alternated between the property page and rate-limited search fallbacks, so the Expedia entry could not be trusted. Switched to the exact Booking.com property listing identified by search-engine retrieval as 'Emerson Spice, Zanzibar City' (Stone Town Beach about 300 m); the Stay22 wrapper preserves the /hotel/tz/emersonspice.html detail path, matching the verified pattern of the other Booking.com entries. Do not confuse with Emerson on Hurumzi, a different property. Direct Booking.com detail content is bot-walled to automated retrieval; no rate, availability, rating or review claims made.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=12566246, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail; .en-gb 1/2, locale-free 0/3; Kiponda searchresults.html (dest_id=12566246) dominates. Hold retained."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/dICXTDzA",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "hilton-cabo-verde-sal-resort": {
       "url": "https://www.booking.com/hotel/cv/hilton-cabo-verde-sal-resort.html",
@@ -68,7 +78,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained."
+      "hold_reason": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/yZv7yPpe",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "kruger-shalati": {
       "url": "https://www.booking.com/hotel/za/kruger-shalati-the-train-on-the-bridge.html",
@@ -81,7 +93,9 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing."
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing.",
+      "travelpayouts_url": "https://booking.tpk.lv/zLHt7QzP",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "les-paletuviers": {
       "url": "https://www.booking.com/hotel/sn/les-pala-c-tuviers.en-gb.html",
@@ -96,7 +110,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
+      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/wWsGTiEU",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "maribela-hotel": {
       "url": "https://www.booking.com/hotel/et/maribela-lalibela.html",
@@ -109,7 +125,9 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing."
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing.",
+      "travelpayouts_url": "https://booking.tpk.lv/wBtIcrBB",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "marriott-mena-house-cairo": {
       "url": "https://www.booking.com/hotel/eg/mena-house-oberoi.html",
@@ -121,7 +139,9 @@
         "summary": "Primary detail identifies Marriott Mena House at Pyramids Road, Giza, Cairo, Egypt; legacy Oberoi URL remains associated with current Marriott name."
       },
       "status": "hold",
-      "hold_reason": "11 November 2026: Booking.com and the replacement Hotels.com ho654475 both fail exact-detail live click-through. Hotels.com initially rendered detail during candidate research, but the production click opened multi-property Hotel-Search results (browser content confirmed). Keep held until a stable exact wrapped detail landing is verified."
+      "hold_reason": "11 November 2026: Booking.com and the replacement Hotels.com ho654475 both fail exact-detail live click-through. Hotels.com initially rendered detail during candidate research, but the production click opened multi-property Hotel-Search results (browser content confirmed). Keep held until a stable exact wrapped detail landing is verified.",
+      "travelpayouts_url": "https://booking.tpk.lv/HPdb4VhG",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "mount-nelson-a-belmond-hotel": {
       "url": "https://www.booking.com/hotel/za/belmond-mount-nelson.html",
@@ -138,7 +158,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained."
+      "hold_reason": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/MBVS2IbN",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "ol-tukai-lodge-amboseli": {
       "url": "https://www.hotels.com/ho508661/ol-tukai-lodge-amboseli-amboseli-kenya/",
@@ -152,7 +174,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained."
+      "hold_reason": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained.",
+      "travelpayouts_url": "https://hotels.tpk.lv/IZfAhixR",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "paraa-safari-lodge": {
       "url": "https://www.booking.com/hotel/ug/paraa-safari-lodge.html",
@@ -166,7 +190,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained."
+      "hold_reason": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/Snmbrvt1",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "ridge-royal-hotel": {
       "url": "https://www.booking.com/hotel/gh/ridge-royal-cape-coast.en-gb.html",
@@ -180,7 +206,9 @@
         "summary": "Rechecked 28 October 2026: the English Booking.com exact property detail names Ridge Royal Hotel Cape Coast and gives Number 1, 2nd Ridge, Cape Coast, Ghana. The page lists accommodation and facilities for this specific property. No rates, availability, score or review total is copied into the guide.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=10647230, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 0/4 exact detail in either locale form; Cape Coast searchresults.html (dest_id=10647230) dominates. Hold retained."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/iGtuHoxE",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "serengeti-serena-safari-lodge": {
       "url": "https://www.booking.com/hotel/tz/serengeti-serena-safari-lodge.en-gb.html",
@@ -195,7 +223,9 @@
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=2357218, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/tz/serengeti-serena-safari-lodge.html lands on Serengeti National Park searchresults.html (34 properties), Serena first. Not an exact detail landing.",
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/tz/serengeti-serena-safari-lodge.html 5/7 exact detail across rounds; .en-gb and keep_landing variants weaker. Alternating; hold retained."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/OkfdtQ9o",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "sossusvlei-lodge": {
       "url": "https://www.booking.com/hotel/na/sossusvlei-lodge.en-gb.html",
@@ -210,7 +240,9 @@
         "redirect_check_2026_11_19": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained."
+      "hold_reason": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/h59gPria",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "the-place-resort-tokeh": {
       "url": "https://www.agoda.com/en-ie/the-place-resort-at-tokeh-beach-h88167521/hotel/toke-sl.html",
@@ -235,7 +267,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained."
+      "hold_reason": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/4E4lNAJN",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "camp-okavango": {
       "status": "unavailable",
@@ -289,7 +323,9 @@
         "summary": "12 November 2026 (Kampala), scheduled routine: browser search for 'Desert Quiver Camp Namibia' returned the exact property detail page at /hotel/na/desert-quiver-camp.html (locale-free), identifying Desert Quiver Camp at Farm On D826/C27, Sesriem, Namibia. Switched from .en-gb variant which redirected to search. Direct detail content bot-walled; no OTA rating, review count, rates, availability or affiliate attribution verified.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=1582394, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/na/desert-quiver-camp.html lands on Sesriem searchresults.html (17 properties). Not an exact detail landing."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/29WgHQTO",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "amboseli-serena-safari-lodge": {
       "url": "https://www.booking.com/hotel/ke/amboseli-serena-safari-lodge.html",
@@ -303,7 +339,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained."
+      "hold_reason": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/YajnvlxW",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "red-chilli-rest-camp": {
       "url": "https://www.booking.com/hotel/ug/red-chilli-rest-camp.html",
@@ -316,7 +354,9 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing."
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing.",
+      "travelpayouts_url": "https://booking.tpk.lv/lqWX1eAE",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "buhoma-community-rest-camp": {
       "url": "https://www.booking.com/hotel/ug/buhoma-community-rest-camp-kanungu.en-gb.html",
@@ -340,7 +380,9 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail."
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail.",
+      "travelpayouts_url": "https://expedia.tpk.lv/PIOxwqwE",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "fairway-boutique-hotel": {
       "url": "https://www.booking.com/hotel/ug/fairway-amp-spa.en-gb.html",
@@ -354,7 +396,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
+      "hold_reason": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/N4AEz2aa",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "kigali-serena-hotel": {
       "url": "https://www.booking.com/hotel/rw/kigali-serena.en-gb.html",
@@ -368,7 +412,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained."
+      "hold_reason": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/kWnfOIpi",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "nairobi-serena-hotel": {
       "url": "https://www.booking.com/hotel/ke/nairobi-serena.html",
@@ -381,7 +427,9 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing."
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing.",
+      "travelpayouts_url": "https://booking.tpk.lv/EUiFY5qS",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "mountains-of-the-moon-hotel": {
       "url": "https://www.booking.com/hotel/ug/mountains-of-the-moon.html",
@@ -394,7 +442,9 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing."
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing.",
+      "travelpayouts_url": "https://booking.tpk.lv/fzgrUbX3",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "zanzibar-white-sand-luxury-villas": {
       "url": "https://www.booking.com/hotel/tz/white-sand-luxury-villas-amp-spa.en-gb.html",
@@ -408,7 +458,9 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained."
+      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/hNXEsA1X",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "hotel-barmoi-freetown": {
       "url": "https://www.booking.com/hotel/sl/barmoi.en-gb.html",
@@ -423,7 +475,9 @@
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=1985626, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail; Freetown searchresults.html (dest_id=1985626) dominates. Hold retained."
       },
-      "notes": "Exact OTA product verified in browser (see evidence). No current price, availability or affiliate attribution claim is made; review score quoted on-page with a checked date."
+      "notes": "Exact OTA product verified in browser (see evidence). No current price, availability or affiliate attribution claim is made; review score quoted on-page with a checked date.",
+      "travelpayouts_url": "https://booking.tpk.lv/I8Jn6SdT",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "royal-livingstone-hotel": {
       "url": "https://www.booking.com/hotel/zm/the-royal-livingstone.html",
@@ -437,7 +491,9 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified."
       },
       "status": "hold",
-      "hold_reason": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified."
+      "hold_reason": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified.",
+      "travelpayouts_url": "https://booking.tpk.lv/U74RLv9i",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "president-hotel-bantry-bay": {
       "url": "https://www.booking.com/hotel/za/president-cape-town.en-gb.html",
@@ -449,7 +505,9 @@
       "evidence": {
         "source_url": "https://www.booking.com/hotel/za/president-cape-town.en-gb.html",
         "summary": "Browser session 16 November 2026: exact property detail page resolves directly (not searchresults). Confirmed: President Hotel, 4 Alexander Road, Bantry Bay, Sea Point, 8001 Cape Town; 8.5/10 from 2,822 reviews; location 9.4; check-in 14:00-00:00, check-out 06:00-11:00; 16 room types across Classic, Suite, One/Two-Bedroom Apartment, Presidential Two Bedroom Apartment and Studio families; Green Key certification; Queens Beach 150 m; airport 24 km. Same URL the live Cape Town base-by-outings insight has linked since 18 October 2026."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/DajgDwrP",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "maun-lodge": {
       "url": "https://www.booking.com/hotel/bw/maun-lodge.html",
@@ -481,7 +539,10 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: eight interleaved Stay22 wraps without roam=false alternated 4 exact Chobe Safari Lodge detail landings and 4 Kasane search-results landings (42 properties). The prior roam=false resolver also sent the live CTA to Booking.com search. Held until a stable production click-through is verified.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 6/7 server-side wraps exact detail (locale-free 4/5, keep_landing=1 3/3), but two real-browser clicks both opened Kasane searchresults.html (49 properties). Alternating wrapper; hold retained."
       },
-      "hold_reason": "19 November 2026 audit: 6/7 server-side wraps exact detail (locale-free 4/5, keep_landing=1 3/3), but two real-browser clicks both opened Kasane searchresults.html (49 properties). Alternating wrapper; hold retained."
+      "hold_reason": "19 November 2026 audit: 6/7 server-side wraps exact detail (locale-free 4/5, keep_landing=1 3/3), but two real-browser clicks both opened Kasane searchresults.html (49 properties). Alternating wrapper; hold retained.",
+      "travelpayouts_url": "https://booking.tpk.lv/sOiZUVs5",
+      "travelpayouts_link_created_at": "2026-12-16",
+      "travelpayouts_redirect_checked_at": "2026-12-16"
     },
     "accra-city-hotel": {
       "url": "https://www.booking.com/hotel/gh/accra-city-hotel.en-gb.html",
@@ -496,7 +557,9 @@
         "verification_2026-11-17": "The locale-free /hotel/gh/accra-city-hotel.html and the .en-gb URL both landed on the exact detail in browser checks, but server-side wraps alternated: 3/10, 3/14 and 3/7 for the en-gb URL and 2/7 plus 8/14 for the locale-free URL. No exact-detail source produced a stable wrapped landing.",
         "limits": "No rates, availability, review scores beyond the 17 November reading, checkout, commission or attribution verified.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 7/12 server-side wraps exact detail (locale-free 2/5, .en-gb 2/2, keep_landing=1 1/3); still 5/12 searchresults.html. Not stable enough to reactivate."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/j8I0dH0b",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "lemon-beach-resort-elmina": {
       "url": "https://www.booking.com/hotel/gh/lemon-beach-resort-elmina.html",
@@ -510,7 +573,9 @@
         "summary": "17 November 2026 scheduled 4-hour audit: direct Booking.com detail confirmed in a browser session: Lemon Beach Resort, Komenda 1, Elmina, Ghana, beachfront and private beach, 197 reviews, 9.2 Wonderful, 4 out of 5 stars, room types, facilities, house rules. Direct URL identical to the editorial booking_url already published on the page. The .en-gb variant was also checked and its wrap alternated even more strongly toward search (1/7 detail).",
         "verification_2026-11-17": "Server-side wraps of the locale-free URL landed on the exact detail 8/14 and 7/10 times across two batches and on searchresults.html otherwise; the .en-gb variant landed on the exact detail only 1/7 times. No exact-detail source produced a stable wrapped landing.",
         "limits": "No rates, availability, review scores beyond the 17 November reading, checkout, commission or attribution verified."
-      }
+      },
+      "travelpayouts_url": "https://booking.tpk.lv/XiyWBf6c",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "steigenberger-hotel-el-tahrir-cairo": {
       "url": "https://www.booking.com/hotel/eg/steigenberger-el-tahrir.en-gb.html",
@@ -524,7 +589,9 @@
         "limits": "No rates, availability, review scores beyond the 18 November reading, checkout, commission or attribution verified."
       },
       "status": "hold",
-      "hold_reason": "18 November 2026 audit: Stay22 wrap lands on Cairo searchresults.html; exact detail landing not stable. Hold retained per Ridge Royal standard."
+      "hold_reason": "18 November 2026 audit: Stay22 wrap lands on Cairo searchresults.html; exact detail landing not stable. Hold retained per Ridge Royal standard.",
+      "travelpayouts_url": "https://booking.tpk.lv/UVgtsU71",
+      "travelpayouts_link_created_at": "2026-12-16"
     },
     "avani-victoria-falls-resort": {
       "url": "https://www.booking.com/hotel/zm/zambezi-sun.en-gb.html",
@@ -1200,6 +1267,68 @@
       "review_count": 37,
       "notes": "The Rwanda gorilla permit is not included. Confirm the Rwanda option and the full permit-inclusive cost: reviews may cover different itinerary variants.",
       "checked_at": "2026-10-11"
+    },
+    "table-mountain": {
+      "url": "https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-hike-via-india-venster-t302403/",
+      "provider": "getyourguide",
+      "title": "Cape Town: Table Mountain Hike via India Venster",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Guided Table Mountain summit hike; review the trail and fitness requirements before booking.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/ViSX9ENi",
+      "travelpayouts_link_created_at": "2026-12-16",
+      "travelpayouts_redirect_checked_at": "2026-12-16"
+    },
+    "sossusvlei": {
+      "url": "https://www.getyourguide.com/sesriem-l143532/2-day-scenic-sossusvlei-adventure-tour-t1314104/",
+      "provider": "getyourguide",
+      "title": "2-day Scenic Sossusvlei Adventure Tour",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Two-day guided Sossusvlei excursion; confirm itinerary, departures and inclusions with the operator.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/8z6xzWIx",
+      "travelpayouts_link_created_at": "2026-12-16"
+    },
+    "kilimanjaro-national-park": {
+      "url": "https://www.getyourguide.com/kilimanjaro-national-park-l1202/1-kilimanjaro-5-days-hiking-marangu-joining-tour-t668343/",
+      "provider": "getyourguide",
+      "title": "Kilimanjaro: 5-day Marangu joining trek",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Multi-day guided Marangu trek; confirm route, operator, permits and fees before booking.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/jkDuTrsn",
+      "travelpayouts_link_created_at": "2026-12-16"
+    },
+    "kwame-nkrumah-memorial-park": {
+      "url": "https://www.getyourguide.com/accra-l506/accra-makola-market-kwame-nkrumah-mausoleum-jamestown-t642241/",
+      "provider": "getyourguide",
+      "title": "Accra Makola Market, Kwame Nkrumah Mausoleum and Jamestown tour",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Multi-stop Accra tour that includes the Kwame Nkrumah Mausoleum; confirm memorial access and itinerary with the provider.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/9n5nHHYE",
+      "travelpayouts_link_created_at": "2026-12-16"
+    },
+    "nyungwe-national-park": {
+      "url": "https://www.getyourguide.com/kigali-l32466/kigali1-day-nyungwe-canopy-walk-waterfall-tour-adventure-t937129/",
+      "provider": "getyourguide",
+      "title": "Nyungwe canopy walk and waterfall tour",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Guided Nyungwe canopy walk and waterfall excursion; confirm departure and park access details with the provider.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/WxRu4gav",
+      "travelpayouts_link_created_at": "2026-12-16"
+    },
+    "ngorongoro-conservation-area": {
+      "url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
+      "provider": "getyourguide",
+      "title": "Ngorongoro Crater full-day safari tour",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Full-day guided Ngorongoro Crater game drive; confirm pickup area, NCAA fees and inclusions with the operator.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/pTGSNadT",
+      "travelpayouts_link_created_at": "2026-12-16",
+      "travelpayouts_redirect_checked_at": "2026-12-16"
     }
   }
 }
