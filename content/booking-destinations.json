@@ -1329,6 +1329,22 @@
       "travelpayouts_url": "https://getyourguide.tpk.lv/pTGSNadT",
       "travelpayouts_link_created_at": "2026-12-16",
       "travelpayouts_redirect_checked_at": "2026-12-16"
+    },
+    "mount-kenya-national-park": {
+      "url": "https://www.getyourguide.com/chogoria-l218639/mount-kenya-4-day-guided-hike-to-point-lenana-t1115555/",
+      "provider": "getyourguide",
+      "title": "Mount Kenya: 4-Day Guided Hike to Point Lenana",
+      "operator": "Go Mountkenya Expendation",
+      "checked_at": "2026-12-16",
+      "status": "active",
+      "notes": "Exact GetYourGuide product 1115555 loaded on 16 Dec 2026 with availability selection. No booking or date selection was made. Confirm operator licensing, route, acclimatisation profile and total costs including park fees before booking.",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/chogoria-l218639/mount-kenya-4-day-guided-hike-to-point-lenana-t1115555/",
+        "verification_2026_12_16": "Product 1115555 opened and showed its exact title, operator and availability interface. Operator licensing was not independently verified."
+      },
+      "travelpayouts_url": "https://getyourguide.tpk.lv/kYHzSF3h",
+      "travelpayouts_link_created_at": "2026-12-16",
+      "travelpayouts_redirect_checked_at": "2026-12-16"
     }
   }
 }
