@@ -2324,6 +2324,7 @@
     ],
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
+    "show_activity_booking_offers": false,
     "hero_image_url": "",
     "hero_image_alt": "",
     "gallery": [],

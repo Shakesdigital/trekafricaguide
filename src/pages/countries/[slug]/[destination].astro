@@ -23,7 +23,7 @@ const { destination } = Astro.props;
 const country = destination.country;
 const otherDestinations = model.localDestinations.filter((item) => item.country.slug === country.slug && item.slug !== destination.slug);
 const sidebar = relatedSidebar(model, destination, 'destination');
-const bookableActivities = destination.activities.filter((activity) =>
+const bookableActivities = destination.show_activity_booking_offers === false ? [] : destination.activities.filter((activity) =>
   bookingPresentations(activity, activity.bookingOffers || []).length > 0
 );
 ---
