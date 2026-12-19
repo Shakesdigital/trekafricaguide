@@ -13,8 +13,6 @@
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=3678955, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/kibale-forest-camp-kyenjojo.html still lands on Kyenjojo searchresults.html (3 properties). Not an exact detail landing."
       },
-      "travelpayouts_url": "https://booking.tpk.lv/DBqk3JFY",
-      "travelpayouts_link_created_at": "2026-12-16",
       "travelpayouts_redirect_checked_at": "2026-12-16"
     },
     "casa-del-papa": {
@@ -30,8 +28,6 @@
       },
       "status": "hold",
       "hold_reason": "19 November 2026 audit: 2/8 server-side exact detail; 0/3 with keep_landing=1. Ouidah searchresults.html dominates; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/xAdsPcwe",
-      "travelpayouts_link_created_at": "2026-12-16",
       "travelpayouts_redirect_checked_at": "2026-12-16"
     },
     "dar-said": {
@@ -46,9 +42,7 @@
         "summary": "Primary detail identifies Rue Toumi, Sidi Bou Said, Tunisia; rejected Morocco namesakes.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=247639, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Tunis searchresults.html (dest_id=247639) dominates. Hold retained."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/UvUXLFK3",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "emerson-spice": {
       "url": "https://www.booking.com/hotel/tz/emersonspice.en-gb.html",
@@ -62,9 +56,7 @@
         "summary": "8 November 2026: the Expedia property-detail URL (property ID 31570310, rooms Belle, Violetta and Mimi) demoted in real-browser click-throughs through the Stay22 wrapper to an Expedia Hotel-Search page for Kiponda/Zanzibar rather than the property page; server-side retries alternated between the property page and rate-limited search fallbacks, so the Expedia entry could not be trusted. Switched to the exact Booking.com property listing identified by search-engine retrieval as 'Emerson Spice, Zanzibar City' (Stone Town Beach about 300 m); the Stay22 wrapper preserves the /hotel/tz/emersonspice.html detail path, matching the verified pattern of the other Booking.com entries. Do not confuse with Emerson on Hurumzi, a different property. Direct Booking.com detail content is bot-walled to automated retrieval; no rate, availability, rating or review claims made.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=12566246, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail; .en-gb 1/2, locale-free 0/3; Kiponda searchresults.html (dest_id=12566246) dominates. Hold retained."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/dICXTDzA",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "hilton-cabo-verde-sal-resort": {
       "url": "https://www.booking.com/hotel/cv/hilton-cabo-verde-sal-resort.html",
@@ -78,9 +70,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/yZv7yPpe",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 1/8 server-side exact detail; Santa Maria searchresults.html dominates; hold retained."
     },
     "kruger-shalati": {
       "url": "https://www.booking.com/hotel/za/kruger-shalati-the-train-on-the-bridge.html",
@@ -93,9 +83,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing.",
-      "travelpayouts_url": "https://booking.tpk.lv/zLHt7QzP",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: both the booked /hotel/za/kruger-shalati-the-train-on-the-bridge.html and the shortened /hotel/za/kruger-shalati.html alternate between a shell and Skukuza searchresults.html (16 properties). No stable exact detail landing."
     },
     "les-paletuviers": {
       "url": "https://www.booking.com/hotel/sn/les-pala-c-tuviers.en-gb.html",
@@ -110,9 +98,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/wWsGTiEU",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Toubakouta searchresults.html (dest_id=741163) dominates. Hold retained."
     },
     "maribela-hotel": {
       "url": "https://www.booking.com/hotel/et/maribela-lalibela.html",
@@ -125,9 +111,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing.",
-      "travelpayouts_url": "https://booking.tpk.lv/wBtIcrBB",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of locale-free /hotel/et/maribela-lalibela.html still lands on Lalibela searchresults.html (32 properties), Maribela first in the list. Not an exact detail landing."
     },
     "marriott-mena-house-cairo": {
       "url": "https://www.booking.com/hotel/eg/mena-house-oberoi.html",
@@ -139,9 +123,7 @@
         "summary": "Primary detail identifies Marriott Mena House at Pyramids Road, Giza, Cairo, Egypt; legacy Oberoi URL remains associated with current Marriott name."
       },
       "status": "hold",
-      "hold_reason": "11 November 2026: Booking.com and the replacement Hotels.com ho654475 both fail exact-detail live click-through. Hotels.com initially rendered detail during candidate research, but the production click opened multi-property Hotel-Search results (browser content confirmed). Keep held until a stable exact wrapped detail landing is verified.",
-      "travelpayouts_url": "https://booking.tpk.lv/HPdb4VhG",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "11 November 2026: Booking.com and the replacement Hotels.com ho654475 both fail exact-detail live click-through. Hotels.com initially rendered detail during candidate research, but the production click opened multi-property Hotel-Search results (browser content confirmed). Keep held until a stable exact wrapped detail landing is verified."
     },
     "mount-nelson-a-belmond-hotel": {
       "url": "https://www.booking.com/hotel/za/belmond-mount-nelson.html",
@@ -158,9 +140,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/MBVS2IbN",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 6/8 server-side wraps exact detail; in a browser the wrap rendered the exact property once (h1 Mount Nelson, A Belmond Hotel, Cape Town; 9.7 Exceptional from 184 reviews), once opened Cape Town searchresults.html (5,503 properties) and twice timed out on the detail URL. Alternating wrapper; hold retained."
     },
     "ol-tukai-lodge-amboseli": {
       "url": "https://www.hotels.com/ho508661/ol-tukai-lodge-amboseli-amboseli-kenya/",
@@ -174,9 +154,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained.",
-      "travelpayouts_url": "https://hotels.tpk.lv/IZfAhixR",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: Hotels.com ho508661 wrap landed exact 4/5 server-side, but the real-browser click opened Hotels.com Hotel-Search with selected=7050582, not the full property page. Hold retained."
     },
     "paraa-safari-lodge": {
       "url": "https://www.booking.com/hotel/ug/paraa-safari-lodge.html",
@@ -190,9 +168,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/Snmbrvt1",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: locale-free /hotel/ug/paraa-safari-lodge.html 4/5 exact detail, but 0/3 with keep_landing=1. Alternating; hold retained."
     },
     "ridge-royal-hotel": {
       "url": "https://www.booking.com/hotel/gh/ridge-royal-cape-coast.en-gb.html",
@@ -206,9 +182,7 @@
         "summary": "Rechecked 28 October 2026: the English Booking.com exact property detail names Ridge Royal Hotel Cape Coast and gives Number 1, 2nd Ridge, Cape Coast, Ghana. The page lists accommodation and facilities for this specific property. No rates, availability, score or review total is copied into the guide.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=10647230, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 0/4 exact detail in either locale form; Cape Coast searchresults.html (dest_id=10647230) dominates. Hold retained."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/iGtuHoxE",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "serengeti-serena-safari-lodge": {
       "url": "https://www.booking.com/hotel/tz/serengeti-serena-safari-lodge.en-gb.html",
@@ -223,9 +197,7 @@
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=2357218, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/tz/serengeti-serena-safari-lodge.html lands on Serengeti National Park searchresults.html (34 properties), Serena first. Not an exact detail landing.",
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/tz/serengeti-serena-safari-lodge.html 5/7 exact detail across rounds; .en-gb and keep_landing variants weaker. Alternating; hold retained."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/OkfdtQ9o",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "sossusvlei-lodge": {
       "url": "https://www.booking.com/hotel/na/sossusvlei-lodge.en-gb.html",
@@ -240,9 +212,7 @@
         "redirect_check_2026_11_19": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/h59gPria",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 01:35-01:50 UTC audit: 10/10 server-side Stay22 wraps of the locale-free /hotel/na/sossusvlei-lodge.html landed on the exact detail path, but two real-browser clicks on the same wrap both opened Sesriem searchresults.html (17 properties). Server URL shape is therefore not accepted as exact evidence here; hold retained."
     },
     "the-place-resort-tokeh": {
       "url": "https://www.agoda.com/en-ie/the-place-resort-at-tokeh-beach-h88167521/hotel/toke-sl.html",
@@ -267,9 +237,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/4E4lNAJN",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: locale-free /hotel/zw/the-victoria-falls.html landed exact 2/2, then 2/5 and 2/3 with keep_landing=1; the .en-gb variant landed search 2/2. Alternating; hold retained."
     },
     "camp-okavango": {
       "status": "unavailable",
@@ -323,9 +291,7 @@
         "summary": "12 November 2026 (Kampala), scheduled routine: browser search for 'Desert Quiver Camp Namibia' returned the exact property detail page at /hotel/na/desert-quiver-camp.html (locale-free), identifying Desert Quiver Camp at Farm On D826/C27, Sesriem, Namibia. Switched from .en-gb variant which redirected to search. Direct detail content bot-walled; no OTA rating, review count, rates, availability or affiliate attribution verified.",
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=1582394, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/na/desert-quiver-camp.html lands on Sesriem searchresults.html (17 properties). Not an exact detail landing."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/29WgHQTO",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "amboseli-serena-safari-lodge": {
       "url": "https://www.booking.com/hotel/ke/amboseli-serena-safari-lodge.html",
@@ -339,9 +305,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/YajnvlxW",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 4/8 server-side exact detail (locale-free 3/5, keep_landing=1 1/3); repeated Amboseli searchresults.html landings. Hold retained."
     },
     "red-chilli-rest-camp": {
       "url": "https://www.booking.com/hotel/ug/red-chilli-rest-camp.html",
@@ -354,9 +318,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing.",
-      "travelpayouts_url": "https://booking.tpk.lv/lqWX1eAE",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/red-chilli-rest-camp.html lands on Murchison Falls National Park searchresults.html (5 properties). Not an exact detail landing."
     },
     "buhoma-community-rest-camp": {
       "url": "https://www.booking.com/hotel/ug/buhoma-community-rest-camp-kanungu.en-gb.html",
@@ -380,9 +342,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail.",
-      "travelpayouts_url": "https://expedia.tpk.lv/PIOxwqwE",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Booking.com /hotel/zm/jollyboys-backpackers.html wraps to Livingstone searchresults.html (115 properties). The existing Expedia candidate still lands on Hotel-Search. No exact detail."
     },
     "fairway-boutique-hotel": {
       "url": "https://www.booking.com/hotel/ug/fairway-amp-spa.en-gb.html",
@@ -396,9 +356,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/N4AEz2aa",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 2/4 exact detail across locale forms; Kampala searchresults.html on the rest. Alternating; hold retained."
     },
     "kigali-serena-hotel": {
       "url": "https://www.booking.com/hotel/rw/kigali-serena.en-gb.html",
@@ -412,9 +370,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/kWnfOIpi",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 0/4 exact detail in either locale form (Kigali searchresults.html, dest_id=1296492). Hold retained."
     },
     "nairobi-serena-hotel": {
       "url": "https://www.booking.com/hotel/ke/nairobi-serena.html",
@@ -427,9 +383,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing.",
-      "travelpayouts_url": "https://booking.tpk.lv/EUiFY5qS",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ke/nairobi-serena.html lands on Nairobi searchresults.html (10,348 properties). Not an exact detail landing."
     },
     "mountains-of-the-moon-hotel": {
       "url": "https://www.booking.com/hotel/ug/mountains-of-the-moon.html",
@@ -442,9 +396,7 @@
         "redirect_check": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing."
       },
       "status": "hold",
-      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing.",
-      "travelpayouts_url": "https://booking.tpk.lv/fzgrUbX3",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "15 November 2026 scheduled 4-hour audit: Stay22 wrap of /hotel/ug/mountains-of-the-moon.html lands on Fort Portal searchresults.html (64 properties). Not an exact detail landing."
     },
     "zanzibar-white-sand-luxury-villas": {
       "url": "https://www.booking.com/hotel/tz/white-sand-luxury-villas-amp-spa.en-gb.html",
@@ -458,9 +410,7 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained."
       },
       "status": "hold",
-      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/hNXEsA1X",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "19 November 2026 audit: 1/4 exact detail (locale-free 1/2, .en-gb 0/2); Paje searchresults.html dominates. Hold retained."
     },
     "hotel-barmoi-freetown": {
       "url": "https://www.booking.com/hotel/sl/barmoi.en-gb.html",
@@ -475,9 +425,7 @@
         "verification_2026-11-13": "Stay22 redirect chain lands on searchresults.html with dest_id=1985626, dest_type=hotel; correct property appears in results but not exact detail page.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 1/4 exact detail; Freetown searchresults.html (dest_id=1985626) dominates. Hold retained."
       },
-      "notes": "Exact OTA product verified in browser (see evidence). No current price, availability or affiliate attribution claim is made; review score quoted on-page with a checked date.",
-      "travelpayouts_url": "https://booking.tpk.lv/I8Jn6SdT",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "notes": "Exact OTA product verified in browser (see evidence). No current price, availability or affiliate attribution claim is made; review score quoted on-page with a checked date."
     },
     "royal-livingstone-hotel": {
       "url": "https://www.booking.com/hotel/zm/the-royal-livingstone.html",
@@ -491,9 +439,7 @@
         "verification_2026_11_18_0922": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified."
       },
       "status": "hold",
-      "hold_reason": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified.",
-      "travelpayouts_url": "https://booking.tpk.lv/U74RLv9i",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "18 November 2026 09:22 UTC audit: the exact Royal Livingstone Hotel by Anantara detail opened correctly once without roam=false, but the prior live resolver emitted roam=false and the new resolver has not yet completed a stable production sample. Held until a production click-through is verified."
     },
     "president-hotel-bantry-bay": {
       "url": "https://www.booking.com/hotel/za/president-cape-town.en-gb.html",
@@ -505,9 +451,7 @@
       "evidence": {
         "source_url": "https://www.booking.com/hotel/za/president-cape-town.en-gb.html",
         "summary": "Browser session 16 November 2026: exact property detail page resolves directly (not searchresults). Confirmed: President Hotel, 4 Alexander Road, Bantry Bay, Sea Point, 8001 Cape Town; 8.5/10 from 2,822 reviews; location 9.4; check-in 14:00-00:00, check-out 06:00-11:00; 16 room types across Classic, Suite, One/Two-Bedroom Apartment, Presidential Two Bedroom Apartment and Studio families; Green Key certification; Queens Beach 150 m; airport 24 km. Same URL the live Cape Town base-by-outings insight has linked since 18 October 2026."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/DajgDwrP",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "maun-lodge": {
       "url": "https://www.booking.com/hotel/bw/maun-lodge.html",
@@ -540,8 +484,6 @@
         "redirect_check_2026_11_19": "19 November 2026 audit: 6/7 server-side wraps exact detail (locale-free 4/5, keep_landing=1 3/3), but two real-browser clicks both opened Kasane searchresults.html (49 properties). Alternating wrapper; hold retained."
       },
       "hold_reason": "19 November 2026 audit: 6/7 server-side wraps exact detail (locale-free 4/5, keep_landing=1 3/3), but two real-browser clicks both opened Kasane searchresults.html (49 properties). Alternating wrapper; hold retained.",
-      "travelpayouts_url": "https://booking.tpk.lv/sOiZUVs5",
-      "travelpayouts_link_created_at": "2026-12-16",
       "travelpayouts_redirect_checked_at": "2026-12-16"
     },
     "accra-city-hotel": {
@@ -557,9 +499,7 @@
         "verification_2026-11-17": "The locale-free /hotel/gh/accra-city-hotel.html and the .en-gb URL both landed on the exact detail in browser checks, but server-side wraps alternated: 3/10, 3/14 and 3/7 for the en-gb URL and 2/7 plus 8/14 for the locale-free URL. No exact-detail source produced a stable wrapped landing.",
         "limits": "No rates, availability, review scores beyond the 17 November reading, checkout, commission or attribution verified.",
         "redirect_check_2026_11_19": "19 November 2026 audit: 7/12 server-side wraps exact detail (locale-free 2/5, .en-gb 2/2, keep_landing=1 1/3); still 5/12 searchresults.html. Not stable enough to reactivate."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/j8I0dH0b",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "lemon-beach-resort-elmina": {
       "url": "https://www.booking.com/hotel/gh/lemon-beach-resort-elmina.html",
@@ -573,9 +513,7 @@
         "summary": "17 November 2026 scheduled 4-hour audit: direct Booking.com detail confirmed in a browser session: Lemon Beach Resort, Komenda 1, Elmina, Ghana, beachfront and private beach, 197 reviews, 9.2 Wonderful, 4 out of 5 stars, room types, facilities, house rules. Direct URL identical to the editorial booking_url already published on the page. The .en-gb variant was also checked and its wrap alternated even more strongly toward search (1/7 detail).",
         "verification_2026-11-17": "Server-side wraps of the locale-free URL landed on the exact detail 8/14 and 7/10 times across two batches and on searchresults.html otherwise; the .en-gb variant landed on the exact detail only 1/7 times. No exact-detail source produced a stable wrapped landing.",
         "limits": "No rates, availability, review scores beyond the 17 November reading, checkout, commission or attribution verified."
-      },
-      "travelpayouts_url": "https://booking.tpk.lv/XiyWBf6c",
-      "travelpayouts_link_created_at": "2026-12-16"
+      }
     },
     "steigenberger-hotel-el-tahrir-cairo": {
       "url": "https://www.booking.com/hotel/eg/steigenberger-el-tahrir.en-gb.html",
@@ -589,9 +527,7 @@
         "limits": "No rates, availability, review scores beyond the 18 November reading, checkout, commission or attribution verified."
       },
       "status": "hold",
-      "hold_reason": "18 November 2026 audit: Stay22 wrap lands on Cairo searchresults.html; exact detail landing not stable. Hold retained per Ridge Royal standard.",
-      "travelpayouts_url": "https://booking.tpk.lv/UVgtsU71",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "hold_reason": "18 November 2026 audit: Stay22 wrap lands on Cairo searchresults.html; exact detail landing not stable. Hold retained per Ridge Royal standard."
     },
     "avani-victoria-falls-resort": {
       "url": "https://www.booking.com/hotel/zm/zambezi-sun.en-gb.html",
@@ -612,6 +548,65 @@
     }
   },
   "activities": {
+    "victoria-falls-zambezi-white-water-rafting": {
+      "url": "https://www.getyourguide.com/victoria-falls-town-l127068/victoria-falls-zimbabwe-white-water-rafting-zambezi-river-t526987/",
+      "provider": "getyourguide",
+      "title": "Victoria Falls White Water Rafting on the Zambezi River",
+      "operator": "Mpala Guest & Adventure Farm",
+      "rating": 4.9,
+      "review_count": 25,
+      "notes": "This is a separate operator from the Wild Horizons reference in the guide. Its listing describes a strenuous gorge descent and climb; check current fitness requirements, route, safety briefing and pickup before booking.",
+      "checked_at": "2026-12-19",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/victoria-falls-town-l127068/victoria-falls-zimbabwe-white-water-rafting-zambezi-river-t526987/",
+        "summary": "Exact Zambezi rafting product opened 19 December 2026. The Travelpayouts shortlink resolved to product 526987 with partner_id=0JJQDRO and the account campaign parameter; date selection was not used."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/lc7wZ2cA"
+    },
+    "kibale-chimpanzee-trekking": {
+      "url": "https://www.getyourguide.com/fort-portal-l176194/kibale-national-park-chimpanzee-tracking-tour-t875387/",
+      "provider": "getyourguide",
+      "title": "Kibale National Park Chimpanzee Tracking Tour",
+      "operator": "Engeya Tours & Travel",
+      "notes": "The listing describes a guided Kibale chimpanzee trek and states that tracking and park fees are included. Confirm current operator authorisation, permit holder details, pickup point and inclusions before booking.",
+      "checked_at": "2026-12-19",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/fort-portal-l176194/kibale-national-park-chimpanzee-tracking-tour-t875387/",
+        "summary": "Exact Kibale chimpanzee tracking product opened 19 December 2026. The Travelpayouts shortlink resolved to product 875387 with partner_id=0JJQDRO and the account campaign parameter; no date was selected."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/cZwdvLiY"
+    },
+    "kibale-chimpanzee-habituation-experience": {
+      "url": "https://www.getyourguide.com/kibale-national-park-l148818/kibale-national-park-chimpanzee-habituation-day--t965570/",
+      "provider": "getyourguide",
+      "title": "Kibale National Park Chimpanzee Habituation Day",
+      "operator": "Trek Rwenzori Tours",
+      "notes": "The listing describes a full-day habituation experience and lists a ranger guide and park entry among its inclusions. Confirm the current habituation permit, operator authorisation and pickup details before booking.",
+      "checked_at": "2026-12-19",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/kibale-national-park-l148818/kibale-national-park-chimpanzee-habituation-day--t965570/",
+        "summary": "Exact Kibale habituation product opened 19 December 2026. The Travelpayouts shortlink resolved to product 965570 with partner_id=0JJQDRO and the account campaign parameter; no date was selected."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/ozVBEZ5W"
+    },
+    "djanet-tassili-rock-art-expedition": {
+      "url": "https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/",
+      "provider": "getyourguide",
+      "title": "Djanet: 4-Day Desert Adventure in Tassili N’Ajjer",
+      "operator": "Cozy Vibes Travel Algeria",
+      "notes": "Four-day private-group desert itinerary that includes prehistoric rock-art sites and the Tigharghart petroglyph. Confirm current local permissions, transport, flights and inclusions before booking.",
+      "checked_at": "2026-12-19",
+      "status": "review-limited",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/",
+        "summary": "Exact Djanet and Tassili N’Ajjer product opened 19 December 2026. The Travelpayouts shortlink resolved to product 1110780 with partner_id=0JJQDRO and the account campaign parameter; no date was selected."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/DHcZxcVe"
+    },
     "maasai-mara-balloon-safari": {
       "url": "https://www.getyourguide.com/keekorok-l247032/maasai-mara-hot-air-balloon-safari-with-a-bush-breakfast-t254357/",
       "provider": "getyourguide",
@@ -623,7 +618,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/UKpBHjqq"
     },
     "bwindi-gorilla-trekking": {
       "url": "https://www.getyourguide.com/kigali-l32466/1-day-gorilla-tour-in-bwindi-from-kigali-t792979/",
@@ -636,7 +633,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/kLhoICpB"
     },
     "amboseli-game-drive-safari": {
       "url": "https://www.getyourguide.com/nairobi-l267/nairobi-day-tour-to-amboseli-national-park-maasai-village-t543578/",
@@ -649,7 +648,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/VvObhH9Y"
     },
     "atlas-mountains-day-trip": {
       "url": "https://www.getyourguide.com/asni-l115647/marrakech-atlas-mountains-ourika-5-valleys-day-tour-t11542/",
@@ -662,7 +663,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/GUlR7Lno"
     },
     "serengeti-balloon-safari": {
       "url": "https://www.getyourguide.com/serengeti-national-park-l123040/serengeti-national-park-balloon-safari-at-dawn-t383490/",
@@ -675,11 +678,14 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/LYWjFWfF"
     },
     "table-mountain-guided-hike": {
       "url": "https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-hike-via-india-venster-t302403/",
       "provider": "getyourguide",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/ViSX9ENi",
       "title": "Table Mountain guided hike via India Venster",
       "operator": "Atlantic Outlook",
       "rating": 5,
@@ -701,7 +707,9 @@
       "checked_at": "2026-11-08",
       "evidence": {
         "review_check": "Exact product detail retrieved in a browser session 8 November 2026: product 834942, provider Expedition-Go Tours, 4.7/5 from 220 reviews, itinerary covering Cape Coast Castle, Elmina Castle and Kakum National Park from Accra. This recheck clears the earlier hold that followed a failed non-browser retrieval. Scores may change."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/aOyPogNq"
     },
     "victoria-falls-guided-walk": {
       "url": "https://www.getyourguide.com/victoria-falls-town-l127068/zimbabwe-zambia-guided-tour-of-the-falls-from-both-sides-t414370/",
@@ -714,7 +722,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/FJ6oBaD6"
     },
     "okavango-mokoro-safari": {
       "url": "https://www.getyourguide.com/maun-l116302/okavango-delta-full-day-mokorocanoe-tour-all-inclusive-t604726/",
@@ -727,7 +737,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/iEFN5sh1"
     },
     "volcanoes-gorilla-trek": {
       "url": "https://www.getyourguide.com/kigali-l32466/kigali-rwanda-gorilla-tracking-in-volcanoes-national-park-t537766/",
@@ -740,7 +752,9 @@
       "checked_at": "2026-10-24",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/FTnJtM61"
     },
     "giza-pyramids-guided-tour": {
       "url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
@@ -764,7 +778,9 @@
       "evidence": {
         "source_url": "https://www.getyourguide.com/zanzibar-tsiti-l872/kameni-grad-vodjeni-istorijski-obilazak-grada-t566480/",
         "summary": "Retrieved listing identifies product/operator. Direct HTTP refresh 403; current rates, availability and review totals not confirmed."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/39SUNFKJ"
     },
     "marrakech-medina-street-food-tour": {
       "url": "https://www.getyourguide.com/en-gb/argana-l191087/marrakech-street-food-tour-with-a-local-guide-t490970/",
@@ -779,7 +795,9 @@
         "source_url": "https://www.getyourguide.com/en-gb/argana-l191087/marrakech-street-food-tour-with-a-local-guide-t490970/",
         "summary": "Exact detail checked 2026-10-17 identifies product 490970 and provider Reiseführer Abdo, itinerary, duration, meeting point and inclusions. Displayed 4.8/5 from 4,104 reviews; September 2026 feedback includes positive experiences and practical caveats.",
         "review_check": "Exact product and review aggregate retrieved 24 October 2026; scores may change. Individual evidence in 2026-10-24 activity research ledgers."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/8G3K2LJw"
     },
     "volcanoes-golden-monkey-trekking": {
       "url": "https://www.getyourguide.com/kigali-l32466/golden-monkey-trekking-with-lunch-t850037/",
@@ -792,7 +810,9 @@
       "checked_at": "2026-11-06",
       "evidence": {
         "review_check": "Exact product and review aggregate retrieved 6 November 2026; scores may change. Dated reviews recorded in the 2026-11-06 research ledger."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/T36PlRBg"
     },
     "nyungwe-canopy-walk": {
       "url": "https://www.getyourguide.com/kigali-l32466/kigali1-day-nyungwe-canopy-walk-waterfall-tour-adventure-t937129/",
@@ -805,7 +825,9 @@
       "checked_at": "2026-11-09",
       "evidence": {
         "review_check": "Exact product and review aggregate read live 9 November 2026 (score 3.7/5 from 7 reviews). Dated reviews recorded in the research ledger; scores may change."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/WxRu4gav"
     },
     "kruger-national-park-game-drive": {
       "url": "https://www.getyourguide.com/en-gb/skukuza-l192363/kruger-national-park-full-day-game-drive-with-pickup-t433574/",
@@ -817,7 +839,9 @@
       "notes": "Full-day open-vehicle game drive. Confirm the pickup area; food and park conservation fees are extra.",
       "checked_at": "2026-10-11",
       "status": "active",
-      "verification_note": "Exact product re-verified live in search index 2026-11-09 (title and Big-5 open-vehicle description match); direct platform fetch automation-blocked, so no rate or availability claim is made."
+      "verification_note": "Exact product re-verified live in search index 2026-11-09 (title and Big-5 open-vehicle description match); direct platform fetch automation-blocked, so no rate or availability claim is made.",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/F2yy4KOi"
     },
     "jozani-forest-guided-visit": {
       "url": "https://www.getyourguide.com/jozani-l239369/zanzibar-jozani-forest-nature-walk-and-wildlife-tour-t968921/",
@@ -830,7 +854,9 @@
       "checked_at": "2026-11-10",
       "evidence": {
         "review_check": "Exact product (t968921) retrieved in a browser session 8 November 2026: 5/5 from 2 reviews, entrance fee + guided forest and mangrove walk. Platform's Jozani category listings confirmed the same product live 10 November 2026 (2–5 h, private group, pickup advertised, from USD 45). Direct fetch 403 (bot wall). Scores may change."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/UoGqnIwa"
     },
     "sossusvlei-guided-dune-excursion": {
       "url": "https://www.getyourguide.com/sesriem-l143532/2-day-scenic-sossusvlei-adventure-tour-t1314104/",
@@ -843,7 +869,9 @@
       "checked_at": "2026-11-10",
       "evidence": {
         "review_check": "Exact product page, provider, inclusions, exclusions and review aggregate retrieved live 10 November 2026; scores may change. Details in the 2026-11-10 sossusvlei-guided-dune-excursion research ledger and docs/editorial-progress.json."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/8z6xzWIx"
     },
     "sal-island-circuit-excursion": {
       "url": "https://www.getyourguide.com/santa-maria-cape-verde-l141321/cape-verde-6-hour-sal-experience-t268017/",
@@ -856,7 +884,9 @@
       "checked_at": "2026-11-13",
       "evidence": {
         "review_check": "Exact product page opened and read live in a browser session 13 November 2026 (product ID 268017); 4.8/5 from 4,514 reviews; from EUR 35 per person; scores may change. The same product sits behind the Sal Island attraction page's booking CTA (booking-destinations.attractions['sal-island'])."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/DsBo7Qlx"
     },
     "kwame-nkrumah-memorial-park-guided-visit": {
       "url": "https://www.getyourguide.com/accra-l506/accra-makola-market-kwame-nkrumah-mausoleum-jamestown-t642241/",
@@ -869,7 +899,9 @@
       "checked_at": "2026-11-13",
       "evidence": {
         "review_check": "Exact product page opened and read live in a browser session 13 November 2026 (product ID 642241); 5.0/5 from 1 review (Alecia, US, 18 Apr 2026); From €60 per person, 6 hours, English host, free cancellation 24h; scores may change. Sample too small to be representative."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/9n5nHHYE"
     },
     "ouidah-ganvie-heritage-excursion": {
       "url": "https://www.getyourguide.com/ganvie-l241520/explore-ganvie-ouidah-at-the-heart-of-history-and-traditions-t1144752/",
@@ -882,7 +914,9 @@
       "checked_at": "2026-11-15",
       "evidence": {
         "review_check": "Exact product page checked 15 November 2026: provider Wa Africa; 7 hours; small group max 5; pickup from eight Cotonou hotels; 2.5-hour Ganvié visit and 4.5-hour Ouidah visit; free cancellation up to 24 hours; displayed 5/5 from 2 reviews. Sample is too small to infer broad quality."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/Bj7xxP8N"
     },
     "tunis-carthage-sidi-bou-said-guided-walk": {
       "url": "https://www.getyourguide.com/en-gb/tunis-l304/tunis-medina-carthage-sidi-bousaid-private-trip-w-lunch-t553079/",
@@ -897,7 +931,9 @@
         "source_url": "https://www.getyourguide.com/en-gb/tunis-l304/tunis-medina-carthage-sidi-bousaid-private-trip-w-lunch-t553079/",
         "summary": "17 November 2026 scheduled 4-hour audit: exact GetYourGuide product page read in a browser session. Page title Tunis: Medina, Carthage and Sidi Bou Said Private Day Trip, Top rated 4.8 from 147 reviews, Activity provider Didon Tours, Product ID 553079, Duration 6 hours, from EUR 49 per person, hotel pickup included, free cancellation up to 24 hours. Locale-free /tunis-l304/ path loads the same product; no search or fallback page.",
         "limits": "No live availability, price at a chosen date, checkout or attribution verified."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/g7bf4R53"
     },
     "sine-saloum-pirogue-excursion": {
       "url": "https://www.getyourguide.com/dakar-l32481/dakar-saloum-islands-full-day-tour-with-lunch-drinks-t1243074/",
@@ -912,7 +948,9 @@
         "source_url": "https://www.getyourguide.com/dakar-l32481/dakar-saloum-islands-full-day-tour-with-lunch-drinks-t1243074/",
         "summary": "17 November 2026 scheduled 4-hour audit: exact GetYourGuide product page read in a browser session. Page title Dakar: Saloum Islands Full-Day Tour with Lunch and Drinks, 5.0 from 1 review, Activity provider Travel with ziggy, Product ID 1243074, Duration 10 hours, meeting point Monument de la Renaissance Africaine, Dakar, from EUR 165 per person, free cancellation up to 24 hours.",
         "limits": "Limited review evidence (1 review). No live availability, price at a chosen date, checkout or attribution verified."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/T5robShu"
     },
     "erg-chebbi-merzouga-camel-trek": {
       "url": "https://www.getyourguide.com/s/?q=Merzouga+overnight+camel+trek",
@@ -929,20 +967,21 @@
       "hold_reason": "Exact product URL not yet verified; search URL used as interim. Need browser click-through to confirm exact product detail landing and Stay22 wrapper stability."
     },
     "kilimanjaro-kibo-summit-trek": {
-      "url": "https://www.getyourguide.com/kilimanjaro-national-park-l1202/1-kilimanjaro-5-days-hiking-marangu-joining-tour-t668343/",
+      "url": "https://www.getyourguide.com/en-gb/kilimanjaro-national-park-l1202/5-day-kilimanjaro-climb-marangu-route-t1112253/",
       "provider": "getyourguide",
-      "title": "1. Kilimanjaro 5-days hiking Marangu joining tour",
-      "cta_label": "Kilimanjaro 5-Day Marangu Joining Tour via Kibo Hut on GetYourGuide",
-      "operator": "KILINGE -ADVENTURES",
+      "title": "5-Day Kilimanjaro Climb Marangu Route",
+      "cta_label": "Check availability for the 5-day Marangu route on GetYourGuide",
+      "operator": "Kilimanjaro Winners And Safaris",
       "status": "active",
-      "notes": "The reviewed listing states that the advertised US$675 price excludes national park fees. Introducing Tanzania reports that one customer described an additional payment of about US$750; this is an unconfirmed customer report, not a verified current or standard fee. Ask the operator for a written all-in price and confirm the currency and final checkout total. The five-day joining-group itinerary is tight for acclimatisation and departures are date-based; confirm the itinerary, selected date, group format and current terms directly before booking.",
-      "checked_at": "2026-12-02",
+      "notes": "The listing describes a five-day guided Marangu route. Confirm the selected itinerary, acclimatisation plan, current inclusions and exclusions, and departure terms with the provider before booking.",
+      "checked_at": "2026-12-19",
       "evidence": {
-        "source_url": "https://www.getyourguide.com/kilimanjaro-national-park-l1202/1-kilimanjaro-5-days-hiking-marangu-joining-tour-t668343/",
-        "summary": "The exact GetYourGuide product URL and product ID 668343 are approved by the Growth Manager for the five-day Marangu joining tour. GetYourGuide's detail page returned an automated access challenge during this check, so the linked page's live price, date availability and checkout total were not directly verified. Introducing Tanzania's independently reviewed page links to this exact GetYourGuide product and reports a US$675 advertised price excluding park fees, a five-day Marangu itinerary, joining-tour format, date selection, and one customer's report of an additional payment of about US$750. The latter is unconfirmed and is not presented as a standard or current fee. Checked 2 December 2026.",
-        "secondary_source_url": "https://introducingtanzania.com/1-kilimanjaro-5-days-hiking-marangu-joining-tour/",
-        "verification_limits": "Direct GetYourGuide product-page inspection was blocked by an automated access challenge. Confirm live dates, current price, currency, required park fees and total at checkout with the provider before booking."
-      }
+        "source_url": "https://www.getyourguide.com/en-gb/kilimanjaro-national-park-l1202/5-day-kilimanjaro-climb-marangu-route-t1112253/",
+        "summary": "Checked 19 December 2026: GetYourGuide product 1112253 is titled ?5-Day Kilimanjaro Climb Marangu Route?, names Kilimanjaro Winners And Safaris, and shows a five-day duration and date-selection control. The account-generated Travelpayouts link DwdCf3Pp opened this exact product with partner_id and campaign parameters. No date was selected; no current fee or price claim is made.",
+        "verification_limits": "A date selector was visible, but no date was selected and no checkout was completed. Confirm the selected itinerary, inclusions, exclusions and current total directly with the provider."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/DwdCf3Pp"
     },
     "ngorongoro-crater-game-drive": {
       "url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
@@ -957,7 +996,9 @@
         "source_url": "https://www.getyourguide.com/arusha-l505/ngorongoro-crater-full-day-safari-tour-t958851/",
         "summary": "Exact product 958851, Jaynevy Tours, 12h, from €269, pickup Arusha/Karatu/Mto Wa Mbu. Includes: professional guide, hotel pickup/drop-off, entrance fees, lunch, bottled water, government taxes. Excludes: flights, visa fees, travel insurance, tips, personal expenses, optional hot air balloon ($460), internal flights, accommodation. Free cancellation up to 24 hours. Reserve now & pay later. Rating 4.1/5 from 10 reviews (checked 3 Dec 2026). Mixed feedback: positive on Big Five sightings and guiding; critical on pickup delays (4:30am→5:30am), driver distraction, omitted Maasai culture. Confirm current driver quality and pickup reliability with operator before booking.",
         "review_check": "Exact product and review aggregate retrieved 3 December 2026; scores may change. Individual reviews recorded in research ledger 2026-12-03-ngorongoro-crater-game-drive-activity.md."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/pTGSNadT"
     },
     "mount-kenya-point-lenana-trek": {
       "url": "https://www.getyourguide.com/chogoria-l218639/mount-kenya-4-day-guided-hike-to-point-lenana-t1115555/",
@@ -975,10 +1016,40 @@
         "operator_licensing_note": "The GetYourGuide product page does not establish whether the selected provider or assigned guide meets KWS requirements. Confirm guide credentials and current park requirements with KWS and the provider.",
         "fee_verification_note": "Confirm current park fees and collection/payment arrangements with KWS or the provider. Request an itemized total that includes any climbing, camping, guide, porter or evacuation costs that apply to the selected itinerary.",
         "operator_name_note": "Provider label copied verbatim from the current GetYourGuide product page checked 4 December 2026. This does not independently verify KWS authorization."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/kYHzSF3h"
     }
   },
   "attractions": {
+    "kibale-national-park": {
+      "url": "https://www.getyourguide.com/fort-portal-l176194/kibale-national-park-chimpanzee-tracking-tour-t875387/",
+      "provider": "getyourguide",
+      "title": "Kibale National Park Chimpanzee Tracking Tour",
+      "operator": "Engeya Tours & Travel",
+      "notes": "This is an operator-led chimpanzee tracking option, not general park entry. Confirm the current permit, operator authorisation, pickup and inclusions before booking.",
+      "checked_at": "2026-12-19",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/fort-portal-l176194/kibale-national-park-chimpanzee-tracking-tour-t875387/",
+        "summary": "Exact Kibale chimpanzee tracking product opened 19 December 2026. The Travelpayouts shortlink resolved to product 875387 with partner_id=0JJQDRO and the account campaign parameter; no date was selected."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/cZwdvLiY"
+    },
+    "queen-elizabeth-national-park": {
+      "url": "https://www.getyourguide.com/kasese-l118985/queen-elizabeth-national-park-4-hour-game-drive-t367050/",
+      "provider": "getyourguide",
+      "title": "Queen Elizabeth: 4-Hour Game Drive & Optional Boat Cruise",
+      "operator": "Inspire African Safaris",
+      "notes": "Four-hour private game drive in Queen Elizabeth National Park, with an optional boat cruise. Confirm the pickup zone, selected option and current inclusions before booking.",
+      "checked_at": "2026-12-19",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/kasese-l118985/queen-elizabeth-national-park-4-hour-game-drive-t367050/",
+        "summary": "Exact Queen Elizabeth National Park game-drive product opened 19 December 2026. The Travelpayouts shortlink resolved to product 367050 with partner_id=0JJQDRO and the account campaign parameter; no date was selected."
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/kJYzlOpO"
+    },
     "djanet-and-tassili": {
       "url": "https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/",
       "provider": "getyourguide",
@@ -988,7 +1059,9 @@
       "review_count": 0,
       "notes": "Four-day desert itinerary from Djanet. This listing has no published product reviews yet. Confirm local permissions, transport and flight arrangements directly before booking.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "review-limited",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/DHcZxcVe"
     },
     "kruger-national-park": {
       "url": "https://www.getyourguide.com/en-gb/skukuza-l192363/kruger-national-park-full-day-game-drive-with-pickup-t433574/",
@@ -1002,7 +1075,9 @@
       "status": "active",
       "evidence": {
         "verification_2026_11_19": "19 November 2026 01:40-01:55 UTC audit: the Stay22 allez/getyourguide wrap opened this exact product page in a browser (Kruger National Park: Full-Day Game Drive with Pickup; 4.6/5 from 172 reviews). Product identity matches the registry title and operator; not a search page. Review aggregate is a point-in-time reading on 19 November 2026; no rates, availability, checkout or attribution verified."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/F2yy4KOi"
     },
     "lalibela": {
       "url": null,
@@ -1024,7 +1099,9 @@
       "review_count": 12,
       "notes": "Two-day safari with a boat cruise. The review sample is small and transport/value feedback is mixed; review recent comments and confirm the itinerary, vehicle and all inclusions before booking.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "review-limited",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/E7yGuqP0"
     },
     "namib-desert": {
       "url": "https://www.getyourguide.com/en-gb/windhoek-l852/from-windhoek-budget-sossusvlei-guided-2-day-tour-t711874/",
@@ -1035,7 +1112,9 @@
       "review_count": 9,
       "notes": "Two-day Sossusvlei journey from Windhoek. The high score is based on only nine reviews. Check the overnight stay, meals and transfers in your option.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "review-limited",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/sJ98d3ZP"
     },
     "ouidah-and-ganvie": {
       "url": "https://www.getyourguide.com/ganvie-l241520/explore-ganvie-ouidah-at-the-heart-of-history-and-traditions-t1144752/",
@@ -1046,7 +1125,9 @@
       "review_count": 1,
       "notes": "Combines Ganvié and Ouidah. Only one review was available when checked; confirm pickup, boat safety equipment and the heritage itinerary.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "review-limited",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/Bj7xxP8N"
     },
     "sahara-dunes": {
       "url": "https://www.getyourguide.com/marrakesh-l208/3-day-desert-tour-from-marrakech-to-merzouga-t52681/",
@@ -1060,7 +1141,9 @@
       "status": "active",
       "evidence": {
         "verification_2026_11_19": "19 November 2026 01:40-01:55 UTC audit: the Stay22 allez/getyourguide wrap opened this exact product page in a browser (From Marrakech: Merzouga 3-Day Desert Safari with Food; 4.6/5 from 15,718 reviews). Product identity matches the registry title and operator; not a search page. Review aggregate is a point-in-time reading on 19 November 2026; no rates, availability, checkout or attribution verified."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/38vUM4DP"
     },
     "sal-island": {
       "url": "https://www.getyourguide.com/santa-maria-cape-verde-l141321/cape-verde-6-hour-sal-experience-t268017/",
@@ -1074,7 +1157,9 @@
       "status": "active",
       "evidence": {
         "verification_2026_11_19": "19 November 2026 01:40-01:55 UTC audit: the Stay22 allez/getyourguide wrap opened this exact product page in a browser (Sal: Island Experience Tour with a Certified Native Guide; 4.9/5 from 4,545 reviews). Product identity matches the registry title and operator; not a search page. Review aggregate is a point-in-time reading on 19 November 2026; no rates, availability, checkout or attribution verified."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/DsBo7Qlx"
     },
     "sine-saloum-delta": {
       "url": "https://www.getyourguide.com/dakar-l32481/dakar-saloum-islands-full-day-tour-with-lunch-drinks-t1243074/",
@@ -1085,7 +1170,9 @@
       "review_count": 1,
       "notes": "Full-day Saloum excursion from Dakar/Petite Côte. Only one review was available when checked; confirm road transfers, boat arrangements and inclusions.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "review-limited",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/T5robShu"
     },
     "south-luangwa": {
       "url": "https://www.getyourguide.com/south-luangwa-national-park-l150352/south-luangwa-morning-park-game-drive-with-transfers-t1056815/",
@@ -1096,7 +1183,9 @@
       "review_count": 0,
       "notes": "Morning game drive with accommodation transfers. This listing has no published product reviews yet. Confirm the pickup zone and park fees.",
       "checked_at": "2026-10-11",
-      "status": "review-limited"
+      "status": "review-limited",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/EkOZGXpt"
     },
     "tunis-and-sidi-bou-said": {
       "url": "https://www.getyourguide.com/en-gb/tunis-l304/tunis-medina-carthage-sidi-bousaid-private-trip-w-lunch-t553079/",
@@ -1110,7 +1199,9 @@
       "status": "active",
       "evidence": {
         "verification_2026_11_19": "19 November 2026 01:40-01:55 UTC audit: the Stay22 allez/getyourguide wrap opened this exact product page in a browser (Tunis: Medina, Carthage & Sidi Bousaid Private Day Trip; 4.8/5 from 147 reviews). Product identity matches the registry title and operator; not a search page. Review aggregate is a point-in-time reading on 19 November 2026; no rates, availability, checkout or attribution verified."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/g7bf4R53"
     },
     "zanzibar": {
       "url": "https://www.getyourguide.com/zanzibar-city-l872/zanzibar-spice-tour-stone-town-tour-prison-island-t645862/",
@@ -1125,7 +1216,9 @@
       "evidence": {
         "verification_2026_11_19": "19 November 2026 01:40-01:55 UTC audit: the Stay22 allez/getyourguide wrap opened this exact product page in a browser (Zanzibar: Spice Tour, Stone Town tour & Prison Island; 4.7/5 from 62 reviews). Product identity matches the registry title and operator; not a search page. Review aggregate is a point-in-time reading on 19 November 2026; no rates, availability, checkout or attribution verified.",
         "locale_free_url": "19 November 2026: registry URL replaced the French-slug zanzibar-ville variant with the English zanzibar-city-l872 canonical product URL that the Stay22 wrap resolves to."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/QaZf2e5Z"
     },
     "tokeh-and-river-no2": {
       "status": "unavailable",
@@ -1142,7 +1235,9 @@
       "checked_at": "2026-11-08",
       "evidence": {
         "review_check": "Exact product detail retrieved in a browser session 8 November 2026: product 968921, provider Zanzibar blessing tours and safari, 5/5 from 2 reviews. Scores may change."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/UoGqnIwa"
     },
     "maasai-mara": {
       "url": "https://www.getyourguide.com/keekorok-l247032/maasai-mara-hot-air-balloon-safari-with-a-bush-breakfast-t254357/",
@@ -1152,7 +1247,9 @@
       "rating": 4.8,
       "review_count": 36,
       "notes": "Confirm your camp is in the pickup area. Flight operations depend on weather.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/UKpBHjqq"
     },
     "bwindi-impenetrable-national-park": {
       "url": "https://www.getyourguide.com/kigali-l32466/1-day-gorilla-tour-in-bwindi-from-kigali-t792979/",
@@ -1162,7 +1259,9 @@
       "rating": 4.8,
       "review_count": 17,
       "notes": "This is a cross-border day trip from Kigali, not a local Bwindi departure. Confirm permit costs, trekking sector, border documents and the full price before booking.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/kLhoICpB"
     },
     "amboseli-national-park": {
       "url": "https://www.getyourguide.com/nairobi-l267/nairobi-day-tour-to-amboseli-national-park-maasai-village-t543578/",
@@ -1172,7 +1271,9 @@
       "rating": 4.5,
       "review_count": 408,
       "notes": "A long day from Nairobi. Check park admission, vehicle upgrades and optional village charges separately; this is not an in-park lodge pickup by default.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/VvObhH9Y"
     },
     "marrakech-and-atlas": {
       "url": "https://www.getyourguide.com/asni-l115647/marrakech-atlas-mountains-ourika-5-valleys-day-tour-t11542/",
@@ -1182,7 +1283,9 @@
       "rating": 4.9,
       "review_count": 2301,
       "notes": "Departs from Marrakech. Check the selected shared or private option and pickup arrangements.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/GUlR7Lno"
     },
     "serengeti-national-park": {
       "url": "https://www.getyourguide.com/serengeti-national-park-l123040/serengeti-national-park-balloon-safari-at-dawn-t383490/",
@@ -1192,7 +1295,9 @@
       "rating": 4.2,
       "review_count": 14,
       "notes": "A directly operated balloon experience with a modest review sample. Confirm launch area and lodge pickup; park entry is not included. Flights depend on weather.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/LYWjFWfF"
     },
     "cape-town": {
       "url": "https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-hike-via-india-venster-t302403/",
@@ -1202,7 +1307,15 @@
       "rating": 5,
       "review_count": 34,
       "notes": "This route involves scrambling and requires good fitness and confidence on uneven ground. Confirm suitability and descent arrangements with the guide.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/ViSX9ENi",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "status": "active",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-hike-via-india-venster-t302403/",
+        "summary": "Checked 19 December 2026: exact GetYourGuide product 302403 is a guided Table Mountain hike via India Venster in Cape Town. The account-generated Travelpayouts link is shared with the matching Table Mountain activity and attraction; the product link resolves to that exact listing.",
+        "verification_limits": "This is a specific Table Mountain hike, not a general Cape Town tour. Visitors should confirm route suitability and current dates directly with the provider."
+      }
     },
     "cape-coast-kakum": {
       "url": "https://www.getyourguide.com/accra-l506/from-accra-the-cape-coast-day-tour-guided-experience-t834942/",
@@ -1212,7 +1325,9 @@
       "rating": 4.7,
       "review_count": 220,
       "notes": "Full-day departure from Accra. Confirm which admissions and stops your selected option includes.",
-      "checked_at": "2026-11-08"
+      "checked_at": "2026-11-08",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/aOyPogNq"
     },
     "elmina-castle": {
       "url": "https://www.getyourguide.com/accra-l506/from-accra-the-cape-coast-day-tour-guided-experience-t834942/",
@@ -1225,7 +1340,9 @@
       "checked_at": "2026-11-08",
       "evidence": {
         "review_check": "Exact product detail retrieved in a browser session 8 November 2026: product 834942, provider Expedition-Go Tours, 4.7/5 from 220 reviews. Scores may change."
-      }
+      },
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/aOyPogNq"
     },
     "victoria-falls": {
       "url": "https://www.getyourguide.com/victoria-falls-town-l127068/zimbabwe-zambia-guided-tour-of-the-falls-from-both-sides-t414370/",
@@ -1235,7 +1352,9 @@
       "rating": 4.7,
       "review_count": 501,
       "notes": "This option visits both countries. Confirm visa eligibility, border arrangements and park entrance charges before booking.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/FJ6oBaD6"
     },
     "okavango-delta": {
       "url": "https://www.getyourguide.com/maun-l116302/okavango-delta-full-day-mokorocanoe-tour-all-inclusive-t604726/",
@@ -1245,7 +1364,9 @@
       "rating": 4.7,
       "review_count": 117,
       "notes": "Departs from Maun and combines a mokoro outing with walking. This is not a vehicle game-drive package; confirm water conditions and pickup.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/iEFN5sh1"
     },
     "cairo-and-giza": {
       "url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
@@ -1256,7 +1377,9 @@
       "review_count": 4885,
       "checked_at": "2026-10-11",
       "evidence_url": "https://www.getyourguide.com/oceanair-egypt-s462166/",
-      "notes": "Departs from Cairo or Giza. Check the selected entrance-ticket option, hotel pickup zone and any extras before booking."
+      "notes": "Departs from Cairo or Giza. Check the selected entrance-ticket option, hotel pickup zone and any extras before booking.",
+      "status": "hold",
+      "hold_reason": "The only registered GetYourGuide product matches the activity record held for product-detail reconfirmation. Keep the attraction booking CTA suppressed until that exact listing is reconfirmed."
     },
     "volcanoes-national-park": {
       "url": "https://www.getyourguide.com/kigali-l32466/kigali-rwanda-gorilla-tracking-in-volcanoes-national-park-t537766/",
@@ -1266,7 +1389,9 @@
       "rating": 4.9,
       "review_count": 37,
       "notes": "The Rwanda gorilla permit is not included. Confirm the Rwanda option and the full permit-inclusive cost: reviews may cover different itinerary variants.",
-      "checked_at": "2026-10-11"
+      "checked_at": "2026-10-11",
+      "travelpayouts_link_created_at": "2026-12-19",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/FTnJtM61"
     },
     "table-mountain": {
       "url": "https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-hike-via-india-venster-t302403/",
@@ -1290,14 +1415,14 @@
       "travelpayouts_link_created_at": "2026-12-16"
     },
     "kilimanjaro-national-park": {
-      "url": "https://www.getyourguide.com/kilimanjaro-national-park-l1202/1-kilimanjaro-5-days-hiking-marangu-joining-tour-t668343/",
+      "url": "https://www.getyourguide.com/en-gb/kilimanjaro-national-park-l1202/5-day-kilimanjaro-climb-marangu-route-t1112253/",
       "provider": "getyourguide",
-      "title": "Kilimanjaro: 5-day Marangu joining trek",
-      "checked_at": "2026-12-16",
+      "title": "5-day guided Marangu route trek",
+      "checked_at": "2026-12-19",
       "status": "active",
-      "notes": "Multi-day guided Marangu trek; confirm route, operator, permits and fees before booking.",
-      "travelpayouts_url": "https://getyourguide.tpk.lv/jkDuTrsn",
-      "travelpayouts_link_created_at": "2026-12-16"
+      "notes": "Related option: a guided five-day Marangu route trek. Confirm current route details and terms with the provider.",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/DwdCf3Pp",
+      "travelpayouts_link_created_at": "2026-12-19"
     },
     "kwame-nkrumah-memorial-park": {
       "url": "https://www.getyourguide.com/accra-l506/accra-makola-market-kwame-nkrumah-mausoleum-jamestown-t642241/",

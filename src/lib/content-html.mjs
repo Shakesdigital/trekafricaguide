@@ -42,12 +42,18 @@ export function sanitizeRichText(value, { allowImages = false } = {}) {
       img: (tagName, attribs) => ({ tagName, attribs: { src: safeExternalUrl(attribs.src), alt: attribs.alt || '', loading: 'lazy', decoding: 'async' } }),
       a: (tagName, attribs) => {
         if (!isAllowedHref(attribs.href)) return { tagName, attribs: {} };
-        const href = affiliateExternalUrl(attribs.href) || attribs.href;
-        const sponsored = href.includes('https://www.stay22.com/allez/');
+        const original = attribs.href;
+        const href = affiliateExternalUrl(original);
+        if (!href) {
+          const parsed = new URL(original, 'https://trekafricaguide.com');
+          if (parsed.origin !== 'https://trekafricaguide.com' && parsed.protocol !== 'mailto:') return { tagName, attribs: {} };
+        }
+        const resolved = href || original;
+        const sponsored = resolved.includes('stay22.com/allez/') || resolved.includes('.tpk.lv/');
         return {
           tagName,
           attribs: {
-            href,
+            href: resolved,
             target: '_blank',
             rel: sponsored ? 'nofollow sponsored noopener noreferrer' : 'noopener noreferrer',
           },

@@ -75,7 +75,9 @@ export function buildBookingLink(entity, options = {}) {
 
   if (entity?.slug && (entity?.property_type || ['activities', 'attractions', 'accommodations'].includes(entity?.routeFamily))) return null;
 
-  // Destination searches remain explicitly labelled as searches.
+  // Stay22 search is reserved for accommodation planning. Non-stay pages
+  // without an exact approved Travelpayouts product stay without a CTA.
+  if (!(entity?.property_type || entity?.routeFamily === 'accommodations')) return null;
   const fallbackUrl = buildSearchbarUrl(entity, options);
   if (fallbackUrl) {
     return {

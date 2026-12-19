@@ -47,6 +47,7 @@ export function isOfferFresh(offer, now = new Date(), maxAgeDays = DEFAULT_MAX_A
 const PROVIDER_NAMES = { booking: 'Booking.com', expedia: 'Expedia', hotelscom: 'Hotels.com', agoda: 'Agoda', vrbo: 'Vrbo', kayak: 'Kayak', getyourguide: 'GetYourGuide' };
 
 function travelpayoutsPresentation(listing, selected, now = new Date()) {
+  if (listingFamily(listing) === 'accommodations' || selected?.status === 'hold' || selected?.status === 'unavailable') return null;
   const href = safeExternalUrl(selected?.travelpayouts_url);
   if (!href) return null;
   const host = new URL(href).hostname.toLowerCase();
@@ -102,11 +103,35 @@ function directProvider(value) {
 
 export function affiliateExternalUrl(value) {
   const source = safeExternalUrl(value);
-  if (!directProvider(source)) return source;
-  return buildStay22Url({ offer: { source_url: source } });
+  const provider = directProvider(source);
+  if (!provider) return source;
+
+  const match = Object.entries(destinations).flatMap(([family, records]) => Object.entries(records).map(([slug, record]) => ({ family, slug, record })))
+    .find(({ record }) => {
+      const candidates = [record.url, record.source_url, record.booking_url].map(safeExternalUrl).filter(Boolean);
+      if (candidates.includes(source)) return true;
+      if (provider !== 'getyourguide') return false;
+      const sourceProductId = new URL(source).pathname.match(/-t(\d+)\/?$/)?.[1];
+      return sourceProductId && candidates.some((candidate) => new URL(candidate).pathname.match(/-t(\d+)\/?$/)?.[1] === sourceProductId);
+    });
+
+  if (match?.record.status === 'hold' || match?.record.status === 'unavailable') return null;
+
+  if (provider === 'getyourguide' && match?.family !== 'accommodations') {
+    return safeExternalUrl(match?.record.travelpayouts_url);
+  }
+
+  if (match?.family === 'accommodations') {
+    return buildStay22Url({ listing: { slug: match.slug, routeFamily: 'accommodations' }, offer: { source_url: source } });
+  }
+
+  // Do not leave unmanaged OTA product links untracked. Official and other
+  // non-booking source links are unaffected because directProvider returns null.
+  return null;
 }
 
 export function buildStay22Url({ listing, offer, search = {}, affiliateId } = {}) {
+  if (listingFamily(listing) !== 'accommodations') return null;
   const selected = bookingDestination(listing);
   if (selected?.status === 'unavailable' || selected?.status === 'hold') return null;
   const source = safeExternalUrl(selected?.url || offer?.source_url || listing?.booking_url);
@@ -127,8 +152,8 @@ export function buildStay22Url({ listing, offer, search = {}, affiliateId } = {}
 
 export function offerPresentation({ listing, offer, search = {}, affiliateId, now = new Date() } = {}) {
   const selected = bookingDestination(listing);
-  const travelpayoutsView = travelpayoutsPresentation(listing, selected, now);
-  if (travelpayoutsView) return travelpayoutsView;
+  const family = listingFamily(listing);
+  if (family !== 'accommodations') return travelpayoutsPresentation(listing, selected, now);
   const href = buildStay22Url({ listing, offer, search, affiliateId });
   if (!href) return null;
   const provider = new URL(href).pathname.split('/').pop();
