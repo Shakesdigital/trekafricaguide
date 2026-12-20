@@ -2,7 +2,7 @@
 
 **Canonical route:** `/countries/uganda/entebbe/`  
 **Publication decision:** replace the 2 December draft text with a concise source-backed guide; no unverified visas, prices, flight schedules, transfer durations, domestic air routes, opening hours, bird counts or current tour schedules.  
-**Images:** zero-image treatment; no licensed current Entebbe image was verified for this page.
+**Hero image:** `/images/editorial/uganda/entebbe-lake-victoria-aerial-matson-1936.jpg` — archival aerial view of Entebbe on Lake Victoria, dated 1936, from the Library of Congress Matson Collection. Public domain; exact subject and rights already checked 19 November 2026 in `src/lib/photo-library.js` and `docs/editorial-research/2026-11-19-uganda-country-photo-enrichment.md`. Alt text identifies it as archival so it is not mistaken for a current scene.
 
 ## Claims retained
 

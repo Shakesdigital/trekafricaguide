@@ -2482,8 +2482,8 @@
     "activity_slugs": [],
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
-    "hero_image_url": "",
-    "hero_image_alt": "Entebbe, Uganda, on the shore of Lake Victoria",
+    "hero_image_url": "/images/editorial/uganda/entebbe-lake-victoria-aerial-matson-1936.jpg",
+    "hero_image_alt": "Archival 1936 aerial view of Entebbe on Lake Victoria.",
     "gallery": [],
     "last_researched": "2026-12-20",
     "research_sources": [
@@ -2506,11 +2506,16 @@
         "label": "Live Trek Africa Guide Queen Elizabeth National Park page and linked GetYourGuide product 367050; the attraction page uses Travelpayouts shortlink https://getyourguide.tpk.lv/kJYzlOpO; checked 20 December 2026.",
         "url": "https://trekafricaguide.com/attractions/queen-elizabeth-national-park/",
         "checked_at": "2026-12-20"
+      },
+      {
+        "label": "Library of Congress Matson Collection via Wikimedia Commons: archival aerial view approaching Entebbe on Lake Victoria, Uganda (1936); public-domain rights and exact subject recorded 19 November 2026.",
+        "url": "https://commons.wikimedia.org/wiki/File:Uganda._Entebbe._Air_view._Approaching_Entebbe_on_Lake_Victoria_LOC_matpc.17427.jpg",
+        "checked_at": "2026-11-19"
       }
     ],
     "sort_order": 35,
     "status": "published",
     "published_at": "2026-12-20T11:23:00+03:00",
-    "draft_notes": "Zero-image treatment: no image added because no current licensed Entebbe image was verified for this page. Entebbe-specific Travelpayouts product not established; copy contains no direct local booking CTA. Recheck live route after deployment."
+    "draft_notes": "Hero image: archival aerial view of Entebbe from the Library of Congress Matson Collection, 1936; public domain, exact place confirmed. Rights record is in src/lib/photo-library.js and the 19 November 2026 image-enrichment note."
   }
 ]
