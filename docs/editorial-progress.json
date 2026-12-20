@@ -3158,13 +3158,13 @@
       "docs/editorial-research/2026-12-20-marangu-destination.md",
       "docs/editorial-progress.json"
     ],
-    "status": "build_passed_pending_production",
+    "status": "published_live_confirmed",
     "booking_cta": "Linked activity kilimanjaro-kibo-summit-trek uses exact Travelpayouts link https://getyourguide.tpk.lv/DwdCf3Pp to GetYourGuide product 1112253, checked 2026-12-19.",
     "key_facts_checked": "TANAPA Kilimanjaro official page and official visitor PDF pages 3 and 6 checked 2026-12-20; official PDF source-stated distances retained as distances only. Exact GetYourGuide Marangu route offer checked 2026-12-19.",
     "images": 0,
     "image_followup": "None required to publish under approved zero-image treatment; add only with verified location and reuse rights.",
     "next_category": "attractions",
-    "next_action": "Push current-main change and verify exact production route; count only after HTTP 200 and content/relationships/booking checks.",
+    "next_action": "Continue with an attraction candidate only when official claims and a live exact Travelpayouts path are verified.",
     "relationships": {
       "country_slug": "tanzania",
       "attraction_slugs": [
@@ -3177,6 +3177,18 @@
       "travel_insight_slugs": [
         "choose-kilimanjaro-or-mount-kenya-high-altitude-trek"
       ]
-    }
+    },
+    "latest_run_note": "Published 20 Dec 2026 via GitHub main; Cloudflare Pages production deployment a092f790 succeeded.",
+    "publication": {
+      "content_commit": "63bc99ced99c50aed3f2a927b9b0a47371cf78af",
+      "pushed_to": "main",
+      "live_url": "https://trekafricaguide.com/countries/tanzania/marangu/",
+      "live_http_status": 200,
+      "checked_at": "2026-12-20",
+      "deployment_id": "a092f790-9de0-47a7-86b0-c9a86589fbb6",
+      "booking_link": "https://getyourguide.tpk.lv/DwdCf3Pp",
+      "booking_live_route": "https://trekafricaguide.com/activities/kilimanjaro-kibo-summit-trek/"
+    },
+    "daily_coverage": "1/3 distinct pages confirmed live on 2026-12-20"
   }
 }
