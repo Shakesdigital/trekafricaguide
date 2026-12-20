@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T12:13:00.000Z",
+  "updated_at": "2026-12-20",
   "timezone": "Africa/Kampala",
   "next_scheduled_start": "2026-10-17T19:30:00+03:00",
   "cadence_hours": 3,
@@ -3147,5 +3147,36 @@
       "Community-tour availability, itinerary, duration, fees and group arrangements for intended dates",
       "Current guesthouse locations and booking terms"
     ]
+  },
+  "destination_marangu": {
+    "id": "marangu",
+    "category": "local-destinations",
+    "started": "2026-12-20",
+    "scope": "Distinct Marangu lower-slope and park-gateway destination guide. Official source-backed route context, Lauwo Waterfall distance and respectful cultural-site guidance. No dynamic fee, hours, road condition, transit time or tour schedule claims. Zero-image treatment.",
+    "files": [
+      "content/local-destinations.json",
+      "docs/editorial-research/2026-12-20-marangu-destination.md",
+      "docs/editorial-progress.json"
+    ],
+    "status": "build_passed_pending_production",
+    "booking_cta": "Linked activity kilimanjaro-kibo-summit-trek uses exact Travelpayouts link https://getyourguide.tpk.lv/DwdCf3Pp to GetYourGuide product 1112253, checked 2026-12-19.",
+    "key_facts_checked": "TANAPA Kilimanjaro official page and official visitor PDF pages 3 and 6 checked 2026-12-20; official PDF source-stated distances retained as distances only. Exact GetYourGuide Marangu route offer checked 2026-12-19.",
+    "images": 0,
+    "image_followup": "None required to publish under approved zero-image treatment; add only with verified location and reuse rights.",
+    "next_category": "attractions",
+    "next_action": "Push current-main change and verify exact production route; count only after HTTP 200 and content/relationships/booking checks.",
+    "relationships": {
+      "country_slug": "tanzania",
+      "attraction_slugs": [
+        "kilimanjaro-national-park"
+      ],
+      "activity_slugs": [
+        "kilimanjaro-kibo-summit-trek"
+      ],
+      "accommodation_slugs": [],
+      "travel_insight_slugs": [
+        "choose-kilimanjaro-or-mount-kenya-high-altitude-trek"
+      ]
+    }
   }
 }

@@ -2349,5 +2349,57 @@
       }
     ],
     "published_at": "2026-12-16"
+  },
+  {
+    "slug": "marangu",
+    "country_slug": "tanzania",
+    "name": "Marangu",
+    "category": "Mountain gateway",
+    "hero_title": "Marangu: Kilimanjaro?s southeastern gateway",
+    "listing_summary": "Plan around Marangu Gate, the park headquarters and start of Kilimanjaro?s Marangu climbing route, with the mountain?s lower-slope setting in view.",
+    "overview": "Marangu sits on Kilimanjaro?s southeastern side. Tanzania National Parks identifies Marangu Gate as the park headquarters and one of the mountain?s ascent routes. That makes the town a useful place to understand the Marangu route before a climb, but a gate and a town are not interchangeable with a confirmed operator meeting point.\n\nThe mountain also has cultural significance for Chagga communities. TANAPA describes Kifinika as a sacred site along the Marangu route. Treat that context with respect: follow local guidance, ask before photographing people or private places, and do not approach sacred sites unless access is explicitly permitted.\n\nFor a shorter lower-slope visit, TANAPA lists Lauwo Waterfall 2.8 km from Marangu Gate. Check the current access arrangements locally before setting out; the published park information does not establish today?s opening, fees, trail condition or transport.",
+    "highlights": [
+      "Marangu Gate, the park headquarters and start of one Kilimanjaro ascent route",
+      "A lower-slope setting with cultural significance for Chagga communities",
+      "Lauwo Waterfall, listed by TANAPA as 2.8 km from Marangu Gate"
+    ],
+    "access_summary": "TANAPA?s Kilimanjaro park information gives source-stated road distances of 41 km from Moshi and 86 km from Kilimanjaro International Airport to Marangu Gate. These are distances, not current travel-time estimates or a guarantee of road conditions. Confirm your transfer, gate, reporting time and meeting point with your operator for the date you travel.\n\nIf you are climbing, use the operator?s confirmed itinerary and instructions. Do not assume an independently arranged village visit or waterfall trip includes park entry or access to the climbing route.",
+    "best_time": "Choose dates around your confirmed route, operator plan and tolerance for mountain weather. Conditions can change with altitude. Ask the operator what conditions and equipment to expect on your dates, and leave flexibility for transfer delays. This guide does not promise a particular season, visibility or trail condition.",
+    "planning_tips": "For a climb, compare the actual route length, acclimatisation plan, inclusions and exclusions before choosing an offer; the route name alone does not tell you whether an itinerary suits your experience. The linked five-day Marangu product is a booking option, not an endorsement or a guarantee of suitability. Confirm current terms directly with the provider.\n\nFor a lower-slope visit, ask a locally based organiser about the exact waterfall or cultural itinerary, permission, transport and fees. Seek consent before taking photographs and follow community guidance around sacred places. Leave time to return to your accommodation without relying on a map distance as a travel-time estimate.",
+    "attraction_slugs": [
+      "kilimanjaro-national-park"
+    ],
+    "activity_slugs": [
+      "kilimanjaro-kibo-summit-trek"
+    ],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [
+      "choose-kilimanjaro-or-mount-kenya-high-altitude-trek"
+    ],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "sort_order": 33,
+    "status": "published",
+    "published_at": "2026-12-20T06:00:00Z",
+    "last_researched": "2026-12-20",
+    "research_sources": [
+      {
+        "label": "Tanzania National Parks: Kilimanjaro National Park, access, route and visitor information",
+        "url": "https://tanzaniaparks.go.tz/nationalparks/kilimanjaro",
+        "last_verified": "2026-12-20"
+      },
+      {
+        "label": "Tanzania National Parks: Kilimanjaro National Park official information PDF, pages 3 and 6",
+        "url": "https://tanzaniaparks.go.tz/uploads/publications/en-1633027058-KI.pdf#page=3",
+        "last_verified": "2026-12-20"
+      },
+      {
+        "label": "GetYourGuide exact 5-Day Kilimanjaro Climb Marangu Route, product 1112253; TP redirect checked 19 Dec 2026",
+        "url": "https://www.getyourguide.com/en-gb/kilimanjaro-national-park-l1202/5-day-kilimanjaro-climb-marangu-route-t1112253/",
+        "last_verified": "2026-12-19"
+      }
+    ],
+    "draft_notes": "Zero-image treatment: no image is claimed or displayed. Relationships link only to published Kilimanjaro attraction, exact Marangu-route activity and relevant high-altitude planning insight. Affiliate link is rendered on the linked activity via Travelpayouts; exact product checked 19 Dec 2026."
   }
 ]
