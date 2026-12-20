@@ -2458,5 +2458,59 @@
     "status": "published",
     "published_at": "2026-12-20T07:48:00Z",
     "draft_notes": "Zero-image treatment: no image is claimed or displayed. The route was absent because no Kasese record was present in the current local-destinations source. Relationships are limited to published Rwenzori and Queen Elizabeth attraction guides. The Queen Elizabeth guide has an exact tracked Travelpayouts game-drive offer; no unsupported Kasese accommodation or activity booking is added."
+  },
+  {
+    "slug": "entebbe",
+    "country_slug": "uganda",
+    "name": "Entebbe",
+    "category": "International gateway",
+    "hero_title": "Entebbe: plan an arrival on Lake Victoria",
+    "meta_title": "Entebbe, Uganda: arrival and short-stay guide",
+    "meta_description": "Plan an Entebbe stop around your Uganda arrival, Lake Victoria setting and the official tourism circuit. Confirm current access and operations with providers.",
+    "listing_summary": "A practical guide to choosing an Entebbe stop around your arrival, departure and possible Lake Victoria outings.",
+    "overview": "Entebbe is Uganda's international gateway on the northern shore of Lake Victoria. The Civil Aviation Authority places Entebbe International Airport on a peninsula bordering the lake and describes the city as about 40 kilometres south-west of Kampala. That makes an Entebbe overnight a route choice: it can suit an arrival or departure when staying near the airport fits your onward plans, while Kampala is a separate base for time in the capital.\n\nUganda's Ministry of Tourism describes a Lake Victoria tourism circuit that links the Uganda Wildlife Education Centre (UWEC), the Botanical Gardens, Lutembe Ramsar site and Ngamba Island. These options span wildlife education, gardens, wetland bird habitat and boat-based visits. The ministry's project page describes the circuit, but does not establish that every facility or service is operating on your dates, so confirm directly before building a tight schedule.",
+    "highlights": [
+      "Entebbe International Airport sits on a Lake Victoria peninsula, according to Uganda's Civil Aviation Authority.",
+      "The Ministry of Tourism identifies a circuit linking UWEC, the Botanical Gardens, Lutembe Ramsar site and Ngamba Island.",
+      "UWEC is based in Entebbe and now sits under the Uganda Wildlife Authority.",
+      "A short stop can be planned around your arrival or departure rather than treated as a fixed sightseeing checklist."
+    ],
+    "access_summary": "Entebbe International Airport (EBB) is the arrival point for this guide. The Civil Aviation Authority's airport page is the official place to check airport services and current passenger information. For an onward transfer, confirm the collection point, expected journey and any road charges with your accommodation or transport provider; allow flexibility for traffic and flight delays. The airport authority describes the road connection to Kampala, but a published journey estimate is not a guarantee for your date.",
+    "best_time": "The Civil Aviation Authority describes Entebbe's climate as tropical. For outdoor visits and any boat-based outing, check the forecast and confirm that the site or operator is running on your chosen date. If Entebbe is only an airport stop, choose the night based on your flight and onward route rather than a seasonal claim about visitor conditions.",
+    "planning_tips": "First decide whether an Entebbe night helps your flight and onward route. Then choose one or two realistic visits from the Ministry of Tourism's Lake Victoria circuit and check opening, boat arrangements and current access directly with each operator; the ministry's project description is not a live schedule. Avoid relying on old prices, transfer times or opening hours.\n\nFor an onward Uganda wildlife itinerary, compare the published <a href=\"/attractions/queen-elizabeth-national-park/\">Queen Elizabeth National Park guide</a> and check the listed game-drive product's current pickup point, inclusions and any separate park charges before booking.",
+    "attraction_slugs": [],
+    "activity_slugs": [],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [],
+    "hero_image_url": "",
+    "hero_image_alt": "Entebbe, Uganda, on the shore of Lake Victoria",
+    "gallery": [],
+    "last_researched": "2026-12-20",
+    "research_sources": [
+      {
+        "label": "Uganda Civil Aviation Authority, Entebbe International Airport: official airport location, climate context and passenger services; checked 20 December 2026. Journey estimates are not presented as guarantees.",
+        "url": "https://caa.go.ug/entebbe-international-airport/",
+        "checked_at": "2026-12-20"
+      },
+      {
+        "label": "Uganda Ministry of Tourism, Wildlife and Antiquities: Lake Victoria tourism circuit linking UWEC, Botanical Gardens, Lutembe Ramsar site and Ngamba Island; project description, not a current operating schedule; checked 20 December 2026.",
+        "url": "https://www.tourism.go.ug/projects/",
+        "checked_at": "2026-12-20"
+      },
+      {
+        "label": "Uganda Wildlife Authority: UWEC location in Entebbe and institutional relationship; checked 20 December 2026.",
+        "url": "https://ugandawildlife.org/news/uwa-uwec-complete-marger/",
+        "checked_at": "2026-12-20"
+      },
+      {
+        "label": "Live Trek Africa Guide Queen Elizabeth National Park page and linked GetYourGuide product 367050; the attraction page uses Travelpayouts shortlink https://getyourguide.tpk.lv/kJYzlOpO; checked 20 December 2026.",
+        "url": "https://trekafricaguide.com/attractions/queen-elizabeth-national-park/",
+        "checked_at": "2026-12-20"
+      }
+    ],
+    "sort_order": 35,
+    "status": "published",
+    "published_at": "2026-12-20T11:23:00+03:00",
+    "draft_notes": "Zero-image treatment: no image added because no current licensed Entebbe image was verified for this page. Entebbe-specific Travelpayouts product not established; copy contains no direct local booking CTA. Recheck live route after deployment."
   }
 ]
