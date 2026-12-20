@@ -373,6 +373,42 @@
   ],
   "attractions": [
     {
+      "region_id": 16,
+      "country_id": 41,
+      "slug": "chobe-national-park",
+      "name": "Chobe National Park",
+      "location_name": "Kasane and northern Botswana",
+      "hero_image_url": "",
+      "hero_image_alt": "No verified licensed photograph is currently available for Chobe National Park.",
+      "gallery": [],
+      "listing_summary": "A northern Botswana park shaped by the Chobe River, with four distinct areas: the Riverfront, Ngwezumba Pans, Savuté and Linyanti. Choose the area around the experience and access you want.",
+      "detail_intro": "Chobe National Park is a large protected area in northern Botswana. Botswana Tourism Organisation describes floodplains, swamps and woodland across about 11,700 square kilometres, with the Chobe River forming the park’s northern boundary. Its four areas are the Chobe Riverfront, Ngwezumba Pans, Savuté and Linyanti. They offer different settings, so a useful first decision is whether you want a riverfront base near Kasane or a more remote area that needs separate arrangements.",
+      "full_description": "<p>The Chobe Riverfront is the park’s most accessible and frequently visited area. Botswana Tourism Organisation notes that elephants and buffalo gather along the river during the dry winter months, while a river cruise offers a different view of the water’s wildlife and birds from a land-based drive.</p><p>Ngwezumba Pans, Savuté and Linyanti form distinct parts of the wider park. Do not assume that a stay or activity near Kasane covers those areas. Ask an operator which area a camp or excursion serves and what transport is included. For a broader Botswana route comparison, see <a href=\"/travel-insights/choose-botswana-safari-chobe-or-okavango/\">our Chobe and Okavango planning guide</a>; the <a href=\"/attractions/okavango-delta/\">Okavango Delta guide</a> covers the alternative landscape.</p><p>Confirm current park access and activity arrangements with the relevant authority or operator before setting out.</p>",
+      "getting_there": "Kasane is the practical reference point for planning a visit to the Chobe Riverfront. Confirm your current route, transfer and park access arrangements with your accommodation, tour operator or Botswana’s wildlife authority. The more remote areas of the park may require separate transport arrangements; check the exact area before booking.",
+      "best_time": "Botswana Tourism Organisation describes the dry winter months as a period when large herds gather at the Chobe Riverfront. Seasonal conditions and wildlife sightings vary, so choose dates around the experience you want and confirm current conditions with your operator.",
+      "practical_info": "Decide whether your priority is a river cruise, a land-based game drive or a more remote park area. Confirm the meeting point, transport, park-entry arrangements, inclusions and any current access conditions directly with the provider or authority. No fee, schedule or availability is stated here because a current source was not confirmed.",
+      "highlights": [
+        "The Chobe Riverfront and its wildlife-viewing opportunities",
+        "Four distinct park areas: Riverfront, Ngwezumba Pans, Savuté and Linyanti",
+        "A choice between river cruises and land-based viewing",
+        "A useful contrast with Botswana’s Okavango Delta"
+      ],
+      "research_sources": [
+        {
+          "label": "Botswana Tourism Organisation: Chobe National Park — park scale, habitats, four areas, riverfront context and river cruises; checked 20 December 2026",
+          "url": "https://www.botswanatourism.co.bw/explore/chobe-national-park",
+          "checked_at": "2026-12-20"
+        }
+      ],
+      "last_researched": "2026-12-20",
+      "traveler_feedback": "",
+      "nearby_stay_options": [],
+      "featured": false,
+      "sort_order": 38,
+      "status": "published",
+      "published_at": "2026-12-20T12:00:00+03:00"
+    },
+    {
       "slug": "bwindi-impenetrable-national-park",
       "detail_intro": "Bwindi is a mountain rainforest destination whose appeal reaches beyond the moment a gorilla family comes into view. Steep wooded slopes, birdsong and small settlements at the forest edge shape the journey, while the four trekking sectors make advance planning essential. A stay here works best when the permit, accommodation and arrival route are considered together: a lodge described as being near Bwindi can still be inconvenient for a different sector. For travelers who value wildlife and time outdoors, the strongest visit combines the trek with space to understand the forest and the people whose lives are connected to it.",
       "full_description": "The main draw is a ranger-led encounter with habituated mountain gorillas. Uganda Wildlife Authority identifies Buhoma, Ruhija, Rushaga and Nkuringo as the principal trekking sectors. These are different starting areas, not interchangeable entrances to a single short walking circuit. Standard tracking and specialist habituation products should also be distinguished when checking a booking.\n\nThe forest deserves more than an overnight stop arranged around a permit. Birdwatching and guided nature walks offer another way to appreciate the habitat, while community-led visits can introduce local livelihoods when the hosts genuinely welcome visitors. Choose experiences whose organizers explain who leads the visit and where the income goes. Our planning recommendation is to arrive before trekking day, keep the following morning flexible, and select any additional activity after considering how demanding the trek has been.",
