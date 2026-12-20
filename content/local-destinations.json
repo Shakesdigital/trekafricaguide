@@ -2401,5 +2401,62 @@
       }
     ],
     "draft_notes": "Zero-image treatment: no image is claimed or displayed. Relationships link only to published Kilimanjaro attraction, exact Marangu-route activity and relevant high-altitude planning insight. Affiliate link is rendered on the linked activity via Travelpayouts; exact product checked 19 Dec 2026."
+  },
+  {
+    "slug": "kasese",
+    "country_slug": "uganda",
+    "name": "Kasese",
+    "category": "Regional town and park gateway",
+    "hero_title": "Kasese: planning a western Uganda base",
+    "meta_title": "Kasese, Uganda: plan a Rwenzori and Queen Elizabeth visit",
+    "meta_description": "Use Kasese to plan a western Uganda trip around the Rwenzori Mountains and Queen Elizabeth National Park, with transfer points confirmed before travel.",
+    "listing_summary": "Plan a western Uganda stay around the Rwenzori Mountains and Queen Elizabeth National Park, while checking the exact meeting point for each activity.",
+    "overview": "Kasese is a useful orientation point for western Uganda, where mountain and savannah itineraries meet. The Kasese District tourism guide lists the Rwenzori Mountains and Queen Elizabeth National Park among the district’s destinations, as well as the Kazinga Channel and Kasese town. These are distinct places and experiences, so choose the main reason for your visit before deciding where to stay or how to transfer.\n\nThe Rwenzori Mountains National Park is a UNESCO World Heritage property in western Uganda; UNESCO lists Kasese among its districts. Queen Elizabeth National Park’s official page describes the park’s savannah, lakes and Kazinga Channel. Treat Kasese as a planning base rather than assuming that a town address is the park gate, a trek trailhead or an activity pickup point.",
+    "highlights": [
+      "A practical starting point for comparing western Uganda’s mountain and savannah itineraries",
+      "Rwenzori Mountains National Park, a UNESCO-listed landscape that includes Kasese District",
+      "Queen Elizabeth National Park and its Kazinga Channel wildlife setting",
+      "Kasese District’s tourism guide also lists Kasese town and local cultural and natural destinations"
+    ],
+    "access_summary": "Uganda Wildlife Authority lists Kasese among the airstrips serving the Queen Elizabeth National Park area, but that does not confirm a current flight schedule or a transfer to a particular lodge or activity. Check current transport with the airline or your operator. For road journeys, ask the provider to confirm the route, estimated travel time and pickup point for your dates.\n\nBefore booking an outing, confirm whether it departs from Kasese town, a park gate, a lodge or another meeting point. Park entry, transfers and activity inclusions may be handled separately; verify each with the relevant provider or authority.",
+    "best_time": "No single month is recommended here. Choose dates around the activity you want and confirm current conditions, access and availability with the park authority or operator. A mountain trek and a savannah visit have different practical requirements, so avoid treating one season recommendation as suitable for both.",
+    "planning_tips": "Decide first whether your priority is a Rwenzori trek or a Queen Elizabeth safari activity. Then match accommodation and transport to the confirmed trailhead, park gate or meeting point, rather than using Kasese as a substitute for those details.\n\nThe Queen Elizabeth attraction guide includes a tracked Travelpayouts booking option for a specific game drive. Read the option carefully and confirm its pickup zone, selected inclusions, current availability and any separate park charges with the provider. For other activities, check the relevant guide and contact the operator directly if a current offer is not shown.",
+    "attraction_slugs": [
+      "rwenzori-mountains-national-park",
+      "queen-elizabeth-national-park"
+    ],
+    "activity_slugs": [],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "last_researched": "2026-12-20",
+    "research_sources": [
+      {
+        "label": "Kasese District local government: district tourism destinations, including Kasese town, Rwenzori, Queen Elizabeth and the Kazinga Channel; checked 20 December 2026",
+        "url": "https://www.kasese.go.ug/tour-destinations/",
+        "last_verified": "2026-12-20"
+      },
+      {
+        "label": "UNESCO World Heritage Centre: Rwenzori Mountains National Park location, district list and heritage context; checked 20 December 2026",
+        "url": "https://whc.unesco.org/en/list/684/",
+        "last_verified": "2026-12-20"
+      },
+      {
+        "label": "Uganda Wildlife Authority: Queen Elizabeth National Park overview and nearby airstrip context; checked 20 December 2026. Flight schedules and current transport details not asserted.",
+        "url": "https://ugandawildlife.org/national-parks/queen-elizabeth-national-park/",
+        "last_verified": "2026-12-20"
+      },
+      {
+        "label": "GetYourGuide product 367050 for a Queen Elizabeth National Park game drive; matching Travelpayouts shortlink resolved to the exact product with account tracking on 19 December 2026",
+        "url": "https://www.getyourguide.com/kasese-l118985/queen-elizabeth-national-park-4-hour-game-drive-t367050/",
+        "last_verified": "2026-12-19"
+      }
+    ],
+    "sort_order": 34,
+    "status": "published",
+    "published_at": "2026-12-20T07:48:00Z",
+    "draft_notes": "Zero-image treatment: no image is claimed or displayed. The route was absent because no Kasese record was present in the current local-destinations source. Relationships are limited to published Rwenzori and Queen Elizabeth attraction guides. The Queen Elizabeth guide has an exact tracked Travelpayouts game-drive offer; no unsupported Kasese accommodation or activity booking is added."
   }
 ]
