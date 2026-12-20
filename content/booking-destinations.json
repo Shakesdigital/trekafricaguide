@@ -530,16 +530,17 @@
       "hold_reason": "18 November 2026 audit: Stay22 wrap lands on Cairo searchresults.html; exact detail landing not stable. Hold retained per Ridge Royal standard."
     },
     "avani-victoria-falls-resort": {
-      "url": "https://www.booking.com/hotel/zm/zambezi-sun.en-gb.html",
+      "url": "https://www.booking.com/hotel/zm/avani-victoria-falls-resort.html",
       "provider": "booking",
       "title": "Avani Victoria Falls Resort",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-20",
       "status": "published",
-      "hold_reason": "Guide published; exact-detail landing verified via Stay22 wrapper in production.",
+      "hold_reason": "Guide published; Stay22 production wrapper updated to the exact Avani Victoria Falls Resort Booking.com detail path after prior Zambezi Sun URL redirected to search results.",
       "evidence": {
-        "source_url": "https://www.booking.com/hotel/zm/zambezi-sun.en-gb.html",
+        "source_url": "https://www.booking.com/hotel/zm/avani-victoria-falls-resort.html",
         "summary": "Victoria Falls first-visit insight (live HTTP 200, 22 Oct 2026) references this property as a verified Booking.com option in the Zambian falls area via Stay22-wrapped Zambezi Sun URL. Direct OTA fetch automation-blocked; no OTA rating, review count, rates, or availability claims made.",
-        "verification_2026-11-20": "Cross-referenced with live Victoria Falls insight and Livingstone destination page; Zambezi Sun is the former name of Avani Victoria Falls Resort (rebranded 2019). Property identity confirmed via Minor Hotels official site."
+        "verification_2026-11-20": "Cross-referenced with live Victoria Falls insight and Livingstone destination page; Zambezi Sun is the former name of Avani Victoria Falls Resort (rebranded 2019). Property identity confirmed via Minor Hotels official site.",
+        "verification_2026-12-20": "The production-shaped Stay22 URL using this exact Booking.com detail URL redirected to /hotel/zm/avani-victoria-falls-resort.html, not searchresults.html. HTTP response was 202, so page content was not independently rendered in this server-side check; property identity is supported by the exact Avani URL path and the official brand record. No rates or availability claimed."
       }
     },
     "equator-snow-lodge": {
