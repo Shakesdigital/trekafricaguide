@@ -5,7 +5,6 @@ import { relatedSidebar } from '../../lib/related-sidebar.mjs';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ImageSlot from '../../components/ImageSlot.astro';
 import { getSiteModel } from '../../lib/site-model.mjs';
-import { affiliateExternalUrl } from '../../lib/booking.mjs';
 import { prepareTravelInsightBody } from '../../lib/travel-insight-layout.mjs';
 const model = await getSiteModel();
 export async function getStaticPaths() {
@@ -15,11 +14,6 @@ export async function getStaticPaths() {
 const { story } = Astro.props;
 const sidebar = relatedSidebar(model, story, 'insight');
 const preparedBody = prepareTravelInsightBody(story.body || '');
-const storyLinks = [...String(story.body || '').matchAll(/\bhref\s*=\s*["']([^"']+)["']/gi)].map((match) => match[1]);
-const hasAffiliateLink = storyLinks.some((href) => {
-  const link = affiliateExternalUrl(href);
-  return link?.includes('stay22.com/allez/') || link?.includes('.tpk.lv/');
-});
 ---
 <SiteLayout model={model} title={story.meta_title || story.title} description={story.meta_description || story.excerpt} image={story.meta_image_url || story.hero_image_url}>
   <section class="section"><div class="container article-container"><Breadcrumbs items={[{ label: 'Travel Insights', href: '/travel-insights' }, { label: story.title }]} />
@@ -27,7 +21,6 @@ const hasAffiliateLink = storyLinks.some((href) => {
     <ImageSlot src={story.hero_image_url} alt={story.hero_image_alt || story.title} class="article-cover" />
     <div class="detail-grid article-detail-grid">
       <div>
-        {hasAffiliateLink && <p class="affiliate-disclosure">Some links are affiliate links — we may earn a commission at no extra cost to you.</p>}
         <div class="article-body rich-text" set:html={preparedBody.html} />
       </div>
       {(preparedBody.headings.length > 0 || sidebar.stories.length > 0 || sidebar.video) && <aside class="detail-rail article-outline-rail" aria-label="Article navigation and related reading"><SidebarExtras {...sidebar} toc={preparedBody.headings} /></aside>}
@@ -38,7 +31,6 @@ const hasAffiliateLink = storyLinks.some((href) => {
 <style>
   .article-detail-grid { margin-top: 2.5rem; }
   .article-body { margin: 0; min-width: 0; }
-  .affiliate-disclosure { margin: 0 0 1rem; font-size: .875rem; line-height: 1.5; color: var(--muted); }
   .article-outline-rail { align-self: start; position: sticky; top: 6rem; max-height: calc(100vh - 7rem); overflow-y: auto; }
   .article-body :global(h2[id]), .article-body :global(h3[id]) { scroll-margin-top: 6rem; }
   @media (max-width: 819px) {
