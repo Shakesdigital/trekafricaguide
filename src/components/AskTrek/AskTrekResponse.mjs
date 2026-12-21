@@ -553,12 +553,6 @@ function renderBookingOptions(block) {
       }
       list.appendChild(link);
 
-      if (item.disclosure) {
-        const disclosure = document.createElement('p');
-        disclosure.className = 'ask-trek__booking-disclosure';
-        disclosure.textContent = item.disclosure;
-        list.appendChild(disclosure);
-      }
     }
     el.appendChild(list);
   }
