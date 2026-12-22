@@ -135,9 +135,7 @@
       "zanzibar",
       "jozani-forest"
     ],
-    "activity_slugs": [
-      "stone-town-historical-walking-tour"
-    ],
+    "activity_slugs": [],
     "accommodation_slugs": [
       "emerson-spice",
       "zanzibar-white-sand-luxury-villas"
@@ -654,7 +652,7 @@
     "planning_tips": "Plan Kasane as a deliberate base, not a corridor. A useful shape: arrive and settle on day one; a morning boat cruise and an afternoon game drive on day two; a second cruise or a Victoria Falls day trip on day three. For a Chobe-Okavango combination, add the 45-minute flight to Maun and 3-4 nights at a Delta camp. Confirm separately: park entry fees, boat cruise inclusions (guide, lifejackets, refreshments), Victoria Falls border requirements (visa, yellow fever, vehicle papers), and light-aircraft baggage limits. Ask your operator to distinguish between the riverfront product and the fly-in Savuti/Linyanti products -- they are different experiences with different logistics. Carry neutral-coloured layers, sun protection, binoculars, and a light rain jacket (November-March). Check Botswana Tourism entry requirements for your passport before booking.",
     "attraction_slugs": [],
     "activity_slugs": [
-      "okavango-mokoro-safari"
+      "chobe-river-cruise"
     ],
     "accommodation_slugs": [
       "chobe-safari-lodge"
@@ -1892,9 +1890,7 @@
     "attraction_slugs": [
       "serengeti-national-park"
     ],
-    "activity_slugs": [
-      "serengeti-balloon-safari"
-    ],
+    "activity_slugs": [],
     "accommodation_slugs": [],
     "travel_insight_slugs": [
       "combine-serengeti-and-zanzibar",
@@ -2324,7 +2320,7 @@
     ],
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
-    "show_activity_booking_offers": false,
+    "show_activity_booking_offers": true,
     "hero_image_url": "",
     "hero_image_alt": "",
     "gallery": [],
