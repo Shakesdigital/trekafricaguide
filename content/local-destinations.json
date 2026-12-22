@@ -438,7 +438,9 @@
     "attraction_slugs": [
       "kibale-national-park"
     ],
-    "activity_slugs": [],
+    "activity_slugs": [
+      "kibale-chimpanzee-trekking"
+    ],
     "accommodation_slugs": [
       "mountains-of-the-moon-hotel"
     ],
@@ -2146,7 +2148,9 @@
     "attraction_slugs": [
       "ngorongoro-conservation-area"
     ],
-    "activity_slugs": [],
+    "activity_slugs": [
+      "ngorongoro-crater-game-drive"
+    ],
     "accommodation_slugs": [],
     "travel_insight_slugs": [
       "plan-first-east-africa-safari"
