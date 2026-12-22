@@ -761,13 +761,20 @@
       "url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
       "provider": "getyourguide",
       "title": "Cairo: Grand Egyptian Museum, Pyramids, Sphinx Tour & Lunch",
-      "operator": "OceanAir Travels",
-      "checked_at": "2026-10-23",
+      "operator": "OceanAir Egypt Tours and Packages",
+      "checked_at": "2026-12-22",
       "evidence_url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
       "notes": "Exact combined Cairo/Giza tour, product 851104. The OTA page currently retains a museum-status note that conflicts with the official GEM visit pages. Confirm the current museum route, ticket option and pickup address with the operator before paying; no review total or score asserted.",
-      "status": "hold",
+      "status": "active",
       "last_attempted_at": "2026-10-24",
-      "hold_reason": "Product detail could not be reconfirmed: retrieval returned a generic page shell. Keep original exact URL; do not substitute search results. Recheck before enabling CTA."
+      "hold_reason": null,
+      "travelpayouts_url": "https://getyourguide.tpk.lv/QGcE91qX",
+      "travelpayouts_link_created_at": "2026-12-22",
+      "travelpayouts_redirect_checked_at": "2026-12-22",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
+        "summary": "22 December 2026: exact GetYourGuide product t851104 is listed as Cairo: Grand Egyptian Museum, Pyramids, Sphinx Tour & Lunch, operated by OceanAir Egypt Tours and Packages. Partner link QGcE91qX redirects to this exact product with partner and commission parameters. Product listing shows date selection and a check-availability action; no date-specific availability is asserted."
+      }
     },
     "stone-town-historical-walking-tour": {
       "url": "https://www.getyourguide.com/zanzibar-tsiti-l872/kameni-grad-vodjeni-istorijski-obilazak-grada-t566480/",
@@ -1022,6 +1029,21 @@
       },
       "travelpayouts_link_created_at": "2026-12-19",
       "travelpayouts_url": "https://getyourguide.tpk.lv/kYHzSF3h"
+    },
+    "chobe-river-cruise": {
+      "url": "https://www.getyourguide.com/kasane-l146785/from-kasane-chobe-river-sunset-cruise-t313448/",
+      "provider": "getyourguide",
+      "title": "From Kasane: Chobe River Sunset Cruise",
+      "checked_at": "2026-12-22",
+      "status": "active",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/lDirKcD6",
+      "travelpayouts_link_created_at": "2026-12-22",
+      "travelpayouts_redirect_checked_at": "2026-12-22",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/kasane-l146785/from-kasane-chobe-river-sunset-cruise-t313448/",
+        "summary": "22 December 2026: exact GetYourGuide Chobe River sunset cruise product t313448. Partner link lDirKcD6 redirects to the exact product with partner and commission parameters. No date-specific availability or price is asserted."
+      },
+      "notes": "Exact sunset cruise departing Kasane on the Chobe River; confirm departure logistics and current terms with the operator."
     }
   },
   "attractions": {
@@ -1374,15 +1396,18 @@
     "cairo-and-giza": {
       "url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
       "provider": "getyourguide",
-      "title": "Cairo: Grand Egyptian Museum, Pyramids, Sphinx and lunch",
-      "operator": "OceanAir Travel",
-      "rating": 4.8,
-      "review_count": 4885,
-      "checked_at": "2026-10-11",
-      "evidence_url": "https://www.getyourguide.com/oceanair-egypt-s462166/",
-      "notes": "Departs from Cairo or Giza. Check the selected entrance-ticket option, hotel pickup zone and any extras before booking.",
-      "status": "hold",
-      "hold_reason": "The only registered GetYourGuide product matches the activity record held for product-detail reconfirmation. Keep the attraction booking CTA suppressed until that exact listing is reconfirmed."
+      "title": "Cairo: Grand Egyptian Museum, Pyramids, Sphinx Tour & Lunch",
+      "operator": "OceanAir Egypt Tours and Packages",
+      "checked_at": "2026-12-22",
+      "status": "active",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/QGcE91qX",
+      "travelpayouts_link_created_at": "2026-12-22",
+      "travelpayouts_redirect_checked_at": "2026-12-22",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
+        "summary": "22 December 2026: exact GetYourGuide product t851104 is listed as Cairo: Grand Egyptian Museum, Pyramids, Sphinx Tour & Lunch, operated by OceanAir Egypt Tours and Packages. Partner link QGcE91qX redirects to this exact product with partner and commission parameters. Product listing shows date selection and a check-availability action; no date-specific availability is asserted."
+      },
+      "notes": "Exact combined Cairo/Giza museum and monuments tour. Confirm the museum route, ticket option and pickup with the operator; no date-specific availability or price is asserted."
     },
     "volcanoes-national-park": {
       "url": "https://www.getyourguide.com/kigali-l32466/kigali-rwanda-gorilla-tracking-in-volcanoes-national-park-t537766/",
@@ -1473,6 +1498,22 @@
       "travelpayouts_url": "https://getyourguide.tpk.lv/kYHzSF3h",
       "travelpayouts_link_created_at": "2026-12-16",
       "travelpayouts_redirect_checked_at": "2026-12-16"
+    },
+    "chobe-national-park": {
+      "url": "https://www.getyourguide.com/kasane-l146785/from-kasane-chobe-river-sunset-cruise-t313448/",
+      "provider": "getyourguide",
+      "title": "From Kasane: Chobe River Sunset Cruise",
+      "operator": null,
+      "checked_at": "2026-12-22",
+      "status": "active",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/lDirKcD6",
+      "travelpayouts_link_created_at": "2026-12-22",
+      "travelpayouts_redirect_checked_at": "2026-12-22",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/kasane-l146785/from-kasane-chobe-river-sunset-cruise-t313448/",
+        "summary": "22 December 2026: exact GetYourGuide Chobe River sunset cruise product t313448. Partner link lDirKcD6 redirects to the exact product with partner and commission parameters. No date-specific availability or price is asserted."
+      },
+      "notes": "Exact sunset cruise departing Kasane on the Chobe River; confirm departure logistics and current terms with the operator."
     }
   }
 }
