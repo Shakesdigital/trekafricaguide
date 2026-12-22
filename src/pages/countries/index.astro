@@ -21,7 +21,6 @@ const model = await getSiteModel();
           <article class="listing-card" data-directory-item data-region={country.region.slug} data-search={[country.name, country.hero_title, country.hero_text, country.overview, country.region.name].filter(Boolean).join(" ")}>
             <a class="listing-card__image" href={`/countries/${country.slug}`}><ImageSlot class="listing-card__slot" src={pickHero(country)} alt={country.hero_image_alt || country.name} /></a>
             <div class="listing-card__body">
-              <p class="listing-card__eyebrow">{country.name} · {country.region.name}</p>
               <h3><a href={`/countries/${country.slug}`}>{country.hero_title || country.name}</a></h3>
               <p>{country.hero_text || country.overview}</p>
               <div class="listing-card__footer"><a class="button" href={`/countries/${country.slug}`}>View destination</a></div>
