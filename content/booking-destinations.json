@@ -911,10 +911,12 @@
       "operator": "Wa Africa",
       "rating": 5,
       "review_count": 2,
-      "notes": "Seven-hour combined Cotonou departure: Ganvié and marine-life viewing for 2.5 hours, then lunch and a guided Ouidah walk for 4.5 hours. The exact product is review-limited; confirm pickup, boat, lifejackets, walking, admissions, accessibility and cancellation terms.",
-      "checked_at": "2026-11-15",
+      "notes": "Seven-hour Cotonou departure with a Ganvié visit and guided Ouidah segment. The public listing displayed 5/5 from two reviews when checked 22 December 2026; the sample is too small to infer broad service quality. Check date-specific availability, price, inclusions, accessibility and cancellation terms before booking.",
+      "checked_at": "2026-12-22",
       "evidence": {
-        "review_check": "Exact product page checked 15 November 2026: provider Wa Africa; 7 hours; small group max 5; pickup from eight Cotonou hotels; 2.5-hour Ganvié visit and 4.5-hour Ouidah visit; free cancellation up to 24 hours; displayed 5/5 from 2 reviews. Sample is too small to infer broad quality."
+        "product_check_2026_12_22": "Exact GetYourGuide product page opened 22 December 2026. It displayed 5/5 from 2 reviews, a 7-hour duration, French/English guide, pickup included, and an availability prompt. No travel dates were selected, so date-specific availability and pricing were not verified.",
+        "tracked_redirect_check_2026_12_22": "Travelpayouts short link redirected to the exact GetYourGuide product path t1144752; the HTTP client received 403 from the final provider URL. The public product page was readable separately.",
+        "review_check_2026_11_15": "Exact product page checked 15 November 2026: provider Wa Africa; 7 hours; small group max 5; pickup from eight Cotonou hotels; 2.5-hour Ganvié visit and 4.5-hour Ouidah visit; free cancellation up to 24 hours; displayed 5/5 from 2 reviews. Sample is too small to infer broad quality."
       },
       "travelpayouts_link_created_at": "2026-12-19",
       "travelpayouts_url": "https://getyourguide.tpk.lv/Bj7xxP8N"

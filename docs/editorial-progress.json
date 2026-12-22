@@ -2827,8 +2827,8 @@
     ],
     "images": 0,
     "image_followup": "Six licensed subjects only: Ouidah Route des Captifs; Door of No Return/Bateau de la Mémoire; Temple des Pythons exterior; Forêt sacrée de Kpassè entrance/sculptures; Ganvié stilt houses from a public boat route; resident-operated pirogue/market/daily-life scene with consent. No reuse from attraction/destination galleries and no generated substitutes.",
-    "booking_cta": "Exact GetYourGuide product t1144752, Wa Africa, mapped in booking-destinations.activities and Stay22-wrapped in the live page. The listing was checked 15 Nov 2026: seven hours, small group max 5, eight Cotonou hotel pickups, 2.5-hour Ganvié segment, 4.5-hour Ouidah segment, lunch, free cancellation up to 24h, and only two reviews (review-limited).",
-    "key_facts_checked": "Bénin Tourisme Ouidah, Ganvié, Route des Captifs and Forêt sacrée de Kpassè; UK FCDO Benin travel advice and entry requirements; Benin e-Visa portal; exact GetYourGuide t1144752 product; live Trek attraction, destination, Casa del Papa and Benin country pages. All checked 15 Nov 2026.",
+    "booking_cta": "Exact GetYourGuide product t1144752, Wa Africa, mapped to its Travelpayouts URL. Listing page checked 22 Dec 2026 and displayed 5/5 from two reviews; no travel dates were selected, so date-specific availability is unverified.",
+    "key_facts_checked": "Refreshed 22 Dec 2026: Bénin Tourisme Ouidah, Ganvié, Route des Captifs and Forêt sacrée de Kpassè; UK FCDO Benin advice and entry requirements; exact GetYourGuide t1144752. Earlier details outside these reviewed sections retain their earlier source dates.",
     "cms": "Production import runs from source commit; publishable key cannot read editorial_documents (RLS-blocked), so imported at source_commit 16a8fff; owner-side CMS check pending.",
     "content_commit": "16a8fff",
     "next_action": "Rotate to accommodations. Keep the South Luangwa CMS-mirror blocker separate; six-photo backlog remains.",
@@ -2848,7 +2848,8 @@
         "cards": "Activities archive HTTP 200 now lists 28 activities; Ouidah and Ganvié destination HTTP 200 links the activity; Ouidah and Ganvié attraction HTTP 200 renders Related activities and the new guide.",
         "internal_links": "Casa del Papa stay, Benin country and Ouidah and Ganvié destination all HTTP 200."
       }
-    }
+    },
+    "latest_run_note": "Compliance correction prepared 22 Dec 2026 from current main: restored the verbatim affiliate disclosure, refreshed the listing review copy and checked official visitor guidance. The Travelpayouts URL redirected to exact product t1144752; date-specific availability was not checked. No publication or deployment."
   },
   "accommodation_serengeti_serena_safari_lodge": {
     "id": "serengeti-serena-safari-lodge",
