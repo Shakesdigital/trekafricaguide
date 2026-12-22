@@ -1105,7 +1105,9 @@
     "attraction_slugs": [
       "tunis-and-sidi-bou-said"
     ],
-    "activity_slugs": [],
+    "activity_slugs": [
+      "tunis-carthage-sidi-bou-said-guided-walk"
+    ],
     "accommodation_slugs": [
       "dar-said"
     ],
@@ -1164,7 +1166,9 @@
     "attraction_slugs": [
       "sal-island"
     ],
-    "activity_slugs": [],
+    "activity_slugs": [
+      "sal-island-circuit-excursion"
+    ],
     "accommodation_slugs": [
       "hilton-cabo-verde-sal-resort"
     ],
