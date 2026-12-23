@@ -42,7 +42,7 @@ const sidebar = relatedSidebar(model, accommodation, 'accommodation');
         <div class="detail-section"><h2>Why stay here and how to plan your stay</h2><EditorialText text={accommodation.listing_summary} /><EditorialText text={accommodation.practical_info} /></div>
         <div class="detail-section"><h2>Key amenities</h2><ul class="amenity-grid">{normalizeList(accommodation.amenities).map((item) => <li class="amenity">{item}</li>)}</ul></div>
         {(accommodation.property_type || accommodation.price_label) && <div class="detail-section"><h2>Stay style and budget</h2><p>{accommodation.property_type}</p>{accommodation.price_label && <p><strong>Price category: {accommodation.price_label}.</strong> This describes general positioning; ask the property for current rates, seasonal changes and what is included.</p>}</div>}
-        <ResearchNotes record={accommodation} showStayCards={false} />
+        <ResearchNotes record={accommodation} showStayCards={false} showSources />
       </div>
       <aside class="detail-rail"><BookingOffers listing={accommodation} offers={accommodation.bookingOffers} /><SidebarExtras {...sidebar} /></aside>
     </div>

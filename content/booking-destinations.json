@@ -546,6 +546,20 @@
     "equator-snow-lodge": {
       "status": "unavailable",
       "reason": "No exact supported OTA property detail found for Equator Snow Lodge; official site (equatorsnowlodge.com) does not resolve; Wikivoyage Kasese guide provides descriptive listing only. Do not substitute another Rwenzori property."
+    },
+    "ruzizi-tented-lodge": {
+      "url": "https://bookings.akagerasafari.com/ruzizi/",
+      "provider": "Akagera Safari",
+      "title": "Ruzizi Tented Lodge",
+      "cta_label": "Check availability direct with Ruzizi Tented Lodge",
+      "notes": "Exact-property direct booking page verified. No Stay22 or Travelpayouts affiliate link is configured.",
+      "checked_at": "2026-12-23",
+      "status": "direct",
+      "evidence": {
+        "source_url": "https://visitakagera.org/ruzizi-tented-lodge",
+        "booking_url": "https://bookings.akagerasafari.com/ruzizi/",
+        "summary": "Official Akagera visitor page identifies Ruzizi Tented Lodge. The linked direct booking page returns HTTP 200 and names Ruzizi Tented Lodge. No dates were selected and no rates or availability are asserted."
+      }
     }
   },
   "activities": {

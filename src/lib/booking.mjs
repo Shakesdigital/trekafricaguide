@@ -154,6 +154,24 @@ export function offerPresentation({ listing, offer, search = {}, affiliateId, no
   const selected = bookingDestination(listing);
   const family = listingFamily(listing);
   if (family !== 'accommodations') return travelpayoutsPresentation(listing, selected, now);
+  if (selected?.status === 'direct') {
+    const href = safeExternalUrl(selected.url);
+    if (!href) return null;
+    return {
+      href,
+      label: selected.cta_label || 'Check availability direct with the property',
+      provider: 'direct',
+      providerDisplay: selected.provider || 'Property website',
+      title: selected.title || listing?.name,
+      operator: selected.operator || null,
+      notes: selected.notes || null,
+      reviewLabel: null,
+      priceLabel: null,
+      rel: 'noopener noreferrer',
+      target: '_blank',
+      affiliateSupported: false,
+    };
+  }
   const href = buildStay22Url({ listing, offer, search, affiliateId });
   if (!href) return null;
   const provider = new URL(href).pathname.split('/').pop();

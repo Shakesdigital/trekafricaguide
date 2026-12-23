@@ -4577,6 +4577,53 @@
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
       "published_at": "2026-12-04"
+    },
+    {
+      "region_id": 14,
+      "country_id": 49,
+      "attraction_id": "repo:attractions:akagera-national-park",
+      "slug": "ruzizi-tented-lodge",
+      "name": "Ruzizi Tented Lodge",
+      "property_type": "Eco-lodge",
+      "location_name": "Lake Ihema, Akagera National Park, eastern Rwanda",
+      "listing_summary": "A park-operated eco-lodge on the shore of Lake Ihema within Akagera National Park.",
+      "detail_intro": "Ruzizi Tented Lodge sits on the shore of Lake Ihema in Akagera National Park. The park's visitor site describes the lodge as designed, built and operated by the park, with en-suite accommodation and shaded verandas. The lodge offers a quiet base for exploring the park; check which activities are available and included for your stay.",
+      "practical_info": "Use the exact-property booking page to check dates and current terms. Confirm transfer arrangements, included meals and any park activities with the operator before booking. No room count, rate or date-specific availability is stated here.",
+      "amenities": [
+        "En-suite accommodation",
+        "Shaded verandas",
+        "Solar-powered lodge"
+      ],
+      "rating": null,
+      "review_count": null,
+      "price_label": null,
+      "booking_url": "https://bookings.akagerasafari.com/ruzizi/",
+      "source_url": "https://visitakagera.org/ruzizi-tented-lodge",
+      "featured": false,
+      "sort_order": 90,
+      "hero_image_url": "",
+      "hero_image_alt": "",
+      "gallery": [],
+      "status": "published",
+      "published_at": "2026-12-23",
+      "last_researched": "2026-12-23",
+      "research_sources": [
+        {
+          "label": "Akagera National Park: Ruzizi Tented Lodge - property identity, Lake Ihema location, facilities and park operation",
+          "url": "https://visitakagera.org/ruzizi-tented-lodge",
+          "checked_at": "2026-12-23"
+        },
+        {
+          "label": "Akagera National Park: Book Now - official accommodation booking form and Ruzizi selection",
+          "url": "https://visitakagera.org/book-now",
+          "checked_at": "2026-12-23"
+        },
+        {
+          "label": "Akagera Safari: exact Ruzizi Tented Lodge booking page",
+          "url": "https://bookings.akagerasafari.com/ruzizi/",
+          "checked_at": "2026-12-23"
+        }
+      ]
     }
   ],
   "activities": [
