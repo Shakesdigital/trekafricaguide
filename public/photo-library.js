@@ -3,6 +3,30 @@
 export const photoLibrary = {
   "updated_at": "2026-12-23",
   "images": {
+    "https://images.pexels.com/photos/32382764/pexels-photo-32382764.jpeg?cs=srgb&dl=pexels-charmain-32382764.jpg&fm=jpg": {
+      "title": "Lone Wildebeest Amidst Serengeti Grasslands",
+      "description": "A solitary wildebeest stands within the vast Serengeti plains, depicted from behind.",
+      "creator": "Charmain Jansen van Rensburg",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "source_page": "https://www.pexels.com/photo/lone-wildebeest-amidst-serengeti-grasslands-32382764/",
+      "src": "https://images.pexels.com/photos/32382764/pexels-photo-32382764.jpeg?cs=srgb&dl=pexels-charmain-32382764.jpg&fm=jpg",
+      "date": "2025-06-01",
+      "width": 6960,
+      "height": 4640,
+      "categories": "Serengeti National Park; Tanzania; wildebeest",
+      "restrictions": "Pexels License permits online website use; credit is not required, but photographer credit is retained.",
+      "exact_subject_evidence": "Pexels photo page names the Serengeti plains, lists Tanzania, and gives the photographer as Charmain Jansen van Rensburg; page metadata reports original dimensions of 6960 × 4640 px.",
+      "checked_date": "2026-12-23",
+      "alt": "Wildebeest standing in the Serengeti grasslands.",
+      "subject": "Wildebeest in Serengeti National Park, Tanzania",
+      "kind": "photograph",
+      "property": false,
+      "exact_subject": true,
+      "requires_attribution": false,
+      "changes": "Pexels CDN JPEG used without edits.",
+      "caption": "Wildebeest in Serengeti National Park, Tanzania (Charmain Jansen van Rensburg via Pexels)."
+    },
     "/images/editorial/chobe-national-park/elephant-chobe-someone35.jpg": {
       "kind": "photograph",
       "slug": "elephant-chobe-someone35",
@@ -15394,8 +15418,7 @@ export const photoLibrary = {
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Serengeti_landscape_%288%29_%2828524158712%29.jpg/1280px-Serengeti_landscape_%288%29_%2828524158712%29.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg/1280px-Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg",
-          "/images/editorial/serengeti-national-park/011-the-lion-king-tryggve-in-the-serengeti-national-park-pho.jpg",
-          "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg"
+          "https://images.pexels.com/photos/32382764/pexels-photo-32382764.jpeg?cs=srgb&dl=pexels-charmain-32382764.jpg&fm=jpg"
         ]
       },
       "sine-saloum-delta": {
