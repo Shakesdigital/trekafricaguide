@@ -947,8 +947,8 @@
     "travel_insight_slugs": [
       "plan-sossusvlei-sunrise-from-sesriem"
     ],
-    "hero_image_url": "",
-    "hero_image_alt": "",
+    "hero_image_url": "https://images.pexels.com/photos/35220464/pexels-photo-35220464.jpeg?cs=srgb&dl=pexels-hub-jacqu-750015482-35220464.jpg&fm=jpg",
+    "hero_image_alt": "Sand dunes beneath a clear sky at Sossusvlei, Namibia.",
     "gallery": [],
     "last_researched": "2026-11-10",
     "research_sources": [
@@ -1556,7 +1556,9 @@
     ],
     "sort_order": 3,
     "status": "published",
-    "published_at": "2026-11-16T00:00:00Z"
+    "published_at": "2026-11-16T00:00:00Z",
+    "hero_image_url": "https://images.pexels.com/photos/31782030/pexels-photo-31782030.jpeg?cs=srgb&dl=pexels-eons-31782030.jpg&fm=jpg",
+    "hero_image_alt": "Modern buildings and streets in Accra, Ghana."
   },
   {
     "slug": "serengeti",
