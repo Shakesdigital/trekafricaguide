@@ -1524,9 +1524,11 @@
       "checked_at": "2026-12-23",
       "evidence": {
         "source_url": "https://www.getyourguide.com/en-gb/kigali-l32466/from-kigali-full-day-akagera-safari-optional-boat-ride-t491199/",
-        "summary": "Travelpayouts link https://getyourguide.tpk.lv/yPqT8iDZ redirects to exact GetYourGuide product 491199 with partner and campaign parameters. Final provider page returned HTTP 403 to automated fetch; no date-specific availability claim."
+        "summary": "Travelpayouts link https://getyourguide.tpk.lv/yPqT8iDZ was created with sub-ID akagera-national-park and redirects to exact GetYourGuide product 491199 with partner_id=0JJQDRO and a cmp campaign parameter (cmp value varies between redirects). Final provider page returned HTTP 403 to automated fetch; no date-specific availability claim."
       },
       "travelpayouts_link_created_at": "2026-12-23",
+      "travelpayouts_redirect_checked_at": "2026-12-23",
+      "travelpayouts_sub_id": "akagera-national-park",
       "travelpayouts_url": "https://getyourguide.tpk.lv/yPqT8iDZ"
     }
   }
