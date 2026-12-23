@@ -4106,6 +4106,21 @@ export const photoLibrary = {
       "changes": "No edits; original Wikimedia Commons image.",
       "checked_at": "2026-12-23"
     },
+    "https://upload.wikimedia.org/wikipedia/commons/6/6a/Elephant_in_the_Lake_in_Akagera_National_Park.jpg": {
+      "title": "Elephant in the Lake in Akagera National Park.jpg",
+      "description": "Elephant wading in a lake at Akagera National Park, Rwanda.",
+      "creator": "John Cooke",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Elephant_in_the_Lake_in_Akagera_National_Park.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Elephant_in_the_Lake_in_Akagera_National_Park.jpg",
+      "width": 3456,
+      "height": 2304,
+      "date": "2010-11-28",
+      "alt": "Elephant wading in a lake at Akagera National Park, Rwanda.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
     "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nile_in_Uganda_-_by_Michael_Shade.jpg": {
       "title": "Nile in Uganda - by Michael Shade.jpg",
       "description": "A river boat crossing the Nile near Murchison Falls National Park, Uganda.",
@@ -15246,6 +15261,12 @@ export const photoLibrary = {
           "/images/editorial/namib-desert/dead-vlei-sossusvlei-namibia-2018-08-06-dd-085jpg.jpg",
           "https://upload.wikimedia.org/wikipedia/commons/e/ec/Namibia_-_Welwitschia_mirabilis.jpg"
         ]
+      },
+      "akagera-national-park": {
+        "hero_image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Elephant_in_the_Lake_in_Akagera_National_Park.jpg",
+        "hero_image_alt": "Elephant wading in a lake at Akagera National Park, Rwanda.",
+        "replaces": [],
+        "gallery": ["https://upload.wikimedia.org/wikipedia/commons/6/6a/Elephant_in_the_Lake_in_Akagera_National_Park.jpg"]
       },
       "okavango-delta": {
         "hero_image_url": "/images/stock/destinations/okavango-delta.jpg",
