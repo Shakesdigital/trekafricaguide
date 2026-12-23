@@ -4121,6 +4121,21 @@ export const photoLibrary = {
       "changes": "No edits; original Wikimedia Commons image.",
       "checked_at": "2026-12-23"
     },
+    "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg": {
+      "title": "Serengeti 5 (14698255204).jpg",
+      "description": "Early-morning wildebeest in Serengeti National Park, Tanzania.",
+      "creator": "Mike (SqueakyMarmot)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Serengeti_5_(14698255204).jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg",
+      "width": 3456,
+      "height": 4608,
+      "date": "2014-06-18",
+      "alt": "Wildebeest in the Serengeti at dawn.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
     "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nile_in_Uganda_-_by_Michael_Shade.jpg": {
       "title": "Nile in Uganda - by Michael Shade.jpg",
       "description": "A river boat crossing the Nile near Murchison Falls National Park, Uganda.",
@@ -15349,7 +15364,8 @@ export const photoLibrary = {
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Serengeti_landscape_%288%29_%2828524158712%29.jpg/1280px-Serengeti_landscape_%288%29_%2828524158712%29.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg/1280px-Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg",
-          "/images/editorial/serengeti-national-park/011-the-lion-king-tryggve-in-the-serengeti-national-park-pho.jpg"
+          "/images/editorial/serengeti-national-park/011-the-lion-king-tryggve-in-the-serengeti-national-park-pho.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg"
         ]
       },
       "sine-saloum-delta": {
