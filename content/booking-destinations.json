@@ -1514,6 +1514,20 @@
         "summary": "22 December 2026: exact GetYourGuide Chobe River sunset cruise product t313448. Partner link lDirKcD6 redirects to the exact product with partner and commission parameters. No date-specific availability or price is asserted."
       },
       "notes": "Exact sunset cruise departing Kasane on the Chobe River; confirm departure logistics and current terms with the operator."
+    },
+    "akagera-national-park": {
+      "url": "https://www.getyourguide.com/en-gb/kigali-l32466/from-kigali-full-day-akagera-safari-optional-boat-ride-t491199/",
+      "provider": "getyourguide",
+      "title": "From Kigali: Full-Day Akagera Safari with Optional Boat Ride",
+      "operator": "Vista Safaris",
+      "notes": "Exact product mapping verified by tracked redirect. Date-specific availability and selected-date pricing have not been verified.",
+      "checked_at": "2026-12-23",
+      "evidence": {
+        "source_url": "https://www.getyourguide.com/en-gb/kigali-l32466/from-kigali-full-day-akagera-safari-optional-boat-ride-t491199/",
+        "summary": "Travelpayouts link https://getyourguide.tpk.lv/yPqT8iDZ redirects to exact GetYourGuide product 491199 with partner and campaign parameters. Final provider page returned HTTP 403 to automated fetch; no date-specific availability claim."
+      },
+      "travelpayouts_link_created_at": "2026-12-23",
+      "travelpayouts_url": "https://getyourguide.tpk.lv/yPqT8iDZ"
     }
   }
 }
