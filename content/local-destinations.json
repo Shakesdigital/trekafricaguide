@@ -2521,5 +2521,52 @@
     "status": "published",
     "published_at": "2026-12-20T11:23:00+03:00",
     "draft_notes": "Hero image: archival aerial view of Entebbe from the Library of Congress Matson Collection, 1936; public domain, exact place confirmed. Rights record is in src/lib/photo-library.js and the 19 November 2026 image-enrichment note."
+  },
+  {
+    "slug": "merzouga",
+    "country_slug": "morocco",
+    "name": "Merzouga",
+    "category": "Sahara desert gateway",
+    "hero_title": "Merzouga: plan Morocco’s desert as its own journey",
+    "listing_summary": "Use Merzouga as a dedicated desert leg, with time to plan the route, overnight arrangements and the details of a guided dune experience.",
+    "overview": "Merzouga belongs in a Morocco itinerary as a distinct desert journey, rather than a quick extension to a city stay. The Moroccan National Tourist Office describes the dunes of Merzouga as a place for desert walks, camel excursions and overnight bivouacs. Its suggested Desert Break route begins in Marrakech and continues through southern Morocco to the Errachidia–Midelt–Merzouga region. That context helps frame the trip: compare the whole route and overnight plan before you set dates, and avoid treating a map distance as a transfer estimate.",
+    "highlights": [
+      "Make time for a separate Sahara desert leg",
+      "Compare the route and overnight arrangements before booking",
+      "Explore the linked Sahara Dunes guide for the wider desert context"
+    ],
+    "access_summary": "Plan transport as part of the itinerary. Before you commit, ask the operator for the exact pickup and drop-off points, route, overnight stops and what happens if the schedule changes. The official tourism route is a broad planning outline, not a current transport timetable or a promise of journey duration. Check the details directly for your travel dates.",
+    "best_time": "No season or weather guarantee is included here. Check current conditions and the operator’s plan for your dates before choosing an overnight desert experience. Leave enough flexibility for a remote, multi-day leg and confirm what support is available if plans change.",
+    "planning_tips": "Compare what the tour includes: transport, overnight arrangements, meals and any optional activities. Confirm the exact itinerary and camp location with the provider; the destination name alone does not settle those details. The linked three-day GetYourGuide product is a Marrakech-to-Merzouga round trip, so check whether that route and duration fit your wider plans before booking. No date-specific availability or price is promised here.\n\n<p><a href=\"https://getyourguide.tpk.lv/38vUM4DP\">Check the Marrakech-to-Merzouga three-day desert safari on GetYourGuide</a>.</p><p>Some links are affiliate links — we may earn a commission at no extra cost to you.</p>",
+    "attraction_slugs": [
+      "sahara-dunes"
+    ],
+    "activity_slugs": [],
+    "accommodation_slugs": [],
+    "travel_insight_slugs": [],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "last_researched": "2026-12-23",
+    "research_sources": [
+      {
+        "label": "Moroccan National Tourist Office, Merzouga desert: destination context and desert activities; checked 23 December 2026.",
+        "url": "https://www.visitmorocco.com/en/see-do/nature/infinite-emotions-great-south",
+        "last_verified": "2026-12-23"
+      },
+      {
+        "label": "Moroccan National Tourist Office, Desert Break: broad suggested route from Marrakech through southern Morocco to Errachidia–Midelt–Merzouga; checked 23 December 2026. The route does not establish a current transfer time.",
+        "url": "https://www.visitmorocco.com/en/suggested-tours/desert-break",
+        "last_verified": "2026-12-23"
+      },
+      {
+        "label": "GetYourGuide product 52681, From Marrakech: Merzouga 3-Day Desert Safari with Food; exact product and Travelpayouts shortlink supplied by Trek Africa Guide booking-link verification. Automated redirect reached the exact product URL, whose server returned HTTP 403; date-specific availability, price and checkout were not verified.",
+        "url": "https://www.getyourguide.com/marrakesh-l208/3-day-desert-tour-from-marrakech-to-merzouga-t52681/",
+        "last_verified": "2026-12-23"
+      }
+    ],
+    "sort_order": 45,
+    "status": "published",
+    "published_at": "2026-12-23T00:00:00+03:00"
   }
 ]
