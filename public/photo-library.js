@@ -4124,6 +4124,21 @@ export const photoLibrary = {
       "exact_subject": true,
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply."
     },
+    "https://upload.wikimedia.org/wikipedia/commons/e/ec/Namibia_-_Welwitschia_mirabilis.jpg": {
+      "title": "Namibia - Welwitschia mirabilis.jpg",
+      "description": "Welwitschia plant in the Namib Desert, Namibia.",
+      "creator": "P. Hughes",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Namibia_-_Welwitschia_mirabilis.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Namibia_-_Welwitschia_mirabilis.jpg",
+      "width": 5756,
+      "height": 3812,
+      "date": "2026-11-18",
+      "alt": "Welwitschia plant in the Namib Desert, Namibia.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Murchison_Falls%2C_Uganda.jpg/1280px-Murchison_Falls%2C_Uganda.jpg": {
       "title": "Murchison Falls, Uganda.jpg",
       "description": "A picture of Murchison Falls with a rainbow and the falls mist.",
@@ -15200,7 +15215,8 @@ export const photoLibrary = {
           "/images/editorial/namib-desert-attraction/namib-desert-deadvlei-trees-wendy-r.jpg",
           "/images/editorial/namib-desert-attraction/namib-desert-deadvlei-tree-panorama-hans-lutjes.jpg",
           "/images/editorial/namib-desert-attraction/namib-desert-dune-walkers-rino-adamo.jpg",
-          "/images/editorial/namib-desert/dead-vlei-sossusvlei-namibia-2018-08-06-dd-085jpg.jpg"
+          "/images/editorial/namib-desert/dead-vlei-sossusvlei-namibia-2018-08-06-dd-085jpg.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/e/ec/Namibia_-_Welwitschia_mirabilis.jpg"
         ]
       },
       "okavango-delta": {
