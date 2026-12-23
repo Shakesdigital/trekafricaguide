@@ -3191,5 +3191,31 @@
       "booking_live_route": "https://trekafricaguide.com/activities/kilimanjaro-kibo-summit-trek/"
     },
     "daily_coverage": "1/3 distinct pages confirmed live on 2026-12-20"
+  },
+  "destination_merzouga": {
+    "id": "merzouga",
+    "category": "local-destinations",
+    "started": "2026-12-23",
+    "scope": "New Merzouga destination guide focused on planning the desert as a distinct multi-day leg and checking the Marrakech-to-Merzouga itinerary. No transfer-duration, fee, schedule, safety or seasonal claims. Approved zero-image treatment.",
+    "files": [
+      "content/local-destinations.json",
+      "docs/editorial-research/2026-12-23-merzouga-destination.md",
+      "docs/editorial-progress.json"
+    ],
+    "status": "source_ready_pending_production_validation",
+    "booking_cta": "Exact Travelpayouts link https://getyourguide.tpk.lv/38vUM4DP points to GetYourGuide product 52681, the Marrakech-to-Merzouga three-day safari. Exact product route identified; automated fetch returned HTTP 403, so no date-specific availability, price or checkout claim.",
+    "key_facts_checked": "Moroccan National Tourist Office Merzouga desert page and Desert Break route checked 2026-12-23.",
+    "images": 0,
+    "image_followup": "No image required under the approved zero-image treatment; add only after location and reuse rights are verified.",
+    "relationships": {
+      "country_slug": "morocco",
+      "attraction_slugs": [
+        "sahara-dunes"
+      ],
+      "activity_slugs": [],
+      "accommodation_slugs": [],
+      "travel_insight_slugs": []
+    },
+    "daily_coverage": "Destination coverage pending production verification for 2026-12-23."
   }
 }
