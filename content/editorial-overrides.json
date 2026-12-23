@@ -6626,6 +6626,65 @@
       ],
       "meta_description": "A full-day game drive into the Ngorongoro Crater from Arusha, Karatu or Mto Wa Mbu. 25,000+ resident animals, black rhino, dense lions. NCAA fees, gate hours, mandatory guide and vehicle requirements — confirm with operator before booking.",
       "published_at": "2026-12-04"
+    },
+    {
+      "attraction_id": "repo:attractions:akagera-national-park",
+      "slug": "akagera-full-day-safari",
+      "name": "From Kigali: Full-Day Akagera Safari with Optional Boat Ride",
+      "location_name": "Akagera National Park, Eastern Rwanda",
+      "listing_summary": "A guided full-day wildlife drive from Kigali, with a Lake Ihema boat trip available as an optional add-on. Confirm pickup, inclusions and availability for your date.",
+      "detail_intro": "This Vista Safaris outing combines road transfers from Kigali with guided game drives in Akagera National Park. The GetYourGuide listing describes a day of roughly 12–15 hours and presents the Lake Ihema boat cruise as an optional extra; wildlife sightings and the exact itinerary can vary.",
+      "full_description": "<p>This guided outing links Kigali with Akagera National Park in eastern Rwanda. The current GetYourGuide listing is operated by Vista Safaris and describes a full-day trip, with pickup from Kigali, wildlife viewing by vehicle and an optional Lake Ihema boat cruise. Check the selected booking option carefully: the product page says some inclusions, including the boat trip and park entry, depend on the option chosen.</p><h3>What the day involves</h3><p>The listing describes a long road day, approximately 12–15 hours in total, with transfers and game drives in the park. Its itinerary is a guide rather than a fixed promise and may change. Akagera’s official visitor site describes the park as a self-drive destination and also lists guided game drives with Community Guides. The Vista Safaris listing offers a separately guided vehicle trip from Kigali.</p><h3>The optional Lake Ihema cruise</h3><p>The booking page presents a one-hour boat cruise as an add-on. Akagera’s visitor information describes Lake Ihema boat excursions as a way to view wildlife and birds from the water and lists scheduled departure times. Confirm whether the cruise is included in your selected option, when it runs on your date and where the vehicle meets the boat operator.</p><h3>Wildlife and expectations</h3><p>Akagera’s savannah, lakes and wetlands support a range of wildlife, and the park authority describes species including lion, rhino, elephant, buffalo, zebra, giraffe and leopard. Animals move freely, so no particular sighting is guaranteed. Keep the guide’s instructions, park rules and appropriate distance from wildlife in mind throughout the drive.</p><h3>Before booking</h3><p>Confirm the pickup location and time, what the selected option includes, whether park entry and the boat cruise are extra, meal arrangements, the total day length and current cancellation terms. The listing’s availability and price depend on the date and option selected. Share your accommodation or pickup details with the operator as requested by the booking page.</p>",
+      "highlights": [
+        "Travel from Kigali to Akagera National Park with a guided operator",
+        "Explore savannah, lakes and wetlands on vehicle-based game drives",
+        "Choose whether to add a Lake Ihema boat cruise",
+        "Plan for a long full-day outing and confirm the selected inclusions"
+      ],
+      "best_time": "<p>Akagera’s official visitor site lists day access from 6am to 6pm. This Kigali outing takes longer because it includes road transfers; the live product listing describes approximately 12–15 hours in total. Check the trip schedule and current park and boat operating arrangements for your date before booking.</p>",
+      "practical_info": "<p>Confirm your pickup point in Kigali, the start time, meal arrangements, park entry, and whether the Lake Ihema cruise is included in your chosen option. The operator listing asks guests to share accommodation or pickup details in advance. It currently describes free cancellation up to 24 hours before departure and reserve-now-pay-later on applicable bookings; reconfirm the terms shown for your date. Prices and availability are date-specific.</p>",
+      "hero_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lake_Ihema.jpg/1280px-Lake_Ihema.jpg",
+      "hero_image_alt": "Lake Ihema in Akagera National Park, Rwanda.",
+      "gallery": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lake_Ihema.jpg/1280px-Lake_Ihema.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/b/bd/Akagera_natinal_park.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Akagera_National_Park_Giraffes.jpg/1280px-Akagera_National_Park_Giraffes.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Zebra_at_National_Akagera_park.jpg/1280px-Zebra_at_National_Akagera_park.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Akagera_Elephant.jpg/1280px-Akagera_Elephant.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Elephants_in_Akagera_National_Park.jpg/1280px-Elephants_in_Akagera_National_Park.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Hippopotamus_in_a_river.jpg/1280px-Hippopotamus_in_a_river.jpg"
+      ],
+      "booking_url": "https://getyourguide.tpk.lv/yPqT8iDZ",
+      "source_url": "https://www.getyourguide.com/en-gb/kigali-l32466/from-kigali-full-day-akagera-safari-optional-boat-ride-t491199/",
+      "research_sources": [
+        {
+          "label": "GetYourGuide listing t491199, Vista Safaris: itinerary, optional Lake Ihema cruise, pickup details and live terms",
+          "url": "https://www.getyourguide.com/en-gb/kigali-l32466/from-kigali-full-day-akagera-safari-optional-boat-ride-t491199/",
+          "checked_at": "2026-12-23"
+        },
+        {
+          "label": "Official Akagera National Park visitor site: day access, guided game drives and Lake Ihema boat excursions",
+          "url": "https://visitakagera.org/",
+          "checked_at": "2026-12-23"
+        },
+        {
+          "label": "African Parks: Akagera park overview and wildlife context",
+          "url": "https://www.africanparks.org/the-parks/akagera",
+          "checked_at": "2026-12-23"
+        },
+        {
+          "label": "Wikimedia Commons: seven exact Akagera-area photo source pages and license records, credited in the photo library",
+          "url": "https://commons.wikimedia.org/wiki/Category:Akagera_National_Park",
+          "checked_at": "2026-12-23"
+        }
+      ],
+      "last_researched": "2026-12-23",
+      "featured": false,
+      "sort_order": 80,
+      "status": "published",
+      "published_at": "2026-12-23",
+      "meta_title": "Akagera Full-Day Safari from Kigali | Trek Africa Guide",
+      "meta_description": "Plan a guided full-day Akagera safari from Kigali, compare the Lake Ihema boat option and confirm current inclusions, pickup and availability."
     }
   ],
   "travel_articles": [
