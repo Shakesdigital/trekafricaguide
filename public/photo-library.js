@@ -4078,6 +4078,34 @@ export const photoLibrary = {
       "exact_subject": true,
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply."
     },
+    "https://upload.wikimedia.org/wikipedia/commons/5/50/African_Jacana_or_Jesus_Bird_in_Okavango_Delta.jpg": {
+      "title": "African Jacana or Jesus Bird in Okavango Delta.jpg",
+      "creator": "Cosal",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:African_Jacana_or_Jesus_Bird_in_Okavango_Delta.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/African_Jacana_or_Jesus_Bird_in_Okavango_Delta.jpg",
+      "width": 5184,
+      "height": 3888,
+      "date": "2019-03-09",
+      "alt": "African jacana at Shinde Lagoon in Botswana’s Okavango Delta.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/c/cc/Benin_UNESCO_%C3%A0_la_Porte_du_non-retour_%C3%A0_Ouidah.jpg": {
+      "title": "Benin UNESCO à la Porte du non-retour à Ouidah.jpg",
+      "creator": "Rachad sanoussi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Benin_UNESCO_%C3%A0_la_Porte_du_non-retour_%C3%A0_Ouidah.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Benin_UNESCO_%C3%A0_la_Porte_du_non-retour_%C3%A0_Ouidah.jpg",
+      "width": 5184,
+      "height": 3888,
+      "date": "2019-09-17",
+      "alt": "Door of No Return memorial on the beach at Ouidah, Benin.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
     "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nile_in_Uganda_-_by_Michael_Shade.jpg": {
       "title": "Nile in Uganda - by Michael Shade.jpg",
       "description": "A river boat crossing the Nile near Murchison Falls National Park, Uganda.",
@@ -15232,7 +15260,8 @@ export const photoLibrary = {
           "/images/editorial/okavango-delta-attraction/okavango-lion-cub-colin-watts.jpg",
           "/images/editorial/okavango-delta-attraction/okavango-hippos-crossing-colin-watts.jpg",
           "/images/editorial/okavango-delta-attraction/okavango-helmeted-guineafowl-secret-travel-guide.jpg",
-          "/images/editorial/okavango-delta/vista-area-del-delta-del-okavango-botsuana-2018-08-01-dd-24j.jpg"
+          "/images/editorial/okavango-delta/vista-area-del-delta-del-okavango-botsuana-2018-08-01-dd-24j.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/5/50/African_Jacana_or_Jesus_Bird_in_Okavango_Delta.jpg"
         ]
       },
       "ouidah-and-ganvie": {
@@ -15248,7 +15277,8 @@ export const photoLibrary = {
       "/images/editorial/ouidah-and-ganvie/beach-of-ouidah-benin-2jpg.jpg",
       "/images/editorial/ouidah-and-ganvie/entre-du-temple-des-pythons-ouidahjpg.jpg",
       "/images/editorial/ouidah-and-ganvie/market-at-ganvie-benin-dec-2017jpg.jpg",
-      "/images/editorial/ouidah-and-ganvie/ganvie-lake-village-lake-nokou-benin-02jpg.jpg"
+      "/images/editorial/ouidah-and-ganvie/ganvie-lake-village-lake-nokou-benin-02jpg.jpg",
+      "https://upload.wikimedia.org/wikipedia/commons/c/cc/Benin_UNESCO_%C3%A0_la_Porte_du_non-retour_%C3%A0_Ouidah.jpg"
         ]
       },
       "sahara-dunes": {
