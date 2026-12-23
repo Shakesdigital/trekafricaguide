@@ -672,7 +672,9 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/037_Cheetah_close-up_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-037_Cheetah_close-up_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Serengeti_landscape_%288%29_%2828524158712%29.jpg/1280px-Serengeti_landscape_%288%29_%2828524158712%29.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-002_Male_Lion_prowling_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
-        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg/1280px-Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg"
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg/1280px-Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg",
+        "https://images.pexels.com/photos/32382764/pexels-photo-32382764.jpeg?cs=srgb&dl=pexels-charmain-32382764.jpg&fm=jpg"
       ]
     },
     {
@@ -6484,9 +6486,13 @@
       ],
       "best_time": "<p>The river cruise operates year-round. Botswana Tourism Organisation and operators note the dry season (May–October) as generally favourable for river cruises, when wildlife concentrates near the Chobe River and afternoon thunderstorms are less frequent. June–August brings cold mornings and evenings; September–October is hotter but wildlife viewing remains excellent. The green season (November–April) brings migrant birds and lush scenery, but herds disperse inland and riverfront viewing is less predictable. Morning departures often offer calmer water and better light; afternoon departures may show more animals coming to drink. Treat seasonal guidance as a starting point and reconfirm current conditions, schedule and any weather-dependent cancellations with your operator for your exact travel dates.</p>",
       "practical_info": "<p>River cruises are operated by lodges and independent operators based in Kasane. Departures are typically morning and afternoon; duration 2–3 hours. Fees vary by operator and residency category and are subject to change — confirm current rates at booking. The cruise fee is separate from the Chobe National Park entry fee, which is set by the Department of Wildlife and National Parks (DWNP) and varies by citizenship category (citizens, residents, non-residents) and vehicle — confirm current rates at booking or on the DWNP website. A valid passport (6 months beyond arrival, 3 blank pages) is required; most nationalities may visit for up to 90 days without a visa. Yellow fever vaccination certificate is required if arriving from a transmission-risk country. Children under 18 must carry an original or certified copy of their full birth certificate. Malaria prophylaxis is recommended — Chobe is a malaria area. Carry water, sun protection, rain layer, warm layer for cold mornings, and binoculars. The boat is open-sided with a canopy; seating is bench-style and shared with other visitors. Mobility needs should be discussed with your operator before booking. We have not verified a current fixed-pricing third-party booking product for this activity, so no booking card is attached. Reconfirm fees, schedule, weather-dependent operation and any minimum passenger requirements with your operator before budgeting.</p>",
-      "hero_image_url": "",
-      "hero_image_alt": "No licensed activity-specific photograph available — zero-image honest publish",
-      "gallery": [],
+      "hero_image_url": "/images/editorial/chobe-national-park/elephant-chobe-someone35.jpg",
+      "hero_image_alt": "An elephant stands in Chobe National Park, Botswana.",
+      "gallery": [
+        "/images/editorial/chobe-national-park/elephant-chobe-someone35.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/6/67/Chobe_River_boat_cruise.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chobe_N.P._49.jpg"
+      ],
       "booking_url": "",
       "source_url": "https://www.botswanatourism.co.bw/explore/chobe-national-park/",
       "status": "published",
