@@ -1958,6 +1958,32 @@
       "sort_order": 35,
       "published_at": "2026-12-14",
       "status": "published"
+    },
+    {
+      "slug": "etosha-national-park",
+      "region_id": 16,
+      "country_id": 48,
+      "name": "Etosha National Park",
+      "location_name": "Northern Namibia",
+      "listing_summary": "A vast salt pan and wildlife-viewing landscape, where waterholes shape the pace of a visit.",
+      "detail_intro": "Etosha National Park is known for the open Etosha Pan and wildlife observation around waterholes. Namibia’s official tourism board also describes rest camps as bases for guided drives and time by the water.",
+      "full_description": "The Etosha Pan gives the park its distinctive open character. Around it, Namibia’s tourism board describes plains and shrubland, with rest camps providing places to stay and organise time in the park. Waterholes offer a quieter way to observe wildlife: settle in, watch, and let the landscape set the pace rather than treating the visit as a checklist of sightings.\\n\\nA useful first decision is how to balance time between drives and stationary viewing. The official tourism guide describes guided drives from the main rest camps and identifies waterhole viewing as one of Etosha’s signature experiences. Check current camp arrangements and access guidance with the relevant park authority before travelling. This draft makes no claims about fees, gate times, transfer durations, health or safety guidance, seasonal dates, or guaranteed wildlife sightings.\n\nFor wider Namibia itinerary context, see the <a href='/countries/namibia/'>Namibia country guide</a>. Check current camp arrangements and access guidance with the relevant park authority before travelling.",
+      "hero_image_url": null,
+      "hero_image_alt": null,
+      "gallery": [],
+      "highlights": [
+        "The Etosha Pan and its open landscape",
+        "Wildlife observation around waterholes",
+        "Rest camps as bases for park visits"
+      ],
+      "rating": null,
+      "review_count": null,
+      "booking_url": null,
+      "featured": false,
+      "status": "draft",
+      "published_at": null,
+      "meta_title": "Etosha National Park, Namibia | Trek Africa Guide",
+      "meta_description": "A source-led introduction to Etosha National Park, its salt-pan landscape and waterhole viewing."
     }
   ],
   "accommodations": [

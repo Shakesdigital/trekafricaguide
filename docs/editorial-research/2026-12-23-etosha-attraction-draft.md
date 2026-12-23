@@ -35,3 +35,7 @@ A useful first decision is how to balance time between drives and stationary vie
 
 - Namibia Tourism Board, [Etosha National Park](https://visitnamibia.com.na/explore/national-parks/etosha-national-park/), checked 23 December 2026. Supports landscape, waterhole, camp and guided-drive context.
 - Namibia Tourism Board, [Explore Namibia](https://visitnamibia.com.na/explore/), checked 23 December 2026. Confirms Etosha as one of Namibia’s national parks.
+
+## Implementation note
+
+A new etosha-national-park attraction record is present in content/editorial-overrides.json with status: draft, published_at: null, an empty gallery, and no booking URL. It links readers to the existing Namibia country route in the draft copy. The publication filter excludes the draft from production routes. This content is not a live page.
