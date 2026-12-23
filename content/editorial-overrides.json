@@ -1981,9 +1981,7 @@
       "booking_url": null,
       "featured": false,
       "status": "draft",
-      "published_at": null,
-      "meta_title": "Akagera National Park, Rwanda | Trek Africa Guide",
-      "meta_description": "Explore Akagera National Park?s savannah, lakes and wetlands in eastern Rwanda, with source-led trip-planning context."
+      "published_at": null
     }
   ],
   "accommodations": [
