@@ -1,7 +1,7 @@
 // Curated source. Run node scripts/sync-photo-library.mjs after editing.
 // Curated free photography; source and licence metadata travel with each image.
 export const photoLibrary = {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-23",
   "images": {
     "/images/editorial/chobe-national-park/elephant-chobe-someone35.jpg": {
       "kind": "photograph",
@@ -4077,6 +4077,29 @@ export const photoLibrary = {
       "property": false,
       "exact_subject": true,
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply."
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nile_in_Uganda_-_by_Michael_Shade.jpg": {
+      "title": "Nile in Uganda - by Michael Shade.jpg",
+      "description": "A river boat crossing the Nile near Murchison Falls National Park, Uganda.",
+      "creator": "Michael Shade",
+      "license": "Public domain (author dedication)",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Nile_in_Uganda_-_by_Michael_Shade.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nile_in_Uganda_-_by_Michael_Shade.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nile_in_Uganda_-_by_Michael_Shade.jpg",
+      "sha1": "e3de2b552a22b3eb6a4be6326e7ae90cc4bcd673",
+      "date": "2006",
+      "width": 2304,
+      "height": 1728,
+      "categories": "Nile in Uganda; Pontoons in Uganda",
+      "restrictions": "",
+      "exact_subject_evidence": "Commons file description identifies a river boat crossing the Nile near Murchison Falls National Park.",
+      "checked_date": "2026-12-23",
+      "alt": "A pontoon ferry carrying passengers and cargo crosses the Nile near Murchison Falls National Park, Uganda.",
+      "subject": "River boat crossing near Murchison Falls National Park, Uganda",
+      "kind": "photograph",
+      "property": false,
+      "exact_subject": true,
+      "changes": "Original 2,304 × 1,728 pixel file used without edits."
     },
     "https://upload.wikimedia.org/wikipedia/commons/5/5a/Murchison_falls_national_park.jpg": {
       "title": "Murchison falls national park.jpg",
