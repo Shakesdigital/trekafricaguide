@@ -15941,6 +15941,16 @@ export const photoLibrary = {
       }
     },
     "activities": {
+      "chobe-river-cruise": {
+        "hero_image_url": "/images/editorial/chobe-national-park/elephant-chobe-someone35.jpg",
+        "hero_image_alt": "An elephant stands in Chobe National Park, Botswana.",
+        "replaces": [],
+        "gallery": [
+          "/images/editorial/chobe-national-park/elephant-chobe-someone35.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/6/67/Chobe_River_boat_cruise.jpg",
+          "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chobe_N.P._49.jpg"
+        ]
+      },
       "sal-island-circuit-excursion": {
         "hero_image_url": "/images/editorial/sal-island-circuit-excursion/pedra-lume-salt-fields-krisztian-tabori.jpg",
         "hero_image_alt": "Salt pans and volcanic slopes at Pedra de Lume on Sal Island",
