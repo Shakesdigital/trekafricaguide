@@ -1966,8 +1966,8 @@
       "name": "Akagera National Park",
       "location_name": "Eastern Rwanda",
       "listing_summary": "A landscape of savannah, lakes and wetlands, with wildlife viewing by land and water.",
-      "detail_intro": "Akagera National Park brings together open savannah, rolling hills and a mosaic of lakes and wetlands in eastern Rwanda. The park?s water and land habitats create distinct ways to experience its wildlife and landscapes.",
-      "full_description": "Akagera National Park sits in eastern Rwanda, where the Akagera River feeds a connected landscape of lakes and wetlands alongside savannah and rolling hills. The park is managed by African Parks in partnership with the Rwanda Development Board. Its varied scenery offers a different perspective from Rwanda?s forest parks, with wildlife viewing across open country and around water.",
+      "detail_intro": "Akagera National Park brings together open savannah, rolling hills and a mosaic of lakes and wetlands in eastern Rwanda. The park’s water and land habitats create distinct ways to experience its wildlife and landscapes.",
+      "full_description": "Akagera National Park sits in eastern Rwanda, where the Akagera River feeds a connected landscape of lakes and wetlands alongside savannah and rolling hills. The park is managed by African Parks in partnership with the Rwanda Development Board. Its varied scenery offers a different perspective from Rwanda’s forest parks, with wildlife viewing across open country and around water. For a wider itinerary, see the <a href='/countries/rwanda/'>Rwanda country guide</a>.",
       "highlights": [
         "Open savannah and rolling hills",
         "Lakes and wetland habitats",
@@ -1980,8 +1980,8 @@
       "review_count": null,
       "booking_url": null,
       "featured": false,
-      "status": "draft",
-      "published_at": null
+      "status": "published",
+      "published_at": "2026-12-23"
     }
   ],
   "accommodations": [
