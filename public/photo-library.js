@@ -4121,6 +4121,36 @@ export const photoLibrary = {
       "changes": "No edits; original Wikimedia Commons image.",
       "checked_at": "2026-12-23"
     },
+    "https://upload.wikimedia.org/wikipedia/commons/6/67/Chobe_River_boat_cruise.jpg": {
+      "title": "Chobe River boat cruise.jpg",
+      "description": "Tour boat cruising on the Chobe River, Botswana.",
+      "creator": "Lorato Othusitse",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chobe_River_boat_cruise.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Chobe_River_boat_cruise.jpg",
+      "width": 3120,
+      "height": 4160,
+      "date": "2020-09-26",
+      "alt": "Tour boat cruising on the Chobe River.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
+    "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chobe_N.P._49.jpg": {
+      "title": "Chobe N.P. 49.jpg",
+      "description": "Tourist boat on the Chobe River in Chobe National Park, Botswana.",
+      "creator": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Chobe_N.P._49.jpg",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Chobe_N.P._49.jpg",
+      "width": 1559,
+      "height": 1063,
+      "date": "2011-08-17",
+      "alt": "Tourist boat on the Chobe River in Chobe National Park, Botswana.",
+      "changes": "No edits; original Wikimedia Commons image.",
+      "checked_at": "2026-12-23"
+    },
     "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg": {
       "title": "Serengeti 5 (14698255204).jpg",
       "description": "Early-morning wildebeest in Serengeti National Park, Tanzania.",
