@@ -1985,7 +1985,10 @@
       ],
       "hero_image_url": null,
       "hero_image_alt": null,
-      "gallery": [],
+      "gallery": [
+        "https://upload.wikimedia.org/wikipedia/commons/6/6a/Elephant_in_the_Lake_in_Akagera_National_Park.jpg",
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Akagera_National_Park_Giraffes.jpg/1280px-Akagera_National_Park_Giraffes.jpg"
+      ],
       "rating": null,
       "review_count": null,
       "booking_url": null,
