@@ -1959,9 +1959,11 @@
     "travel_insight_slugs": [
       "pair-tanzania-safari-with-zanzibar-coast"
     ],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/stock/destinations/moshi-town.jpg",
+    "hero_image_alt": "A view of Moshi town in Tanzania.",
+    "gallery": [
+      "/images/stock/destinations/moshi-town.jpg"
+    ],
     "sort_order": 28,
     "status": "published",
     "published_at": "2026-11-29T00:00:00+03:00",
@@ -2191,9 +2193,11 @@
     ],
     "sort_order": 30,
     "status": "published",
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/stock/destinations/karatu-town.jpg",
+    "hero_image_alt": "A view of Karatu, Tanzania.",
+    "gallery": [
+      "/images/stock/destinations/karatu-town.jpg"
+    ],
     "draft_notes": "Research-complete draft, intentionally excluded from publication until a relevant, rights-cleared destination image and gallery are sourced. No booking/affiliate link has been added. Ngorongoro Conservation Area attraction record does not yet exist in the catalogue (to be created in a future attraction run); current relationships reference a placeholder slug. Prices, current NCAA fee schedule, gate hours, payment methods, road conditions and Crater descent rules must be checked with NCAA or a licensed operator for the travel dates.",
     "published_at": "2026-12-04"
   },
@@ -2281,9 +2285,11 @@
     "travel_insight_slugs": [
       "plan-first-ngorongoro-crater-visit"
     ],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/stock/destinations/mto-wa-mbu-rice-fields.jpg",
+    "hero_image_alt": "Rice fields in Mto wa Mbu, Tanzania.",
+    "gallery": [
+      "/images/stock/destinations/mto-wa-mbu-rice-fields.jpg"
+    ],
     "sort_order": 31,
     "status": "published",
     "last_researched": "2026-12-04",
@@ -2447,9 +2453,11 @@
     "activity_slugs": [],
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/stock/destinations/kasese-town.jpg",
+    "hero_image_alt": "A view of Kasese town in Uganda.",
+    "gallery": [
+      "/images/stock/destinations/kasese-town.jpg"
+    ],
     "last_researched": "2026-12-20",
     "research_sources": [
       {

@@ -1,8 +1,13 @@
-// Curated source. Run node scripts/sync-photo-library.mjs after editing.
+﻿// Curated source. Run node scripts/sync-photo-library.mjs after editing.
 // Curated free photography; source and licence metadata travel with each image.
 export const photoLibrary = {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "images": {
+    "/images/stock/destinations/karatu-town.jpg": {"subject":"Karatu, Tanzania","alt":"A view of Karatu, Tanzania.","title":"Karatu, Tanzania - panoramio (5).jpg","creator":"Michelle Maria","license":"CC BY 3.0","license_url":"https://creativecommons.org/licenses/by/3.0/","source_page":"https://commons.wikimedia.org/wiki/File:Karatu,_Tanzania_-_panoramio_(5).jpg","local_path":"/images/stock/destinations/karatu-town.jpg","sha256":"2aee55cc676516a73e68573c95cb4b813447a69c85b1c81ff3fceab84c5e2479","property":false,"exact_subject":true,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","width":2366,"height":2466,"checked_at":"2026-12-24","exact_subject_evidence":"Commons description identifies Karatu, Tanzania; source metadata confirms CC BY 3.0."},
+    "/images/stock/destinations/mto-wa-mbu-rice-fields.jpg": {"subject":"Rice fields in Mto wa Mbu, Tanzania","alt":"Rice fields in Mto wa Mbu, Tanzania.","title":"Rizi?res Mto Wa Mbu.jpg","creator":"lecucurbitacee","license":"CC BY 2.0","license_url":"https://creativecommons.org/licenses/by/2.0/","source_page":"https://commons.wikimedia.org/wiki/File:Rizi%C3%A8res_Mto_Wa_Mbu.jpg","local_path":"/images/stock/destinations/mto-wa-mbu-rice-fields.jpg","sha256":"7b164f04e52ca99ccb37c4dbdf95b933bcd7eb5c8750d3e9f285e8c653dde1d0","property":false,"exact_subject":true,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","width":2816,"height":2112,"checked_at":"2026-12-24","exact_subject_evidence":"Commons description identifies rice fields in Mto wa Mbu, Tanzania; source metadata confirms CC BY 2.0."},
+    "/images/stock/destinations/moshi-town.jpg": {"subject":"Moshi town, Tanzania","alt":"A view of Moshi town in Tanzania.","title":"Moshi, Tanzania.jpg","creator":"Lebu Ayiga","license":"CC BY 4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_page":"https://commons.wikimedia.org/wiki/File:Moshi,_Tanzania.jpg","local_path":"/images/stock/destinations/moshi-town.jpg","sha256":"91069ce9bd498adba4fea95afb018c1a59448763a8cef36ba74e6c152a5037da","property":false,"exact_subject":true,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","width":4000,"height":3000,"checked_at":"2026-12-24","exact_subject_evidence":"Commons description identifies Moshi town, Tanzania; source metadata confirms CC BY 4.0."},
+    "/images/stock/destinations/kasese-town.jpg": {"subject":"Kasese town, Uganda","alt":"A view of Kasese town in Uganda.","title":"Kasese Town.jpg","creator":"SharonDawn","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_page":"https://commons.wikimedia.org/wiki/File:Kasese_Town.jpg","local_path":"/images/stock/destinations/kasese-town.jpg","sha256":"cb32b0ac29c2307a3ae2d5edfdf36b0166fbbfa1f1c0233760d8f1911e7b422a","property":false,"exact_subject":true,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","width":3803,"height":2852,"checked_at":"2026-12-24","exact_subject_evidence":"Commons file identifies Kasese town, Uganda; source metadata confirms CC BY-SA 4.0."},
+
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Akagera_National_Park_Giraffes.jpg/1280px-Akagera_National_Park_Giraffes.jpg": {"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Akagera_National_Park_Giraffes.jpg/1280px-Akagera_National_Park_Giraffes.jpg","title":"Akagera National Park Giraffes","creator":"Alex shema","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_page":"https://commons.wikimedia.org/wiki/File:Akagera_National_Park_Giraffes.jpg","checked_date":"2026-12-24","subject":"Giraffes in Akagera National Park, eastern Rwanda","exact_subject":true,"alt":"Giraffes in Akagera National Park, eastern Rwanda.","property":false,"kind":"photograph","requires_attribution":true,"changes":"Wikimedia Commons 1,280 px thumbnail used without edits.","width":1620,"height":1080,"date":"2019-07-21"},
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Zebra_at_National_Akagera_park.jpg/1280px-Zebra_at_National_Akagera_park.jpg": {"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Zebra_at_National_Akagera_park.jpg/1280px-Zebra_at_National_Akagera_park.jpg","title":"Zebra at National Akagera park","creator":"UWIMPUHWE Va","license":"CC BY 4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_page":"https://commons.wikimedia.org/wiki/File:Zebra_at_National_Akagera_park.jpg","checked_date":"2026-12-23","subject":"Zebra in Akagera National Park, Rwanda","exact_subject":true,"alt":"A zebra in Akagera National Park, Rwanda.","property":false,"kind":"photograph","requires_attribution":true,"changes":"Wikimedia Commons 1,280 px thumbnail used without edits.","width":4032,"height":3024,"date":"2024-03-20"},
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Akagera_Elephant.jpg/1280px-Akagera_Elephant.jpg": {"src":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Akagera_Elephant.jpg/1280px-Akagera_Elephant.jpg","title":"Akagera Elephant","creator":"UWIMPUHWE Va","license":"CC BY 4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_page":"https://commons.wikimedia.org/wiki/File:Akagera_Elephant.jpg","checked_date":"2026-12-23","subject":"Elephant walking in Akagera National Park, Rwanda","exact_subject":true,"alt":"An elephant walking in Akagera National Park, Rwanda.","property":false,"kind":"photograph","requires_attribution":true,"changes":"Wikimedia Commons 1,280 px thumbnail used without edits.","width":3024,"height":4032,"date":"2024-07-08"},
@@ -15,7 +20,7 @@ export const photoLibrary = {
     "https://unsplash.com/photos/rkOWXsNJcoo/download?force=true": {"src":"https://unsplash.com/photos/rkOWXsNJcoo/download?force=true","title":"https://unsplash.com/photos/green-grass-field-near-lake-under-white-clouds-during-daytime-rkOWXsNJcoo","creator":"MARIOLA GROBELSKA","license":"Unsplash License","license_url":"https://unsplash.com/license","source_page":"https://unsplash.com/photos/green-grass-field-near-lake-under-white-clouds-during-daytime-rkOWXsNJcoo","checked_date":"2026-12-23","subject":"Grassland beside a lake in Ngorongoro Crater, Tanzania","exact_subject":true,"alt":"Grassland beside a lake in Ngorongoro Crater.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits."},
     "https://unsplash.com/photos/VgQm7gkvIcU/download?force=true": {"src":"https://unsplash.com/photos/VgQm7gkvIcU/download?force=true","title":"https://unsplash.com/photos/a-monkey-sitting-in-a-tree-looking-at-the-camera-VgQm7gkvIcU","creator":"Jules Bassoleil","license":"Unsplash License","license_url":"https://unsplash.com/license","source_page":"https://unsplash.com/photos/a-monkey-sitting-in-a-tree-looking-at-the-camera-VgQm7gkvIcU","checked_date":"2026-12-23","subject":"Zanzibar red colobus monkey in Jozani Forest, Zanzibar","exact_subject":true,"alt":"Zanzibar red colobus monkey among foliage in Jozani Forest.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits."},
     "https://images.pexels.com/photos/28708299/pexels-photo-28708299.jpeg?cs=srgb&dl=pexels-gsn-travel-28708299.jpg&fm=jpg": {"src":"https://images.pexels.com/photos/28708299/pexels-photo-28708299.jpeg?cs=srgb&dl=pexels-gsn-travel-28708299.jpg&fm=jpg","title":"https://www.pexels.com/photo/safari-vehicles-on-dusty-road-in-ngorongoro-crater-28708299/","creator":"Sergey Guk","license":"Pexels License","license_url":"https://www.pexels.com/license/","source_page":"https://www.pexels.com/photo/safari-vehicles-on-dusty-road-in-ngorongoro-crater-28708299/","checked_date":"2026-12-23","subject":"Safari vehicles on a red dirt road in Ngorongoro Crater, Tanzania","exact_subject":true,"alt":"Safari vehicles on a dusty road through Ngorongoro Crater.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits.","width":6240,"height":4160,"date":"2023-07-07"},
-    "https://images.pexels.com/photos/31936374/pexels-photo-31936374.jpeg?cs=srgb&dl=pexels-just-simon-2151931564-31936374.jpg&fm=jpg": {"src":"https://images.pexels.com/photos/31936374/pexels-photo-31936374.jpeg?cs=srgb&dl=pexels-just-simon-2151931564-31936374.jpg&fm=jpg","title":"https://www.pexels.com/photo/majestic-view-of-mount-kenya-at-sunset-31936374/","creator":"Just Simon","license":"Pexels License","license_url":"https://www.pexels.com/license/","source_page":"https://www.pexels.com/photo/majestic-view-of-mount-kenya-at-sunset-31936374/","checked_date":"2026-12-23","subject":"Mount Kenya","exact_subject":true,"alt":"Mount Kenya’s peaks at sunset.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits.","width":2182,"height":3500,"date":"2021-01-30"},
+    "https://images.pexels.com/photos/31936374/pexels-photo-31936374.jpeg?cs=srgb&dl=pexels-just-simon-2151931564-31936374.jpg&fm=jpg": {"src":"https://images.pexels.com/photos/31936374/pexels-photo-31936374.jpeg?cs=srgb&dl=pexels-just-simon-2151931564-31936374.jpg&fm=jpg","title":"https://www.pexels.com/photo/majestic-view-of-mount-kenya-at-sunset-31936374/","creator":"Just Simon","license":"Pexels License","license_url":"https://www.pexels.com/license/","source_page":"https://www.pexels.com/photo/majestic-view-of-mount-kenya-at-sunset-31936374/","checked_date":"2026-12-23","subject":"Mount Kenya","exact_subject":true,"alt":"Mount Kenyaâ€™s peaks at sunset.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits.","width":2182,"height":3500,"date":"2021-01-30"},
     "https://images.pexels.com/photos/31772441/pexels-photo-31772441.jpeg?cs=srgb&dl=pexels-michael-schlierf-757699958-31772441.jpg&fm=jpg": {"src":"https://images.pexels.com/photos/31772441/pexels-photo-31772441.jpeg?cs=srgb&dl=pexels-michael-schlierf-757699958-31772441.jpg&fm=jpg","title":"https://www.pexels.com/photo/sossusvlei-dead-tree-at-sunrise-namibia-31772441/","creator":"Michael Schlierf","license":"Pexels License","license_url":"https://www.pexels.com/license/","source_page":"https://www.pexels.com/photo/sossusvlei-dead-tree-at-sunrise-namibia-31772441/","checked_date":"2026-12-23","subject":"Dead camel thorn trees and red dunes at Sossusvlei, Namibia","exact_subject":true,"alt":"Dead camel thorn trees and red dunes at sunrise in Sossusvlei.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits.","width":5789,"height":3859,"date":"2025-04-24"},
     "https://images.pexels.com/photos/35220464/pexels-photo-35220464.jpeg?cs=srgb&dl=pexels-hub-jacqu-750015482-35220464.jpg&fm=jpg": {"src":"https://images.pexels.com/photos/35220464/pexels-photo-35220464.jpeg?cs=srgb&dl=pexels-hub-jacqu-750015482-35220464.jpg&fm=jpg","title":"https://www.pexels.com/photo/captivating-sand-dunes-of-sossusvlei-namibia-35220464/","creator":"Hub JACQU","license":"Pexels License","license_url":"https://www.pexels.com/license/","source_page":"https://www.pexels.com/photo/captivating-sand-dunes-of-sossusvlei-namibia-35220464/","checked_date":"2026-12-23","subject":"Sossusvlei, Hardap Region, Namibia","exact_subject":true,"alt":"Sand dunes beneath a clear sky at Sossusvlei, Namibia.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits.","width":4928,"height":3264,"date":"2011-01-08"},
     "https://images.pexels.com/photos/28818713/pexels-photo-28818713.jpeg?cs=srgb&dl=pexels-mineiamartins-28818713.jpg&fm=jpg": {"src":"https://images.pexels.com/photos/28818713/pexels-photo-28818713.jpeg?cs=srgb&dl=pexels-mineiamartins-28818713.jpg&fm=jpg","title":"https://www.pexels.com/photo/majestic-sand-dunes-in-sossusvlei-namibia-28818713/","creator":"MINEIA MARTINS","license":"Pexels License","license_url":"https://www.pexels.com/license/","source_page":"https://www.pexels.com/photo/majestic-sand-dunes-in-sossusvlei-namibia-28818713/","checked_date":"2026-12-23","subject":"Sossusvlei, Hardap Region, Namibia","exact_subject":true,"alt":"Orange sand dunes at Sossusvlei in Namibia.","property":false,"kind":"photograph","requires_attribution":false,"changes":"Publisher image file used without edits.","width":6048,"height":4032,"date":"2006-12-31"},
@@ -35,7 +40,7 @@ export const photoLibrary = {
       "height": 4640,
       "categories": "Serengeti National Park; Tanzania; wildebeest",
       "restrictions": "Pexels License permits online website use; credit is not required, but photographer credit is retained.",
-      "exact_subject_evidence": "Pexels photo page names the Serengeti plains, lists Tanzania, and gives the photographer as Charmain Jansen van Rensburg; page metadata reports original dimensions of 6960 × 4640 px.",
+      "exact_subject_evidence": "Pexels photo page names the Serengeti plains, lists Tanzania, and gives the photographer as Charmain Jansen van Rensburg; page metadata reports original dimensions of 6960 Ã— 4640 px.",
       "checked_date": "2026-12-23",
       "alt": "Wildebeest standing in the Serengeti grasslands.",
       "subject": "Wildebeest in Serengeti National Park, Tanzania",
@@ -62,7 +67,7 @@ export const photoLibrary = {
       "property": false,
       "requires_attribution": true,
       "changes": "Wikimedia Commons original file downloaded; no edits.",
-      "exact_subject_evidence": "Commons file description names Chobe National Park, Botswana; author Someone35; 2,816 × 2,112 pixels; file page confirms CC BY-SA 3.0.",
+      "exact_subject_evidence": "Commons file description names Chobe National Park, Botswana; author Someone35; 2,816 Ã— 2,112 pixels; file page confirms CC BY-SA 3.0.",
       "caption": "Elephant in Chobe National Park, Botswana (Someone35, CC BY-SA 3.0 via Wikimedia Commons).",
       "reuse_note": "Attribution required: credit Someone35, CC BY-SA 3.0, and link the source file and licence. Original file stored without alteration; share-alike terms continue to apply where relevant. Attribution appears on the photo credits page."
     },
@@ -71,7 +76,7 @@ export const photoLibrary = {
       "slug": "elephants-chobe-christoph-straessler",
       "local_path": "/images/editorial/chobe-national-park/elephants-chobe-christoph-straessler.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Elephants_in_Chobe_National_Park,_Botswana_-_51641587386.jpg",
-      "creator": "Christoph Strässler",
+      "creator": "Christoph StrÃ¤ssler",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "checked_at": "2026-12-21",
@@ -82,9 +87,9 @@ export const photoLibrary = {
       "property": false,
       "requires_attribution": true,
       "changes": "Wikimedia Commons original file downloaded; no edits.",
-      "exact_subject_evidence": "Commons identifies elephants in Chobe National Park; coordinates are in Chobe; author Christoph Strässler; 6,590 × 3,707 pixels; CC BY-SA 2.0 with FlickrReview confirmation.",
-      "caption": "Elephants in Chobe National Park, Botswana (Christoph Strässler, CC BY-SA 2.0 via Wikimedia Commons).",
-      "reuse_note": "Attribution required: credit Christoph Strässler, CC BY-SA 2.0, and link the source file and licence. Original file stored without alteration; share-alike terms continue to apply where relevant. Attribution appears on the photo credits page."
+      "exact_subject_evidence": "Commons identifies elephants in Chobe National Park; coordinates are in Chobe; author Christoph StrÃ¤ssler; 6,590 Ã— 3,707 pixels; CC BY-SA 2.0 with FlickrReview confirmation.",
+      "caption": "Elephants in Chobe National Park, Botswana (Christoph StrÃ¤ssler, CC BY-SA 2.0 via Wikimedia Commons).",
+      "reuse_note": "Attribution required: credit Christoph StrÃ¤ssler, CC BY-SA 2.0, and link the source file and licence. Original file stored without alteration; share-alike terms continue to apply where relevant. Attribution appears on the photo credits page."
     },
     "/images/editorial/chobe-national-park/elephants-chobe-ilka-nghinamupika.jpg": {
       "kind": "photograph",
@@ -102,7 +107,7 @@ export const photoLibrary = {
       "property": false,
       "requires_attribution": true,
       "changes": "Wikimedia Commons original file downloaded; no edits.",
-      "exact_subject_evidence": "Commons caption and description identify an elephant at Chobe National Park; GPS coordinates fall inside the park; author Ilka Nghinamupika; 4,032 × 3,024 pixels; CC BY-SA 4.0.",
+      "exact_subject_evidence": "Commons caption and description identify an elephant at Chobe National Park; GPS coordinates fall inside the park; author Ilka Nghinamupika; 4,032 Ã— 3,024 pixels; CC BY-SA 4.0.",
       "caption": "Elephant at Chobe National Park, Botswana (Ilka Nghinamupika, CC BY-SA 4.0 via Wikimedia Commons).",
       "reuse_note": "Attribution required: credit Ilka Nghinamupika, CC BY-SA 4.0, and link the source file and licence. Original file stored without alteration; share-alike terms continue to apply where relevant. Attribution appears on the photo credits page."
     },
@@ -266,7 +271,7 @@ export const photoLibrary = {
     "/images/editorial/choose-first-night-tunis/sidi-bou-said-street-pexels-24233192.jpg": {
       "kind": "photograph", "slug": "sidi-bou-said-street-pexels-24233192", "local_path": "/images/editorial/choose-first-night-tunis/sidi-bou-said-street-pexels-24233192.jpg",
       "source_page": "https://www.pexels.com/photo/sidewalk-cafe-in-old-town-in-tunisia-24233192/", "creator": "Mihaela David", "license": "Pexels License", "license_url": "https://www.pexels.com/license/", "checked_at": "2026-11-14",
-      "sha256": "a86f91592691340558bd244552e6b645f899f74be391579b721c810d69d5bba8", "exact_subject": true, "subject": "Sidi Bou Said, Tunisia", "alt": "Blue doors and a café line a cobbled street in Sidi Bou Said", "requires_attribution": false,
+      "sha256": "a86f91592691340558bd244552e6b645f899f74be391579b721c810d69d5bba8", "exact_subject": true, "subject": "Sidi Bou Said, Tunisia", "alt": "Blue doors and a cafÃ© line a cobbled street in Sidi Bou Said", "requires_attribution": false,
       "changes": "Pexels CDN JPEG resized to 1600 pixels wide.", "exact_subject_evidence": "Pexels contributor labels the scene Sidi Bou Said, Tunisia; visual inspection confirms its blue and white street setting."
     },
     "/images/editorial/choose-first-night-tunis/medina-courtyard-context.png": {
@@ -336,7 +341,7 @@ export const photoLibrary = {
       "subject": "Representative southern Benin lakeshore context", "alt": "Empty wooden canoes beside reeds on a quiet tropical lakeshore",
       "creator": "ChatGPT for Trek Africa Guide", "date": "2026-11-14", "source_page": "/photo-credits", "license": "", "license_url": "",
       "property": false, "exact_subject": false, "sha256": "a1c808a15ec584386b31d7051ea0255d2b06d717358e80503d257cd4eeae971",
-      "generation_tool": "ChatGPT built-in image generator", "provenance": "Original illustrative lakeshore scene; not a documentary photograph of Ganvié, Lake Nokoué, or any exact site. No people depicted."
+      "generation_tool": "ChatGPT built-in image generator", "provenance": "Original illustrative lakeshore scene; not a documentary photograph of GanviÃ©, Lake NokouÃ©, or any exact site. No people depicted."
     },
     "/images/editorial/sal-island-circuit-excursion/pedra-lume-salt-fields-krisztian-tabori.jpg": {
       "kind": "photograph", "slug": "pedra-lume-salt-fields-krisztian-tabori", "local_path": "/images/editorial/sal-island-circuit-excursion/pedra-lume-salt-fields-krisztian-tabori.jpg",
@@ -481,7 +486,7 @@ export const photoLibrary = {
     "/images/editorial/plan-first-ghana-trip/kakum-canopy-walkway-2022.jpg": {"slug":"kakum-canopy-walkway-2022","local_path":"/images/editorial/plan-first-ghana-trip/kakum-canopy-walkway-2022.jpg","source_page":"https://commons.wikimedia.org/wiki/File:Canopy_walkway_in_Kakum_National_Park_2.jpg","creator":"daSupremo","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","captured_at":"2022-11-23","sha256":"b8d959aff2d4c99d61676735d769593a389c4d5a13a2eec05e9e2184b3d87330","exact_subject":true,"subject":"Kakum National Park canopy walkway above the rainforest, Central Region, Ghana","alt":"The suspended canopy walkway at Kakum National Park crossing above the rainforest.","caption":"The canopy walkway at Kakum National Park (daSupremo, CC BY-SA 4.0 via Wikimedia Commons).","property":false,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","checked_at":"2026-11-13","exact_subject_evidence":"Commons file description identifies the canopy walkway in Kakum National Park; CC BY-SA 4.0 metadata and original file checked on 2026-11-13."},
     "/images/editorial/plan-first-ghana-trip/elmina-castle-2023.jpg": {"slug":"elmina-castle-2023","local_path":"/images/editorial/plan-first-ghana-trip/elmina-castle-2023.jpg","source_page":"https://commons.wikimedia.org/wiki/File:Castle,_Elmina_(P1100187).jpg","creator":"Matti Blume","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","captured_at":"2023-02-09","sha256":"aa9d7bab0288fd58ecc52de88d89cf5ebdd37df026992d691473af7636e0dcc3","exact_subject":true,"subject":"Elmina Castle (St George's Castle), Elmina, Central Region, Ghana","alt":"The whitewashed walls and bastions of Elmina Castle, Ghana.","caption":"The walls and bastions of Elmina Castle (Matti Blume, CC BY-SA 4.0 via Wikimedia Commons).","property":false,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","checked_at":"2026-11-13","exact_subject_evidence":"Commons file description identifies Elmina Castle, Ghana; CC BY-SA 4.0 metadata and original file checked on 2026-11-13."},
     "/images/editorial/plan-first-ghana-trip/kwame-nkrumah-memorial-park-2008.jpg": {"slug":"kwame-nkrumah-memorial-park-2008","local_path":"/images/editorial/plan-first-ghana-trip/kwame-nkrumah-memorial-park-2008.jpg","source_page":"https://commons.wikimedia.org/wiki/File:Kwame_Nkrumah_Memorial_Park.jpg","creator":"Erik B. Anderson","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","captured_at":"2008-10-10","sha256":"291ac1edc482dacc50fed7b115f7691217cec7c4c118ac911669881adacd49f0","exact_subject":true,"subject":"Kwame Nkrumah Memorial Park and mausoleum, Accra, Ghana","alt":"The fountains and mausoleum of the Kwame Nkrumah Memorial Park in Accra.","caption":"The Kwame Nkrumah Memorial Park fountains and mausoleum (Erik B. Anderson, CC BY-SA 4.0 via Wikimedia Commons).","property":false,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","checked_at":"2026-11-13","exact_subject_evidence":"Commons file description identifies Kwame Nkrumah Memorial Park, Accra; CC BY-SA 4.0 metadata and original file checked on 2026-11-13."},
-    "/images/editorial/plan-first-ghana-trip/jamestown-lighthouse-2017.jpg": {"slug":"jamestown-lighthouse-2017","local_path":"/images/editorial/plan-first-ghana-trip/jamestown-lighthouse-2017.jpg","source_page":"https://commons.wikimedia.org/wiki/File:Jamestown_Lighthouse_20170122.jpg","creator":"Gereon K.","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","captured_at":"2017-01-22","sha256":"da1649b79fb43b6db74c9e93ae3e13b8dab7e1a4cf48cd8bcec91afc6212807c","exact_subject":true,"subject":"Jamestown Lighthouse, Accra old town, Ghana","alt":"The red-and-white Jamestown Lighthouse in Accra’s old fishing quarter.","caption":"The Jamestown Lighthouse in Accra's old quarter (Gereon K., CC BY-SA 4.0 via Wikimedia Commons).","property":false,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","checked_at":"2026-11-13","exact_subject_evidence":"Commons file description identifies Jamestown Lighthouse, Accra; CC BY-SA 4.0 metadata and original file checked on 2026-11-13."},
+    "/images/editorial/plan-first-ghana-trip/jamestown-lighthouse-2017.jpg": {"slug":"jamestown-lighthouse-2017","local_path":"/images/editorial/plan-first-ghana-trip/jamestown-lighthouse-2017.jpg","source_page":"https://commons.wikimedia.org/wiki/File:Jamestown_Lighthouse_20170122.jpg","creator":"Gereon K.","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","captured_at":"2017-01-22","sha256":"da1649b79fb43b6db74c9e93ae3e13b8dab7e1a4cf48cd8bcec91afc6212807c","exact_subject":true,"subject":"Jamestown Lighthouse, Accra old town, Ghana","alt":"The red-and-white Jamestown Lighthouse in Accraâ€™s old fishing quarter.","caption":"The Jamestown Lighthouse in Accra's old quarter (Gereon K., CC BY-SA 4.0 via Wikimedia Commons).","property":false,"kind":"photograph","requires_attribution":true,"changes":"Original Commons JPEG; no edits.","checked_at":"2026-11-13","exact_subject_evidence":"Commons file description identifies Jamestown Lighthouse, Accra; CC BY-SA 4.0 metadata and original file checked on 2026-11-13."},
     "/images/editorial/lalibela-local-destination/lalibela-highlands-illustration.png": {
       "kind": "generated", "slug": "lalibela-highlands-illustration",
       "local_path": "/images/editorial/lalibela-local-destination/lalibela-highlands-illustration.png",
@@ -533,8 +538,8 @@ export const photoLibrary = {
       "source_page": "https://commons.wikimedia.org/wiki/File:Cabo_2010_Monte_Cara.jpg",
       "creator": "ElsondeMadrid", "license": "Public domain", "license_url": "https://commons.wikimedia.org/wiki/File:Cabo_2010_Monte_Cara.jpg",
       "captured_at": "2010-08-18", "sha256": "3268b54e0bbb8ea0f90662c5c4ea1214a872f19b837678394caf00d2bfa0c5cd",
-      "exact_subject": true, "subject": "Mindelo, Porto Grande Bay and Monte Cara, São Vicente, Cabo Verde",
-      "alt": "Mindelo rooftops overlooking Porto Grande Bay and Monte Cara on São Vicente, Cabo Verde.",
+      "exact_subject": true, "subject": "Mindelo, Porto Grande Bay and Monte Cara, SÃ£o Vicente, Cabo Verde",
+      "alt": "Mindelo rooftops overlooking Porto Grande Bay and Monte Cara on SÃ£o Vicente, Cabo Verde.",
       "caption": "Mindelo and Porto Grande Bay (ElsondeMadrid, public domain via Wikimedia Commons).",
       "property": false, "kind": "photograph", "requires_attribution": false,
       "changes": "Original Commons JPEG; no edits.", "checked_at": "2026-11-13",
@@ -575,10 +580,10 @@ export const photoLibrary = {
     "/images/editorial/sal-destination/pedra-lume-harbour-2007.jpg": {
       "slug": "pedra-lume-harbour-2007", "local_path": "/images/editorial/sal-destination/pedra-lume-harbour-2007.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Pedra_Lume_Cabo_Verde.jpg", "source_revision": "Commons file page checked 2026-11-13",
-      "creator": "Ingo Wölbern", "license": "Public domain", "license_url": "https://commons.wikimedia.org/wiki/File:Pedra_Lume_Cabo_Verde.jpg",
+      "creator": "Ingo WÃ¶lbern", "license": "Public domain", "license_url": "https://commons.wikimedia.org/wiki/File:Pedra_Lume_Cabo_Verde.jpg",
       "source_published_at": "2007-10-21", "captured_at": "2007-10-05", "sha256": "a97ba2d198dd2a026c31783e3a4d2361e77acde6da812272c2d4029e88cf868c",
       "exact_subject": true, "subject": "Pedra de Lume harbour, Sal", "alt": "Pedra de Lume harbour and former salt conveyor on Sal island.",
-      "caption": "Pedra de Lume harbour (public domain, Ingo Wölbern via Wikimedia Commons).", "property": false, "kind": "photograph", "requires_attribution": false,
+      "caption": "Pedra de Lume harbour (public domain, Ingo WÃ¶lbern via Wikimedia Commons).", "property": false, "kind": "photograph", "requires_attribution": false,
       "changes": "Original Commons JPEG; no edits.", "checked_at": "2026-11-13", "exact_subject_evidence": "Commons file description identifies Pedra de Lume harbour on Sal.",
       "reuse_note": "Creator released the file to the public domain."
     },
@@ -618,7 +623,7 @@ export const photoLibrary = {
       "sha256": "4dcfa2b6a7369d7a8c84141a20ba52dbb1d2a60803f0ef398ce11e0e6374c88a",
       "exact_subject": true,
       "subject": "River Number Two Beach",
-      "alt": "River Number Two Beach on Sierra Leone’s Freetown Peninsula.",
+      "alt": "River Number Two Beach on Sierra Leoneâ€™s Freetown Peninsula.",
       "caption": "River Number Two Beach (Attribution, Christian Trede via Wikimedia Commons).",
       "property": false,
       "kind": "photograph",
@@ -679,7 +684,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/kasane-local-destination/kasane-river-2014.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Kasane_-_Botswana_-_panoramio.jpg",
       "source_revision": "Wikimedia Commons file page checked 2026-11-12",
-      "creator": "Pavel Špindler",
+      "creator": "Pavel Å pindler",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "source_published_at": null,
@@ -687,8 +692,8 @@ export const photoLibrary = {
       "sha256": "54a9cac69f9c1c2db06be95f7b29f68acab40da5c6c7cca845eaced6bac81ac7",
       "exact_subject": true,
       "subject": "Chobe River at Kasane",
-      "alt": "The Chobe River at Kasane on the Botswana–Namibia border.",
-      "caption": "Chobe River at Kasane (CC BY 3.0, Pavel Špindler via Wikimedia Commons).",
+      "alt": "The Chobe River at Kasane on the Botswanaâ€“Namibia border.",
+      "caption": "Chobe River at Kasane (CC BY 3.0, Pavel Å pindler via Wikimedia Commons).",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -711,7 +716,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "The curved granite outer wall of the Great Enclosure at Great Zimbabwe",
       "alt": "The curved granite outer wall of the Great Enclosure rising above grass and trees at Great Zimbabwe.",
-      "caption": "The Great Enclosure outer wall, September 2015 (CC BY 3.0, Fanny Schertzer via Wikimedia Commons). UNESCO records the enclosure as the largest ancient structure south of the Sahara — the wall reads as architecture, not just archaeology.",
+      "caption": "The Great Enclosure outer wall, September 2015 (CC BY 3.0, Fanny Schertzer via Wikimedia Commons). UNESCO records the enclosure as the largest ancient structure south of the Sahara â€” the wall reads as architecture, not just archaeology.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -724,7 +729,7 @@ export const photoLibrary = {
       "slug": "sacred-enclosure-2015-schertzer-fanny",
       "local_path": "/images/editorial/plan-great-zimbabwe-monument-days-from-masvingo/sacred-enclosure-2015-schertzer.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Sacred_enclosure_%E2%80%93_Great_Zimbabwe.jpg",
-      "source_revision": "Wikimedia Commons file File:Sacred enclosure – Great Zimbabwe.jpg, checked 2026-11-11",
+      "source_revision": "Wikimedia Commons file File:Sacred enclosure â€“ Great Zimbabwe.jpg, checked 2026-11-11",
       "creator": "Fanny Schertzer",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
@@ -734,13 +739,13 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Enclosure walls on the sacred hill section at Great Zimbabwe",
       "alt": "Enclosure walls on the sacred hill section at Great Zimbabwe.",
-      "caption": "The sacred enclosure, September 2015 (CC BY 3.0, Fanny Schertzer via Wikimedia Commons). Parts of the hill remain an active sacred site for local communities — walk where staff direct.",
+      "caption": "The sacred enclosure, September 2015 (CC BY 3.0, Fanny Schertzer via Wikimedia Commons). Parts of the hill remain an active sacred site for local communities â€” walk where staff direct.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "changes": "Downloaded from the Wikimedia Commons 1920px rendition; no other edits.",
       "checked_at": "2026-11-11",
-      "exact_subject_evidence": "Commons file File:Sacred enclosure – Great Zimbabwe.jpg; DateTimeOriginal 2015-09-07 10:01:27; CC BY 3.0.",
+      "exact_subject_evidence": "Commons file File:Sacred enclosure â€“ Great Zimbabwe.jpg; DateTimeOriginal 2015-09-07 10:01:27; CC BY 3.0.",
       "reuse_note": "Attribution required: credit Fanny Schertzer, CC BY 3.0, source file page; share-alike terms continue to apply where applicable. Attribution appears on-page in the figure caption. No business named in this story."
   },
     "/images/editorial/plan-great-zimbabwe-monument-days-from-masvingo/site-aerial-looking-west-2015-bell.jpg": {
@@ -757,7 +762,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Aerial view across the Great Zimbabwe ruins looking west",
       "alt": "Aerial view across the Great Zimbabwe ruins looking west, with the enclosures and hill in their landscape.",
-      "caption": "Looking west over the Great Zimbabwe site from the air, July 2015 (CC BY-SA 4.0, Janice Bell via Wikimedia Commons). UNESCO records a 722-hectare property — the aerial view shows why the walk between complexes is part of the visit.",
+      "caption": "Looking west over the Great Zimbabwe site from the air, July 2015 (CC BY-SA 4.0, Janice Bell via Wikimedia Commons). UNESCO records a 722-hectare property â€” the aerial view shows why the walk between complexes is part of the visit.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -803,7 +808,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Masvingo city centre street scene",
       "alt": "Masvingo city centre street scene with traffic and low-rise buildings.",
-      "caption": "Masvingo city centre, August 2020 (CC BY-SA 4.0, Realtino via Wikimedia Commons). The provincial capital is the practical base and cash-stop for the monument day — the travel guide notes ATMs are in town, 25 km from the ruins.",
+      "caption": "Masvingo city centre, August 2020 (CC BY-SA 4.0, Realtino via Wikimedia Commons). The provincial capital is the practical base and cash-stop for the monument day â€” the travel guide notes ATMs are in town, 25 km from the ruins.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -826,7 +831,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Lake Kyle (Lake Mutirikwi) open water and shoreline hills",
       "alt": "Lake Kyle (Lake Mutirikwi) with open water and distant shoreline hills.",
-      "caption": "Lake Kyle — Lake Mutirikwi — July 2011 (CC BY-SA 4.0, MaiTynoe via Wikimedia Commons). The lake and the ruins sit inside one planning day: the recreational park runs east of Masvingo with the monument to its south.",
+      "caption": "Lake Kyle â€” Lake Mutirikwi â€” July 2011 (CC BY-SA 4.0, MaiTynoe via Wikimedia Commons). The lake and the ruins sit inside one planning day: the recreational park runs east of Masvingo with the monument to its south.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -840,7 +845,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/marrakech-riad-or-gueliz/gueliz-avenue-2006.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Gueliz_Marrakech_(2845727772).jpg",
       "source_revision": "Wikimedia Commons file File:Gueliz_Marrakech_(2845727772).jpg, checked 2026-11-10",
-      "creator": "mwanasimba (La Réunion)",
+      "creator": "mwanasimba (La RÃ©union)",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "source_published_at": null,
@@ -872,7 +877,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "The Koutoubia minaret seen over Marrakech medina rooftops",
       "alt": "The Koutoubia minaret rises over orange medina rooftops with palms and satellite dishes.",
-      "caption": "The Koutoubia minaret over medina rooftops, 13 February 2016 (CC BY-SA 4.0, Schorle via Wikimedia Commons). The rooftop horizon a riad guest wakes to — and the skyline a Gueliz guest admires from beyond the walls.",
+      "caption": "The Koutoubia minaret over medina rooftops, 13 February 2016 (CC BY-SA 4.0, Schorle via Wikimedia Commons). The rooftop horizon a riad guest wakes to â€” and the skyline a Gueliz guest admires from beyond the walls.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -895,7 +900,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "The large courtyard of the Bahia Palace, Marrakech",
       "alt": "The large courtyard of the Bahia Palace: tiled floor, central fountain and painted blue-yellow arcades under palms.",
-      "caption": "The Bahia Palace large courtyard, 8 December 2016 (CC BY-SA 4.0, Val Traveler via Wikimedia Commons). Grand courtyard architecture is the medina's public version of the private riad patio — and a short walk from a medina base, half a taxi ride from Gueliz.",
+      "caption": "The Bahia Palace large courtyard, 8 December 2016 (CC BY-SA 4.0, Val Traveler via Wikimedia Commons). Grand courtyard architecture is the medina's public version of the private riad patio â€” and a short walk from a medina base, half a taxi ride from Gueliz.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -909,7 +914,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/marrakech-riad-or-gueliz/souk-haddadine-lanterns-2024.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Oriental_hanging_lanterns._Souk_Haddadine,_Marrakech_Medina,_Morocco.jpg",
       "source_revision": "Wikimedia Commons file File:Oriental_hanging_lanterns._Souk_Haddadine,_Marrakech_Medina,_Morocco.jpg, checked 2026-11-10",
-      "creator": "Petar Milošević",
+      "creator": "Petar MiloÅ¡eviÄ‡",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_published_at": null,
@@ -918,14 +923,14 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Oriental hanging lanterns in the Souk Haddadine, Marrakech Medina",
       "alt": "Brass lanterns of many shapes hang together, lit, in the medina souk.",
-      "caption": "Hanging lanterns in the Haddadine souk, 23 March 2024 (CC BY-SA 4.0, Petar Milošević via Wikimedia Commons). Souk commerce sits directly beside medina homes — the vibrant medina is also a residential one, which is what the photography rule protects.",
+      "caption": "Hanging lanterns in the Haddadine souk, 23 March 2024 (CC BY-SA 4.0, Petar MiloÅ¡eviÄ‡ via Wikimedia Commons). Souk commerce sits directly beside medina homes â€” the vibrant medina is also a residential one, which is what the photography rule protects.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "changes": "Downloaded from the Wikimedia Commons thumb CDN at 1,920 pixels wide, aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-10",
       "exact_subject_evidence": "Commons description \"Oriental hanging lanterns. Souk Haddadine, Marrakech Medina, Morocco\"; DateTimeOriginal 2024-03-23; cc-by-sa-4.0.",
-      "reuse_note": "Attribution required: credit Petar Milošević, CC BY-SA 4.0, source file page; share-alike terms continue to apply. Attribution appears on-page in the figure caption."
+      "reuse_note": "Attribution required: credit Petar MiloÅ¡eviÄ‡, CC BY-SA 4.0, source file page; share-alike terms continue to apply. Attribution appears on-page in the figure caption."
     },
     "/images/editorial/marrakech-riad-or-gueliz/riad-courtyard-pool-2007.jpg": {
       "slug": "riad-courtyard-pool-2007-l-antoine",
@@ -941,7 +946,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "A Marrakech riad courtyard with garden and pool at night (medina riad typology illustration)",
       "alt": "A Marrakech riad courtyard at night: a lit plunge pool framed by palms, carved arches and stained-glass windows.",
-      "caption": "A riad courtyard with plunge pool at night, 2007 (CC BY-SA 3.0, L. Antoine via Wikimedia Commons). The patio is the riad's shared living space, the form the whole type is built around — and the thing most worth asking about before the booking.",
+      "caption": "A riad courtyard with plunge pool at night, 2007 (CC BY-SA 3.0, L. Antoine via Wikimedia Commons). The patio is the riad's shared living space, the form the whole type is built around â€” and the thing most worth asking about before the booking.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -955,7 +960,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/marrakech-riad-or-gueliz/jamaa-el-fna-dusk-2025.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg",
       "source_revision": "Wikimedia Commons file File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg, checked 2026-11-10",
-      "creator": "Jakub Hałun",
+      "creator": "Jakub HaÅ‚un",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "source_published_at": null,
@@ -963,15 +968,15 @@ export const photoLibrary = {
       "sha256": "9f9921f2de96bc2fb91e49a6d5a8efd378d3e132c82cf3adede6d5e81428c69a",
       "exact_subject": true,
       "subject": "Jemaa el-Fnaa square in Marrakesh in evening light",
-      "alt": "Jemaa el-Fna square glows in evening light with market stalls, crowds and rooftop café tiers.",
-      "caption": "Jemaa el-Fna in evening light, 24 January 2025 (CC BY 4.0, Jakub Hałun via Wikimedia Commons). UNESCO records the square's practices running all through the day and well into the night — an evening rhythm a Gueliz hotel turns into a plan, but a medina riad turns into a walk.",
+      "alt": "Jemaa el-Fna square glows in evening light with market stalls, crowds and rooftop cafÃ© tiers.",
+      "caption": "Jemaa el-Fna in evening light, 24 January 2025 (CC BY 4.0, Jakub HaÅ‚un via Wikimedia Commons). UNESCO records the square's practices running all through the day and well into the night â€” an evening rhythm a Gueliz hotel turns into a plan, but a medina riad turns into a walk.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "changes": "Downloaded from the Wikimedia Commons thumb CDN at 1,920 pixels wide, aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-10",
       "exact_subject_evidence": "Commons description \"Jemaa el-Fnaa square in Marrakesh, Morocco\"; DateTimeOriginal 2025-01-24; cc-by-4.0.",
-      "reuse_note": "Attribution required: credit Jakub Hałun, CC BY 4.0, source file page. Attribution appears on-page in the figure caption."
+      "reuse_note": "Attribution required: credit Jakub HaÅ‚un, CC BY 4.0, source file page. Attribution appears on-page in the figure caption."
     },
     "/images/editorial/tokeh-and-river-no2/tokeh-aerial-pier-radwan-skeiky.jpg": {
       "slug": "tokeh-aerial-pier-radwan-skeiky",
@@ -1187,7 +1192,7 @@ export const photoLibrary = {
       "sha256": "3a665777ba13f03b06a03066a8694c6166cccf0e55619f191459e5bdaad7276c",
       "exact_subject": true,
       "subject": "House A foundations in Carthage's Punic Magon Quarter",
-      "alt": "Low stone foundations from a Punic residential house in Carthage’s Magon Quarter.",
+      "alt": "Low stone foundations from a Punic residential house in Carthageâ€™s Magon Quarter.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -1230,14 +1235,14 @@ export const photoLibrary = {
       "captured_at": null,
       "sha256": "5c5f12b6d8d9a8363ed8adf6ee98ddfbe8a84df03cfa17295c76bd77a9db9443",
       "exact_subject": true,
-      "subject": "Aït Benhaddou ksar and hilltop fortification in Morocco",
-      "alt": "The mud-brick ksar and hilltop fortification at Aït Benhaddou.",
+      "subject": "AÃ¯t Benhaddou ksar and hilltop fortification in Morocco",
+      "alt": "The mud-brick ksar and hilltop fortification at AÃ¯t Benhaddou.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
       "changes": "Downloaded from the Unsplash CDN at 1,800 pixels wide, JPEG quality 85, with aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-06",
-      "exact_subject_evidence": "The Unsplash photo page identifies Aït Ben Haddou, Morocco, and its tags identify the kasbah. Visual inspection confirms the hilltop fortification and earthen settlement. The page records publication on 20 November 2022 and does not state a capture date.",
+      "exact_subject_evidence": "The Unsplash photo page identifies AÃ¯t Ben Haddou, Morocco, and its tags identify the kasbah. Visual inspection confirms the hilltop fortification and earthen settlement. The page records publication on 20 November 2022 and does not state a capture date.",
       "reuse_note": "The Unsplash License permits commercial reuse without public attribution. Creator and source version are retained internally. The image depicts the named heritage site and does not imply an included visit or tour."
     },
     "/images/editorial/morocco-country/essaouira-fishing-harbor-sheila-c.jpg": {
@@ -1537,9 +1542,9 @@ export const photoLibrary = {
       "source_published_at": "2021-04-16",
       "sha256": "ad15346bfccd4566db0fa38a7ac69d677f2bfa9df511027fe305d2a983f62df0",
       "exact_subject": true,
-      "subject": "Building at the harbor of Gorée Island, Dakar, Senegal",
-      "alt": "A red and white historic-looking building stands beside the stone harbor wall on Gorée Island.",
-      "caption": "A building at the harbor of Gorée Island; the source does not identify it as a particular hotel.",
+      "subject": "Building at the harbor of GorÃ©e Island, Dakar, Senegal",
+      "alt": "A red and white historic-looking building stands beside the stone harbor wall on GorÃ©e Island.",
+      "caption": "A building at the harbor of GorÃ©e Island; the source does not identify it as a particular hotel.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -1559,15 +1564,15 @@ export const photoLibrary = {
       "source_published_at": "2022-03-28",
       "sha256": "9f561697bc37f4b0b282418c39f8cdb830462bccf1bc246c07832fd7db02453d",
       "exact_subject": true,
-      "subject": "Fort of Gorée Island seen from the water, Dakar, Senegal",
-      "alt": "A small boat passes the sea-facing fort wall on Gorée Island.",
-      "caption": "Gorée Fort viewed from the water; the pictured boat is not identified as a passenger ferry or excursion.",
+      "subject": "Fort of GorÃ©e Island seen from the water, Dakar, Senegal",
+      "alt": "A small boat passes the sea-facing fort wall on GorÃ©e Island.",
+      "caption": "GorÃ©e Fort viewed from the water; the pictured boat is not identified as a passenger ferry or excursion.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
       "changes": "Downloaded at 1400 pixels wide as JPEG, quality 84; no crop or other edits.",
       "checked_at": "2026-11-06",
-      "exact_subject_evidence": "The photographer identifies the image as Le fort de l'île de Gorée in Dakar, Senegal. Visual review confirms a small boat and the fort wall beyond it.",
+      "exact_subject_evidence": "The photographer identifies the image as Le fort de l'Ã®le de GorÃ©e in Dakar, Senegal. Visual review confirms a small boat and the fort wall beyond it.",
       "reuse_note": "Unsplash License permits reuse without public attribution. The visible boat does not establish a current ferry schedule, operator or tour."
     },
     "/images/editorial/egypt-country/egyptian-museum-tahrir-dilip-poddar.jpg": {
@@ -1699,7 +1704,7 @@ export const photoLibrary = {
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-28",
-      "exact_subject_evidence": "The Pexels page identifies vast Erg Chebbi dunes in Merzouga, Drâa-Tafilalet, Morocco; it records capture on 11 March 2026 and publication on 5 May 2026. Visual review shows open sand dunes beneath a cloudy sky.",
+      "exact_subject_evidence": "The Pexels page identifies vast Erg Chebbi dunes in Merzouga, DrÃ¢a-Tafilalet, Morocco; it records capture on 11 March 2026 and publication on 5 May 2026. Visual review shows open sand dunes beneath a cloudy sky.",
       "reuse_note": "The Pexels License allows website use without public attribution. This image depicts Erg Chebbi in Merzouga and does not depict Erg Chigaga or a particular camp."
     },
     "/images/editorial/sahara-dunes-attraction/erg-chebbi-palm-yassine-oukhadjou.jpg": {
@@ -1720,7 +1725,7 @@ export const photoLibrary = {
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-28",
-      "exact_subject_evidence": "The Pexels page describes a solitary palm tree amid Erg Chebbi's dunes in Morocco and places the photograph in Drâa-Tafilalet. Visual review confirms the palm and surrounding sand dunes. The page date is 19 February 2026; no capture date was stated.",
+      "exact_subject_evidence": "The Pexels page describes a solitary palm tree amid Erg Chebbi's dunes in Morocco and places the photograph in DrÃ¢a-Tafilalet. Visual review confirms the palm and surrounding sand dunes. The page date is 19 February 2026; no capture date was stated.",
       "reuse_note": "The Pexels License allows website use without public attribution. The image shows a general Erg Chebbi dune landscape, not a named accommodation or camp."
     },
     "/images/editorial/sahara-dunes-attraction/erg-chebbi-hiker-henrik-le-botos.jpg": {
@@ -1742,7 +1747,7 @@ export const photoLibrary = {
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-28",
-      "exact_subject_evidence": "The Pexels page identifies a person hiking across Erg Chebbi in Merzouga, Drâa-Tafilalet, Morocco; it records capture on 11 October 2023 and publication on 30 November 2023. Visual review shows one person crossing the dunes.",
+      "exact_subject_evidence": "The Pexels page identifies a person hiking across Erg Chebbi in Merzouga, DrÃ¢a-Tafilalet, Morocco; it records capture on 11 October 2023 and publication on 30 November 2023. Visual review shows one person crossing the dunes.",
       "reuse_note": "The Pexels License allows website use without public attribution. The person is in the source photograph and is not represented as a customer, guide, or participant in a linked tour."
     },
     "/images/editorial/sahara-dunes-attraction/merzouga-camel-sunset-mehdi-el-marouazi.jpg": {
@@ -1764,7 +1769,7 @@ export const photoLibrary = {
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-28",
-      "exact_subject_evidence": "The Pexels page describes a camel and person silhouetted against Sahara dunes at sunset in Merzouga, Drâa-Tafilalet, Morocco; it records capture on 4 April 2024 and publication on 3 August 2024. Visual review shows the sunset dunes, person, and camel.",
+      "exact_subject_evidence": "The Pexels page describes a camel and person silhouetted against Sahara dunes at sunset in Merzouga, DrÃ¢a-Tafilalet, Morocco; it records capture on 4 April 2024 and publication on 3 August 2024. Visual review shows the sunset dunes, person, and camel.",
       "reuse_note": "The Pexels License allows website use without public attribution. The source subject is not represented as a particular tour, operator, or endorsement."
     },
     "/images/editorial/lalibela-attraction/st-george-church-aerial-ludo-van-den-nouweland.jpg": {
@@ -2708,13 +2713,13 @@ export const photoLibrary = {
       "slug": "ouidah-and-ganvie",
       "local_path": "/images/stock/destinations/ouidah-and-ganvie.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Benin_village_on_water_Ganvi%C3%A9.jpg",
-      "creator": "Dr. Ondřej Havelka",
+      "creator": "Dr. OndÅ™ej Havelka",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "sha256": "69a571d8e4fb7c016f0207a31268aeffa417807e3d92ca00670c0eebd1771a84",
       "exact_subject": true,
       "subject": "Ouidah And Ganvie",
-      "alt": "Benin village on water Ganvié",
+      "alt": "Benin village on water GanviÃ©",
       "property": false
     },
     "/images/stock/destinations/tokeh-and-river-no2.jpg": {
@@ -2986,7 +2991,7 @@ export const photoLibrary = {
     "/images/stock/starter/bwindi-impenetrable-national-park.jpg": {
       "subject": "Bwindi Impenetrable National Park",
       "alt": "Mountain gorilla in Bwindi Impenetrable National Park, Uganda",
-      "title": "Gorila de montaña (Gorilla beringei beringei), parque nacional de la Selva Impenetrable de Bwindi, Uganda, 2024-02-02, DD 80.jpg",
+      "title": "Gorila de montaÃ±a (Gorilla beringei beringei), parque nacional de la Selva Impenetrable de Bwindi, Uganda, 2024-02-02, DD 80.jpg",
       "creator": "Diego Delso",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -3116,8 +3121,8 @@ export const photoLibrary = {
     "/images/stock/starter/ouidah-and-ganvie.jpg": {
       "subject": "Ouidah And Ganvie",
       "alt": "Stilt houses and canoes in Ganvie on Lake Nokoue, Benin",
-      "title": "The village of Ganvié on Lake Nokoué.jpg",
-      "creator": "Dr. Ondřej Havelka (cestovatel)",
+      "title": "The village of GanviÃ© on Lake NokouÃ©.jpg",
+      "creator": "Dr. OndÅ™ej Havelka (cestovatel)",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_page": "https://commons.wikimedia.org/wiki/File:The_village_of_Ganvi%C3%A9_on_Lake_Nokou%C3%A9.jpg",
@@ -3260,7 +3265,7 @@ export const photoLibrary = {
       "description": ""
     },
     "/images/stock/starter/kruger-shalati.jpg": {
-      "subject": "Kruger Shalati — The Train on the Bridge",
+      "subject": "Kruger Shalati â€” The Train on the Bridge",
       "alt": "Kruger Shalati hotel train on the bridge at Skukuza, South Africa",
       "title": "Kruger National Park (ZA), Skukuza, Kruger Shalati -- 2024 -- 0478.jpg",
       "creator": "Dietmar Rabich",
@@ -3525,7 +3530,7 @@ export const photoLibrary = {
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Elmina_Castle_-_Elmina.jpg/1280px-Elmina_Castle_-_Elmina.jpg": {
       "title": "Elmina Castle - Elmina.jpg",
-      "description": "Elmina Castle (also known as St. George’s Castle, São Jorge da Mina) is a very significant historical site in Ghana",
+      "description": "Elmina Castle (also known as St. Georgeâ€™s Castle, SÃ£o Jorge da Mina) is a very significant historical site in Ghana",
       "creator": "Brans Wyte GH",
       "license": "CC0",
       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -3548,7 +3553,7 @@ export const photoLibrary = {
     },
     "https://upload.wikimedia.org/wikipedia/commons/6/64/Elmina_Castle.jpg": {
       "title": "Elmina Castle.jpg",
-      "description": "Detail of São Jorge da Mina ( Elmina Castle (en) or St. George's Castle) in Elmina (en) , Ghana.",
+      "description": "Detail of SÃ£o Jorge da Mina ( Elmina Castle (en) or St. George's Castle) in Elmina (en) , Ghana.",
       "creator": "aripeskoe2",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0",
@@ -3755,7 +3760,7 @@ export const photoLibrary = {
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Sunrisenyungwe.jpg/1280px-Sunrisenyungwe.jpg": {
       "title": "Sunrisenyungwe.jpg",
-      "description": "Early sunrise over Nyungwe during a hike ('When hiking in Nyungwe you have to get up very very early, and that's when the magic happens…')",
+      "description": "Early sunrise over Nyungwe during a hike ('When hiking in Nyungwe you have to get up very very early, and that's when the magic happensâ€¦')",
       "creator": "Jonkmania",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -4030,7 +4035,7 @@ export const photoLibrary = {
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply."
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_26.jpg/1280px-Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_26.jpg": {
-      "title": "Colobo rojo de Zanzíbar (Piliocolobus kirkii), parque nacional de la Bahía Jozani Chwaka, Zanzíbar, Tanzania, 2024-06-02, DD 26.jpg",
+      "title": "Colobo rojo de ZanzÃ­bar (Piliocolobus kirkii), parque nacional de la BahÃ­a Jozani Chwaka, ZanzÃ­bar, Tanzania, 2024-06-02, DD 26.jpg",
       "description": "Portrait of a Zanzibar red colobus ( Piliocolobus kirkii ), Jozani Chwaka Bay National Park , Zanzibar , Tanzania. This species of red colobus monkey is endemic to Unguja, the main island of the Zanzibar Archipelago, off the coast of Tanzania. It is now classified as an endangered species and in the mid-1990s was adopted as the flagship species for conservation in Zanzibar but the population is still decreasing.",
       "creator": "Diego Delso",
       "license": "CC BY-SA 4.0",
@@ -4053,7 +4058,7 @@ export const photoLibrary = {
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply."
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_19.jpg/1280px-Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_19.jpg": {
-      "title": "Colobo rojo de Zanzíbar (Piliocolobus kirkii), parque nacional de la Bahía Jozani Chwaka, Zanzíbar, Tanzania, 2024-06-02, DD 19.jpg",
+      "title": "Colobo rojo de ZanzÃ­bar (Piliocolobus kirkii), parque nacional de la BahÃ­a Jozani Chwaka, ZanzÃ­bar, Tanzania, 2024-06-02, DD 19.jpg",
       "description": "Zanzibar red colobus ( Piliocolobus kirkii ), Jozani Chwaka Bay National Park, Zanzibar, Tanzania",
       "creator": "Diego Delso",
       "license": "CC BY-SA 4.0",
@@ -4076,7 +4081,7 @@ export const photoLibrary = {
       "changes": "Resized by Wikimedia where necessary; may be cropped for display. Share-alike licences continue to apply."
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_07.jpg/1280px-Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_07.jpg": {
-      "title": "Colobo rojo de Zanzíbar (Piliocolobus kirkii), parque nacional de la Bahía Jozani Chwaka, Zanzíbar, Tanzania, 2024-06-02, DD 07.jpg",
+      "title": "Colobo rojo de ZanzÃ­bar (Piliocolobus kirkii), parque nacional de la BahÃ­a Jozani Chwaka, ZanzÃ­bar, Tanzania, 2024-06-02, DD 07.jpg",
       "description": "Zanzibar red colobus ( Piliocolobus kirkii ), Jozani Chwaka Bay National Park, Zanzibar, Tanzania",
       "creator": "Diego Delso",
       "license": "CC BY-SA 4.0",
@@ -4100,7 +4105,7 @@ export const photoLibrary = {
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Murchison_Falls%2C_Uganda_01.jpg/1280px-Murchison_Falls%2C_Uganda_01.jpg": {
       "title": "Murchison Falls, Uganda 01.jpg",
-      "description": "This image captures the raw power and natural beauty of Murchison Falls, one of Uganda’s most iconic natural landmarks. Here, the Nile River is funneled through a 7-meter-wide gorge before plunging 43 meters with thunderous force into the Devil’s Cauldron below. The surrounding landscape is lush and verdant, reflecting the rich biodiversity of Murchison Falls National Park. The falls are not only a geographical marvel but also a vital part of Uganda’s ecological and cultural heritage.",
+      "description": "This image captures the raw power and natural beauty of Murchison Falls, one of Ugandaâ€™s most iconic natural landmarks. Here, the Nile River is funneled through a 7-meter-wide gorge before plunging 43 meters with thunderous force into the Devilâ€™s Cauldron below. The surrounding landscape is lush and verdant, reflecting the rich biodiversity of Murchison Falls National Park. The falls are not only a geographical marvel but also a vital part of Ugandaâ€™s ecological and cultural heritage.",
       "creator": "NANTUMBWEJ",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -4131,12 +4136,12 @@ export const photoLibrary = {
       "width": 5184,
       "height": 3888,
       "date": "2019-03-09",
-      "alt": "African jacana at Shinde Lagoon in Botswana’s Okavango Delta.",
+      "alt": "African jacana at Shinde Lagoon in Botswanaâ€™s Okavango Delta.",
       "changes": "No edits; original Wikimedia Commons image.",
       "checked_at": "2026-12-23"
     },
     "https://upload.wikimedia.org/wikipedia/commons/c/cc/Benin_UNESCO_%C3%A0_la_Porte_du_non-retour_%C3%A0_Ouidah.jpg": {
-      "title": "Benin UNESCO à la Porte du non-retour à Ouidah.jpg",
+      "title": "Benin UNESCO Ã  la Porte du non-retour Ã  Ouidah.jpg",
       "creator": "Rachad sanoussi",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -4230,7 +4235,7 @@ export const photoLibrary = {
       "kind": "photograph",
       "property": false,
       "exact_subject": true,
-      "changes": "Original 2,304 × 1,728 pixel file used without edits."
+      "changes": "Original 2,304 Ã— 1,728 pixel file used without edits."
     },
     "https://upload.wikimedia.org/wikipedia/commons/5/5a/Murchison_falls_national_park.jpg": {
       "title": "Murchison falls national park.jpg",
@@ -4479,7 +4484,7 @@ export const photoLibrary = {
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg/1280px-Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg": {
       "title": "Serengeti National Park 20 - Zebra - Equus quagga.jpg",
-      "description": "Serengeti National Park, Tanzania - The image was taken during 5 weeks of traveling on an overlander camping tour through east and south Africa in 2015. - Die Aufnahme entstand bei einer 5-wöchigen Campingtour durch das südliche und östliche Afrika im Jahr 2015.",
+      "description": "Serengeti National Park, Tanzania - The image was taken during 5 weeks of traveling on an overlander camping tour through east and south Africa in 2015. - Die Aufnahme entstand bei einer 5-wÃ¶chigen Campingtour durch das sÃ¼dliche und Ã¶stliche Afrika im Jahr 2015.",
       "creator": "Thomas Fuhrmann",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -4868,7 +4873,7 @@ export const photoLibrary = {
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bwindi_impenetrable_Forest.jpg/1280px-Bwindi_impenetrable_Forest.jpg": {
       "title": "Bwindi impenetrable Forest.jpg",
-      "description": "​布温迪不可穿越森林",
+      "description": "â€‹å¸ƒæ¸©è¿ªä¸å¯ç©¿è¶Šæ£®æž—",
       "creator": "Bold12345 terent",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -4927,7 +4932,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "Mount Nelson, A Belmond Hotel — property photograph 1",
+      "alt": "Mount Nelson, A Belmond Hotel â€” property photograph 1",
       "subject": "Mount Nelson, A Belmond Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -4950,7 +4955,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "Mount Nelson, A Belmond Hotel — property photograph 2",
+      "alt": "Mount Nelson, A Belmond Hotel â€” property photograph 2",
       "subject": "Mount Nelson, A Belmond Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -4973,7 +4978,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "Mount Nelson, A Belmond Hotel — property photograph 3",
+      "alt": "Mount Nelson, A Belmond Hotel â€” property photograph 3",
       "subject": "Mount Nelson, A Belmond Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -4996,7 +5001,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "Mount Nelson, A Belmond Hotel — property photograph 4",
+      "alt": "Mount Nelson, A Belmond Hotel â€” property photograph 4",
       "subject": "Mount Nelson, A Belmond Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5019,7 +5024,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "Mount Nelson, A Belmond Hotel — property photograph 5",
+      "alt": "Mount Nelson, A Belmond Hotel â€” property photograph 5",
       "subject": "Mount Nelson, A Belmond Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5042,7 +5047,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "Mount Nelson, A Belmond Hotel — property photograph 6",
+      "alt": "Mount Nelson, A Belmond Hotel â€” property photograph 6",
       "subject": "Mount Nelson, A Belmond Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5053,7 +5058,7 @@ export const photoLibrary = {
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Entrance_to_Mount_Nelson_Hotel%2C_Cape_Town.jpg/1280px-Entrance_to_Mount_Nelson_Hotel%2C_Cape_Town.jpg": {
       "title": "File:Entrance to Mount Nelson Hotel, Cape Town.jpg",
       "description": "Entrance to the Mount Nelson hotel, Cape Town, South Africa.",
-      "creator": "Pavel Špindler",
+      "creator": "Pavel Å pindler",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0/",
       "source_page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Mount_Nelson_Hotel,_Cape_Town.jpg",
@@ -5167,7 +5172,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "The Victoria Falls Hotel — property photograph 1",
+      "alt": "The Victoria Falls Hotel â€” property photograph 1",
       "subject": "The Victoria Falls Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5190,7 +5195,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "The Victoria Falls Hotel — property photograph 2",
+      "alt": "The Victoria Falls Hotel â€” property photograph 2",
       "subject": "The Victoria Falls Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5213,7 +5218,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "The Victoria Falls Hotel — property photograph 3",
+      "alt": "The Victoria Falls Hotel â€” property photograph 3",
       "subject": "The Victoria Falls Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5236,7 +5241,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "The Victoria Falls Hotel — property photograph 4",
+      "alt": "The Victoria Falls Hotel â€” property photograph 4",
       "subject": "The Victoria Falls Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5259,7 +5264,7 @@ export const photoLibrary = {
       "restrictions": "",
       "property": true,
       "exact_subject_evidence": "Commons file description, title and hotel category identify this property or view from its grounds. Historical photograph; no claim of current room configuration.",
-      "alt": "The Victoria Falls Hotel — property photograph 5",
+      "alt": "The Victoria Falls Hotel â€” property photograph 5",
       "subject": "The Victoria Falls Hotel",
       "kind": "photograph",
       "exact_subject": true,
@@ -5355,7 +5360,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-12-20T20:51:17.277318Z",
       "property": true,
-      "exact_subject_evidence": "Aida Suite Terrace - Emerson Spice Hotel, Stone Town, Zanz… | Flickr; Flickr shows CC BY-SA 2.0.",
+      "exact_subject_evidence": "Aida Suite Terrace - Emerson Spice Hotel, Stone Town, Zanzâ€¦ | Flickr; Flickr shows CC BY-SA 2.0.",
       "source_title": "Aida Suite Terrace - Emerson Spice Hotel, Stone Town, Zanzibar",
       "dimensions": {
         "width": 1024,
@@ -5377,7 +5382,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2020-04-06T21:29:21.805080Z",
       "property": true,
-      "exact_subject_evidence": "Aida Suite Bathroom - Emerson Spice Hotel, Stone Town, Zan… | Flickr; Flickr shows CC BY-SA 2.0.",
+      "exact_subject_evidence": "Aida Suite Bathroom - Emerson Spice Hotel, Stone Town, Zanâ€¦ | Flickr; Flickr shows CC BY-SA 2.0.",
       "source_title": "Aida Suite Bathroom - Emerson Spice Hotel, Stone Town, Zanzibar",
       "dimensions": {
         "width": 683,
@@ -5399,7 +5404,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2020-04-06T21:29:21.805080Z",
       "property": true,
-      "exact_subject_evidence": "Aida Suite Upstairs - Emerson Spice Hotel, Stone Town, Zan… | Flickr; Flickr shows CC BY-SA 2.0.",
+      "exact_subject_evidence": "Aida Suite Upstairs - Emerson Spice Hotel, Stone Town, Zanâ€¦ | Flickr; Flickr shows CC BY-SA 2.0.",
       "source_title": "Aida Suite Upstairs - Emerson Spice Hotel, Stone Town, Zanzibar",
       "dimensions": {
         "width": 1024,
@@ -5421,7 +5426,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2020-04-06T21:29:21.805080Z",
       "property": true,
-      "exact_subject_evidence": "Aida Suite Bedroom - Emerson Spice Hotel, Stone Town, Zanz… | Flickr; Flickr shows CC BY-SA 2.0.",
+      "exact_subject_evidence": "Aida Suite Bedroom - Emerson Spice Hotel, Stone Town, Zanzâ€¦ | Flickr; Flickr shows CC BY-SA 2.0.",
       "source_title": "Aida Suite Bedroom - Emerson Spice Hotel, Stone Town, Zanzibar",
       "dimensions": {
         "width": 1024,
@@ -5443,7 +5448,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-12-20T20:51:17.277318Z",
       "property": true,
-      "exact_subject_evidence": "Aida Suite Bedroom - Emerson Spice Hotel, Stone Town, Zanz… | Flickr; Flickr shows CC BY-SA 2.0.",
+      "exact_subject_evidence": "Aida Suite Bedroom - Emerson Spice Hotel, Stone Town, Zanzâ€¦ | Flickr; Flickr shows CC BY-SA 2.0.",
       "source_title": "Aida Suite Bedroom - Emerson Spice Hotel, Stone Town, Zanzibar",
       "dimensions": {
         "width": 1024,
@@ -5567,7 +5572,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-12-10T16:06:38.566303Z",
       "property": true,
-      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beauté, éloigné… | Flickr; Flickr shows CC0 (Public Domain Dedication).",
+      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beautÃ©, Ã©loignÃ©â€¦ | Flickr; Flickr shows CC0 (Public Domain Dedication).",
       "source_title": "Desert Quiver Camp",
       "dimensions": {
         "width": 1024,
@@ -5589,7 +5594,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-11-09T10:31:06.910129Z",
       "property": true,
-      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beauté, éloigné… | Flickr; Flickr shows CC0 (Public Domain Dedication).",
+      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beautÃ©, Ã©loignÃ©â€¦ | Flickr; Flickr shows CC0 (Public Domain Dedication).",
       "source_title": "Desert Quiver Camp",
       "dimensions": {
         "width": 1024,
@@ -5611,7 +5616,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-11-09T10:31:06.910129Z",
       "property": true,
-      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beauté, éloigné… | Flickr; Flickr shows CC0 (Public Domain Dedication).",
+      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beautÃ©, Ã©loignÃ©â€¦ | Flickr; Flickr shows CC0 (Public Domain Dedication).",
       "source_title": "Desert Quiver Camp",
       "dimensions": {
         "width": 1024,
@@ -5633,7 +5638,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-12-18T00:05:24.829892Z",
       "property": true,
-      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beauté, éloigné… | Flickr; Flickr shows CC0 (Public Domain Dedication).",
+      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beautÃ©, Ã©loignÃ©â€¦ | Flickr; Flickr shows CC0 (Public Domain Dedication).",
       "source_title": "Desert Quiver Camp",
       "dimensions": {
         "width": 1024,
@@ -5655,7 +5660,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2018-11-09T10:31:06.910129Z",
       "property": true,
-      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beauté, éloigné… | Flickr; Flickr shows CC0 (Public Domain Dedication).",
+      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beautÃ©, Ã©loignÃ©â€¦ | Flickr; Flickr shows CC0 (Public Domain Dedication).",
       "source_title": "Desert Quiver Camp",
       "dimensions": {
         "width": 1024,
@@ -5677,7 +5682,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2020-03-18T05:39:42.561619Z",
       "property": true,
-      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beauté, éloigné… | Flickr; Flickr shows CC0 (Public Domain Dedication).",
+      "exact_subject_evidence": "Desert Quiver Camp | Un endroit d'une grande beautÃ©, Ã©loignÃ©â€¦ | Flickr; Flickr shows CC0 (Public Domain Dedication).",
       "source_title": "Desert Quiver Camp",
       "dimensions": {
         "width": 1024,
@@ -5699,7 +5704,7 @@ export const photoLibrary = {
       "date": null,
       "indexed_on": "2020-04-13T03:48:20.931999Z",
       "property": true,
-      "exact_subject_evidence": "Flickr page title names Amboseli Serena Lodge; page description says “Entrance” and links the Serena Amboseli hotel site; Flickr tags include amboseliserenalodge and Kenya.",
+      "exact_subject_evidence": "Flickr page title names Amboseli Serena Lodge; page description says â€œEntranceâ€ and links the Serena Amboseli hotel site; Flickr tags include amboseliserenalodge and Kenya.",
       "source_title": "Amboseli Serena Lodge 1",
       "dimensions": {
         "width": 1024,
@@ -6084,10 +6089,10 @@ export const photoLibrary = {
       "sha256": "3a8f9b486075f1154cda08e88412a07b9174d09e83117b9250689d311a5de3a9",
       "exact_subject": true,
       "subject": "Victoria Falls",
-      "alt": "Devil’s Cataract at Victoria Falls with spray and a rainbow",
+      "alt": "Devilâ€™s Cataract at Victoria Falls with spray and a rainbow",
       "property": false,
       "checked_at": "2026-10-19",
-      "exact_subject_evidence": "Victoria Falls, Zimbabwe; Devil’s Cataract, western section; Commons page includes coordinates -17.923498,25.847241.",
+      "exact_subject_evidence": "Victoria Falls, Zimbabwe; Devilâ€™s Cataract, western section; Commons page includes coordinates -17.923498,25.847241.",
       "reuse_note": "Reuse allowed under the stated Creative Commons license; attribution and license link retained. No modifications."
     },
     "/images/editorial/victoria-falls/victoria-falls-rainforest.jpg": {
@@ -6138,7 +6143,7 @@ export const photoLibrary = {
       "alt": "Victoria Falls Bridge spanning the Zambezi River between Zambia and Zimbabwe",
       "property": false,
       "checked_at": "2026-10-19",
-      "exact_subject_evidence": "Creator describes Victoria Falls Bridge at the Zambia–Zimbabwe border over the Zambezi; file page provides original-work and license statement.",
+      "exact_subject_evidence": "Creator describes Victoria Falls Bridge at the Zambiaâ€“Zimbabwe border over the Zambezi; file page provides original-work and license statement.",
       "reuse_note": "Reuse allowed under the stated Creative Commons license; attribution and license link retained. No modifications."
     },
     "/images/editorial/victoria-falls/victoria-falls-viewpoint.jpg": {
@@ -6185,7 +6190,7 @@ export const photoLibrary = {
       "sha256": "100c23e1885d087b5345ac685b561a5e712db56dcd42dfc35e4244955e9dfdab",
       "exact_subject": true,
       "subject": "Street-food market and medina context for Marrakech, Morocco",
-      "alt": "Jemaa el-Fnaa food stalls at night seen from Café Argana in Marrakech.",
+      "alt": "Jemaa el-Fnaa food stalls at night seen from CafÃ© Argana in Marrakech.",
       "property": false,
       "kind": "photograph",
       "date": "2009-04-27",
@@ -6236,7 +6241,7 @@ export const photoLibrary = {
       "slug": "marrakech-medina-street-food-tour-spice-market-marrakech",
       "local_path": "/images/editorial/marrakech-food-walk/spice-market-marrakech.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Spice_market_in_Marrakech,_20250125_1101_7186.jpg",
-      "creator": "Jakub Hałun",
+      "creator": "Jakub HaÅ‚un",
       "license": "CC BY 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0",
       "sha256": "17e82678b3044e64c4f4cd4b0be44e5ea7e85fa79e695d0fccdb5bc8cbdfc428",
@@ -6399,8 +6404,8 @@ export const photoLibrary = {
       "sha256": "a008a3c874ede1bb23cc4cdd6e0dd1315c11bd7cee1473852dbcab2046ebd94a",
       "source_sha1": "c43246961c6d3f2272ed423168c6eb83841eaf88",
       "exact_subject": true,
-      "subject": "Camps Bay beach with Lion’s Head and Twelve Apostles",
-      "alt": "Camps Bay beach beneath Lion’s Head and the Twelve Apostles in a panorama",
+      "subject": "Camps Bay beach with Lionâ€™s Head and Twelve Apostles",
+      "alt": "Camps Bay beach beneath Lionâ€™s Head and the Twelve Apostles in a panorama",
       "property": false,
       "kind": "photograph",
       "date": "2026-03-02",
@@ -6419,8 +6424,8 @@ export const photoLibrary = {
       "sha256": "0ba558b8f6ca09a5230020be837f5a6489bd409980b823a485b3303e9f581db8",
       "source_sha1": "979ee4269c7f395ce880331a440c2519a2601ea9",
       "exact_subject": true,
-      "subject": "Elmina’s coastal town and harbor",
-      "alt": "Elmina’s coastal town and fishing harbor viewed from above.",
+      "subject": "Elminaâ€™s coastal town and harbor",
+      "alt": "Elminaâ€™s coastal town and fishing harbor viewed from above.",
       "property": false,
       "kind": "photograph",
       "date": "2019-11-06",
@@ -6439,7 +6444,7 @@ export const photoLibrary = {
       "sha256": "97d97d95a2e73309387c2116395f9d6b15f80a6db830998929f5300ed0d7ad64",
       "source_sha1": "3bc34fe5c2de02ad1462428109a25b0fc3142c5f",
       "exact_subject": true,
-      "subject": "A street in Elmina’s town center",
+      "subject": "A street in Elminaâ€™s town center",
       "alt": "Street-level buildings and everyday activity in Elmina.",
       "property": false,
       "kind": "photograph",
@@ -6500,7 +6505,7 @@ export const photoLibrary = {
       "source_sha1": "eb71f9a23940d126f2d8be64bc5d36b42c823a6b",
       "exact_subject": true,
       "subject": "Fishing boats at Elmina Port",
-      "alt": "Fishing boats moored at Elmina’s port.",
+      "alt": "Fishing boats moored at Elminaâ€™s port.",
       "property": false,
       "kind": "photograph",
       "date": "2013-02-16",
@@ -7038,7 +7043,7 @@ export const photoLibrary = {
       "sha256": "6b363f4361185c6527e022110231cffed421872dbab79603b33c368fb09b5f9",
       "exact_subject": true,
       "subject": "Entrance to Cape Coast Castle in Cape Coast, Ghana.",
-      "alt": "The white entrance façade of Cape Coast Castle in Cape Coast, Ghana.",
+      "alt": "The white entrance faÃ§ade of Cape Coast Castle in Cape Coast, Ghana.",
       "property": false,
       "kind": "photograph",
       "checked_at": "2026-10-22",
@@ -7166,7 +7171,7 @@ export const photoLibrary = {
       "sha256": "dcd7067f8f6a106a417a2889820699f16abecb730b5dfc919db3d58e2da13886",
       "exact_subject": true,
       "subject": "Kanyanchu Visitor Information Centre sign, Kibale National Park",
-      "alt": "Roadside sign directing visitors toward Kibale National Park’s Kanyanchu Visitor Information Centre, photographed September 2019.",
+      "alt": "Roadside sign directing visitors toward Kibale National Parkâ€™s Kanyanchu Visitor Information Centre, photographed September 2019.",
       "property": false,
       "kind": "photograph",
       "checked_at": "2026-10-22",
@@ -7316,7 +7321,7 @@ export const photoLibrary = {
       "sha256": "796118c127d3bc53440b0aee148a8c75aa63ea395e13fb85b074fd4ca960ebca",
       "exact_subject": true,
       "subject": "Knife Edge Bridge at Victoria Falls, Zambia",
-      "alt": "A visitor stands on Zambia’s Knife Edge Bridge beneath Victoria Falls spray.",
+      "alt": "A visitor stands on Zambiaâ€™s Knife Edge Bridge beneath Victoria Falls spray.",
       "caption": "Knife Edge Bridge in Zambia, photographed 30 January 2021. This dated image illustrates a viewpoint and does not confirm current access.",
       "property": false,
       "kind": "photograph",
@@ -7352,7 +7357,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/victoria-falls-first-visit/upper-zambezi-river-2021.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Zambezi_River_above_Victoria_Falls,_Zimbabwe.jpg",
       "source_title": "Zambezi River above Victoria Falls, Zimbabwe.jpg",
-      "creator": "Christoph Strässler",
+      "creator": "Christoph StrÃ¤ssler",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
       "date": "2021-10-01",
@@ -7386,7 +7391,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_at": "2026-10-22",
-      "exact_subject_evidence": "Commons file page identifies Darajani Market, Stone Town’s main market, and describes the fruit and vegetable market in front of the main building. The image was visually inspected.",
+      "exact_subject_evidence": "Commons file page identifies Darajani Market, Stone Townâ€™s main market, and describes the fruit and vegetable market in front of the main building. The image was visually inspected.",
       "reuse_note": "CC BY-SA 4.0 verified on the original Commons file page; retain attribution, link the licence and apply compatible share-alike terms to adaptations. Wikimedia 1920px thumbnail saved without further edits.",
       "restrictions": "CC BY-SA 4.0 attribution and share-alike apply. This is a market scene, not a promise that the selected guided tour visits this exact market.",
       "local_path": "/images/editorial/stone-town-walking-tour/darajani-market-produce-2021.jpg"
@@ -7424,13 +7429,13 @@ export const photoLibrary = {
       "capture_date": "2021-03-13",
       "sha256": "999d60a515b5361b5262e027a2225ce5d9d36441b8958654df46cf0d8a29ab9e",
       "exact_subject": true,
-      "subject": "Front entrance of Stone Town’s Old Fort on Mizingani Road.",
-      "alt": "Weathered entrance of the Old Fort on Stone Town’s seafront.",
-      "caption": "Old Fort entrance on Mizingani Road, photographed 13 March 2021. Illustrative landmark; this does not confirm the tour’s stops or current entry arrangements.",
+      "subject": "Front entrance of Stone Townâ€™s Old Fort on Mizingani Road.",
+      "alt": "Weathered entrance of the Old Fort on Stone Townâ€™s seafront.",
+      "caption": "Old Fort entrance on Mizingani Road, photographed 13 March 2021. Illustrative landmark; this does not confirm the tourâ€™s stops or current entry arrangements.",
       "property": false,
       "kind": "photograph",
       "checked_at": "2026-10-22",
-      "exact_subject_evidence": "Commons file description places the Old Fort on Stone Town’s seafront, on Mizingani Road adjacent to the House of Wonders; caption identifies its front entrance. The image was visually inspected.",
+      "exact_subject_evidence": "Commons file description places the Old Fort on Stone Townâ€™s seafront, on Mizingani Road adjacent to the House of Wonders; caption identifies its front entrance. The image was visually inspected.",
       "reuse_note": "CC BY-SA 4.0 verified on the original Commons file page; retain attribution, link the licence and apply compatible share-alike terms to adaptations. Wikimedia thumbnail saved without further edits.",
       "restrictions": "CC BY-SA 4.0 attribution and share-alike apply. Capture is dated; no current access, opening or tour-stop claim is made.",
       "local_path": "/images/editorial/stone-town-walking-tour/old-fort-entrance-2021.jpg"
@@ -7517,7 +7522,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page names the Toubacouta quay and gives camera coordinates 13.785983, -16.479456 in the village. The page credits the uploader’s own work and dates the photograph 26 July 2025. Visually inspected.",
+      "evidence": "Commons file page names the Toubacouta quay and gives camera coordinates 13.785983, -16.479456 in the village. The page credits the uploaderâ€™s own work and dates the photograph 26 July 2025. Visually inspected.",
       "restrictions": "CC BY-SA 4.0 attribution and share-alike apply. People are not identified or presented as travelers, customers, guides or operators; copyright license does not document separate model releases or service endorsement.",
       "sha256": "44c2edb95311f61d064b519694f48c9e514b9c867e545c012730d90f947297e2"
     },
@@ -7539,7 +7544,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page explicitly identifies Île de Niodior in Sine-Saloum and records January 2006; page grants the author’s public-domain dedication. Visually inspected.",
+      "evidence": "Commons file page explicitly identifies ÃŽle de Niodior in Sine-Saloum and records January 2006; page grants the authorâ€™s public-domain dedication. Visually inspected.",
       "restrictions": "Archival 2006 scene; no access, landing permission or current landscape conditions are implied.",
       "sha256": "e1cf972be37814bd7eb445e89388e369830bdf50ad2441165d6b02f8f8b055c3"
     },
@@ -7588,7 +7593,7 @@ export const photoLibrary = {
       "slug": "sine-saloum-delta-destination-saloum-pirogue-excursion-2023",
       "local_path": "/images/editorial/sine-saloum-destination/saloum-pirogue-excursion-2023.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Delta_du_Saloum_S%C3%A9n%C3%A9gal,_F%C3%A9vrier_2023_02.jpg",
-      "source_title": "Delta du Saloum Sénégal, Février 2023 02.jpg",
+      "source_title": "Delta du Saloum SÃ©nÃ©gal, FÃ©vrier 2023 02.jpg",
       "creator": "Ousmane Goudiaby 95",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -7600,7 +7605,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons page describes a pirogue ride in the Saloum Delta, dates the photographer’s own image 5 February 2023, and offers CC BY-SA 4.0. Visually inspected; people are seen aboard a long boat passing mangroves.",
+      "evidence": "Commons page describes a pirogue ride in the Saloum Delta, dates the photographerâ€™s own image 5 February 2023, and offers CC BY-SA 4.0. Visually inspected; people are seen aboard a long boat passing mangroves.",
       "restrictions": "CC BY-SA 4.0 attribution and share-alike apply. People are not identified or implied to be customers, guides or a recommended operator; no specific route, service or access is asserted.",
       "sha256": "8ded61ef47571b6aa234acd267d9fea708238fafa67c790174a6e4a65d17a3ac"
     },
@@ -7608,7 +7613,7 @@ export const photoLibrary = {
       "slug": "sine-saloum-delta-destination-saloum-island-pirogue-2023",
       "local_path": "/images/editorial/sine-saloum-destination/saloum-island-pirogue-2023.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Pirogue_%C3%AEle_du_Saloum_S%C3%A9n%C3%A9gal.jpg",
-      "source_title": "Pirogue île du Saloum Sénégal.jpg",
+      "source_title": "Pirogue Ã®le du Saloum SÃ©nÃ©gal.jpg",
       "creator": "Ourytima",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -7642,7 +7647,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page identifies the image as a Masai Mara National Park landscape and records Byrdyak’s own work, capture date and CC BY-SA 4.0 terms. Image visually inspected; 1920px Wikimedia thumbnail used.",
+      "evidence": "Commons file page identifies the image as a Masai Mara National Park landscape and records Byrdyakâ€™s own work, capture date and CC BY-SA 4.0 terms. Image visually inspected; 1920px Wikimedia thumbnail used.",
       "restrictions": "CC BY-SA 4.0 requires attribution and, for this image, share-alike terms apply as stated by Commons. Credit the photographer and link the licence; no endorsement or current wildlife sighting is implied.",
       "sha256": "d79831d8df2805db667c9d62e0a8ebfb3e367c27163b624ae0fea09b37afd688"
     },
@@ -7662,7 +7667,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page identifies the Maasai Mara subjects and records Renvoy’s own work, capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
+      "evidence": "Commons file page identifies the Maasai Mara subjects and records Renvoyâ€™s own work, capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
       "restrictions": "CC BY-SA 4.0 requires attribution and, for this image, share-alike terms apply as stated by Commons. Credit the photographer and link the licence; no endorsement or current wildlife sighting is implied.",
       "sha256": "e7f2d7fbae8c2c592f84a08360206f2465085238cb1d61def64820fd6086f359"
     },
@@ -7702,7 +7707,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page identifies elephants at Masai Mara National Park and records GioRan’s own work, capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
+      "evidence": "Commons file page identifies elephants at Masai Mara National Park and records GioRanâ€™s own work, capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
       "restrictions": "CC BY-SA 4.0 requires attribution and, for this image, share-alike terms apply as stated by Commons. Credit the photographer and link the licence; no endorsement or current wildlife sighting is implied.",
       "sha256": "9fae8d62b3e99a3c3cbd1c1c4ab7d380a7dcc93049013c65a1891b895eb2c976"
     },
@@ -7722,7 +7727,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page describes a lone zebra standing on grass in the Maasai Mara and credits Mun85’s own work with capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
+      "evidence": "Commons file page describes a lone zebra standing on grass in the Maasai Mara and credits Mun85â€™s own work with capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
       "restrictions": "CC BY-SA 4.0 requires attribution and, for this image, share-alike terms apply as stated by Commons. Credit the photographer and link the licence; no endorsement or current wildlife sighting is implied.",
       "sha256": "e952e30ce46ab49fd4dbd2e9a7d93678abfe23a87f72c6d3a5bf125afe3021d6"
     },
@@ -7742,7 +7747,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "checked_date": "2026-10-22",
-      "evidence": "Commons file page identifies four lions in Masai Mara National Park and records Byrdyak’s own work, capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
+      "evidence": "Commons file page identifies four lions in Masai Mara National Park and records Byrdyakâ€™s own work, capture date and CC BY-SA 4.0 terms. Visually inspected; 1920px Wikimedia thumbnail used.",
       "restrictions": "CC BY-SA 4.0 requires attribution and, for this image, share-alike terms apply as stated by Commons. Credit the photographer and link the licence; no endorsement or current wildlife sighting is implied.",
       "sha256": "6286eedc1e756574e39fad1b073e4dff53baafe9ed108f7bf546dd3bbacf1565"
     },
@@ -7946,13 +7951,13 @@ export const photoLibrary = {
       "sha256": "b99c5a4c8e4d40c25286bb947c68b70236e03185db39002f7432443e50387aa3",
       "exact_subject": true,
       "subject": "Deadvlei camel-thorn trees and surrounding dunes",
-      "alt": "Dark camel-thorn trees stand on Deadvlei’s pale clay pan beneath surrounding red dunes.",
+      "alt": "Dark camel-thorn trees stand on Deadvleiâ€™s pale clay pan beneath surrounding red dunes.",
       "property": false,
       "changes": "Wikimedia 1280-pixel thumbnail; no other edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2016-10-23",
       "exact_subject_evidence": "Commons file page and category identify dead trees in Deadvlei; capture date and creator are listed on file page.",
-      "reuse_note": "Attribute Pemba.mpimaji, link CC BY-SA 4.0, indicate resizing, and do not imply endorsement; share-alike applies to adaptations where required. Trees on Deadvlei’s clay pan, photographed in 2016; preserve the marked route and do not climb or touch the fragile remains."
+      "reuse_note": "Attribute Pemba.mpimaji, link CC BY-SA 4.0, indicate resizing, and do not imply endorsement; share-alike applies to adaptations where required. Trees on Deadvleiâ€™s clay pan, photographed in 2016; preserve the marked route and do not climb or touch the fragile remains."
     },
     "/images/editorial/plan-sossusvlei-sunrise-sesriem/sesriem-canyon-2012.jpg": {
       "slug": "plan-sossusvlei-sunrise-sesriem-sesriem-canyon-2012",
@@ -8003,7 +8008,7 @@ export const photoLibrary = {
       "sha256": "343beb1a449e2a21892f321c7829165be16f2d8ea633fd83568e9442ca2b131f",
       "exact_subject": true,
       "subject": "Castle of Good Hope bastion fort",
-      "alt": "The Castle of Good Hope’s stone bastions and moat reflect its 17th-century Cape Town setting.",
+      "alt": "The Castle of Good Hopeâ€™s stone bastions and moat reflect its 17th-century Cape Town setting.",
       "property": false,
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
@@ -8060,13 +8065,13 @@ export const photoLibrary = {
       "sha256": "13c6cd145e1ede82eda3b7d12508ee52efad6305f9768ddc8ca7cb35f7cde2f3",
       "exact_subject": true,
       "subject": "Wale Street in Bo-Kaap",
-      "alt": "A brightly painted building fronts Wale Street in Cape Town’s Bo-Kaap neighborhood.",
+      "alt": "A brightly painted building fronts Wale Street in Cape Townâ€™s Bo-Kaap neighborhood.",
       "property": false,
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2014-08-26",
       "exact_subject_evidence": "Commons category identifies Wale Street, Bo-Kaap; source page records the capture date.",
-      "reuse_note": "Attribute Kotivalo, link CC BY-SA 4.0, note resizing; no endorsement. Respect residents’ privacy; this archival scene is not permission to photograph people or homes."
+      "reuse_note": "Attribute Kotivalo, link CC BY-SA 4.0, note resizing; no endorsement. Respect residentsâ€™ privacy; this archival scene is not permission to photograph people or homes."
     },
     "/images/editorial/cape-town-attraction/kirstenbosch-fynbos-garden-2013.jpg": {
       "slug": "kirstenbosch-fynbos-garden-2013",
@@ -8097,13 +8102,13 @@ export const photoLibrary = {
       "date": "2026-01-19",
       "sha256": "6a523d71fa6630300ac097cde388c498d9cf3d84207a8894bb2b7f4a0f40fc40",
       "exact_subject": true,
-      "subject": "Lion’s Head above central Cape Town",
-      "alt": "Lion’s Head rises above central Cape Town neighborhoods in a broad daylight view.",
+      "subject": "Lionâ€™s Head above central Cape Town",
+      "alt": "Lionâ€™s Head rises above central Cape Town neighborhoods in a broad daylight view.",
       "property": false,
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2026-01-19",
-      "exact_subject_evidence": "Commons title identifies Lion’s Head from Cape Town CBD and records the 19 January 2026 capture date.",
+      "exact_subject_evidence": "Commons title identifies Lionâ€™s Head from Cape Town CBD and records the 19 January 2026 capture date.",
       "reuse_note": "Attribute Husskeyy, link CC BY-SA 4.0 and note resizing; no endorsement. Dated view is not a current visibility or weather report."
     },
     "/images/editorial/marriott-mena-house-cairo/lobby-reception.jpg": {
@@ -8122,7 +8127,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/staircase.jpg": {
@@ -8141,7 +8146,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/artwork-corridor.jpg": {
@@ -8160,7 +8165,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/lounge-seating.jpg": {
@@ -8179,7 +8184,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/courtyard-night.jpg": {
@@ -8198,7 +8203,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/entrance-hall-fountain.jpg": {
@@ -8217,7 +8222,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/meeting-room.jpg": {
@@ -8236,7 +8241,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/marriott-mena-house-cairo/columned-interior.jpg": {
@@ -8255,7 +8260,7 @@ export const photoLibrary = {
       "changes": "Wikimedia Commons 1280-pixel thumbnail; no further edits.",
       "checked_at": "2026-10-23",
       "captured_at": "2017-10-05",
-      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriott’s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
+      "exact_subject_evidence": "Commons page names the scene Mena House, places the camera at 29.984444, 31.133889 on the hotel premises, and categorizes the file under Mena House; the photo visibly depicts the hotel interior or exterior. Marriottâ€™s official property page confirms the present-day Mena House identity. The image documents a 2017 view.",
       "reuse_note": "Attribute Ovedc, link CC BY-SA 4.0, and note 1280-pixel resizing. Share-alike applies to this resized derivative; do not imply hotel endorsement. The 2017 photograph documents a historical view, not current room condition, service or facility availability."
     },
     "/images/editorial/kruger-national-park/barbet-at-letaba-2018.jpg": {
@@ -8423,7 +8428,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
-      "changes": "Downloaded from the Pexels CDN at 1800 × 1200; CDN scaling/cropping only, with no further changes.",
+      "changes": "Downloaded from the Pexels CDN at 1800 Ã— 1200; CDN scaling/cropping only, with no further changes.",
       "checked_at": "2026-10-24",
       "exact_subject_evidence": "Pexels source page locates the photo at Giza, Egypt and identifies the Great Sphinx with the pyramids; visual review confirms the view.",
       "reuse_note": "The Pexels source page marks this image free to use; the official Pexels License permits commercial use without attribution. Public credit is not required under the owner preference. Location illustration only; this does not depict or endorse a linked tour operator or its participants."
@@ -8446,7 +8451,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
-      "changes": "Downloaded from the Pexels CDN at 1800 × 1200; CDN scaling/cropping only, with no further changes.",
+      "changes": "Downloaded from the Pexels CDN at 1800 Ã— 1200; CDN scaling/cropping only, with no further changes.",
       "checked_at": "2026-10-24",
       "exact_subject_evidence": "Pexels source page names the Grand Egyptian Museum, identifies Giza, and records the photo date as 1 January 2025; visual review confirms the museum and obelisk.",
       "reuse_note": "The Pexels source page marks this image free to use; the official Pexels License permits commercial use without attribution. Public credit is not required under the owner preference. Location illustration only; this does not depict or endorse a linked tour operator or its participants."
@@ -8469,7 +8474,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
-      "changes": "Downloaded from the Pexels CDN at 1800 × 1200; CDN scaling/cropping only, with no further changes.",
+      "changes": "Downloaded from the Pexels CDN at 1800 Ã— 1200; CDN scaling/cropping only, with no further changes.",
       "checked_at": "2026-10-24",
       "exact_subject_evidence": "Pexels source page identifies the Grand Egyptian Museum, records a 4 May 2024 photo date and Cairo-area location; visual review confirms the facade.",
       "reuse_note": "The Pexels source page marks this image free to use; the official Pexels License permits commercial use without attribution. Public credit is not required under the owner preference. Location illustration only; this does not depict or endorse a linked tour operator or its participants."
@@ -8479,7 +8484,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/giza-pyramids-guided-tour/visitors-plateau.jpg",
       "source_page": "https://www.pexels.com/photo/tourists-exploring-the-giza-pyramids-in-egypt-33634566/",
       "source_revision": "Pexels photo 33634566",
-      "creator": "Mert Çelik",
+      "creator": "Mert Ã‡elik",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "sha256": "6c1ca601010aa0e4cc4e9935f88f42a0311aa499b6cd42130b356c20d3230bc9",
@@ -8489,7 +8494,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
-      "changes": "Downloaded from the Pexels CDN at 1800 × 1200; CDN scaling/cropping only, with no further changes.",
+      "changes": "Downloaded from the Pexels CDN at 1800 Ã— 1200; CDN scaling/cropping only, with no further changes.",
       "checked_at": "2026-10-24",
       "exact_subject_evidence": "Pexels source page identifies Giza, Egypt and describes tourists near the pyramids and Sphinx; visual review confirms site context. A capture date is not stated.",
       "reuse_note": "The Pexels source page marks this image free to use; the official Pexels License permits commercial use without attribution. Public credit is not required under the owner preference. Location illustration only; this does not depict or endorse a linked tour operator or its participants."
@@ -8510,7 +8515,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
-      "changes": "Downloaded from the Pexels CDN at 1800 × 1200; CDN scaling/cropping only, with no further changes.",
+      "changes": "Downloaded from the Pexels CDN at 1800 Ã— 1200; CDN scaling/cropping only, with no further changes.",
       "checked_at": "2026-10-24",
       "exact_subject_evidence": "Pexels source page identifies the Grand Egyptian Museum and Giza location; visual review confirms a pyramid seen through the museum window. A capture date is not stated.",
       "reuse_note": "The Pexels source page marks this image free to use; the official Pexels License permits commercial use without attribution. Public credit is not required under the owner preference. Location illustration only; this does not depict or endorse a linked tour operator or its participants."
@@ -8530,7 +8535,7 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
-      "changes": "Downloaded from the Pexels CDN at 1800 × 1200; CDN scaling/cropping only, with no further changes.",
+      "changes": "Downloaded from the Pexels CDN at 1800 Ã— 1200; CDN scaling/cropping only, with no further changes.",
       "checked_at": "2026-10-24",
       "exact_subject_evidence": "Pexels source page identifies the Great Sphinx, Giza, Egypt; visual review confirms the close side view. A capture date is not stated.",
       "reuse_note": "The Pexels source page marks this image free to use; the official Pexels License permits commercial use without attribution. Public credit is not required under the owner preference. Location illustration only; this does not depict or endorse a linked tour operator or its participants."
@@ -8618,7 +8623,7 @@ export const photoLibrary = {
       "sha256": "1626d885aff1ee13816e477a72782fd7fe9486772c60ed924dd2e46a32ab375f",
       "exact_subject": true,
       "subject": "Bronze statue of Kwame Nkrumah at the Accra memorial",
-      "alt": "Close view of Kwame Nkrumah’s bronze statue with one arm raised against the Accra memorial structure.",
+      "alt": "Close view of Kwame Nkrumahâ€™s bronze statue with one arm raised against the Accra memorial structure.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -8664,7 +8669,7 @@ export const photoLibrary = {
       "sha256": "c3869f727cc570f3332ff892557aea567113f92432176b7012458f9c1681ed94",
       "exact_subject": true,
       "subject": "Stone Town rooftops and coastline from above",
-      "alt": "Stone Town’s closely packed rooftops meet the Indian Ocean coastline in an aerial view.",
+      "alt": "Stone Townâ€™s closely packed rooftops meet the Indian Ocean coastline in an aerial view.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -8830,8 +8835,8 @@ export const photoLibrary = {
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-27",
-      "exact_subject_evidence": "Pexels photo page explicitly identifies Cape Coast Castle in Ghana and records capture at Cape Coast on 11 May 2025; visually inspected image shows cannons on the seaward fort wall. The view is descriptive and does not romanticize the site’s history.",
-      "reuse_note": "Pexels marks this image free to use; the Pexels License permits website reuse without public attribution. Internal creator and rights provenance is retained. This image illustrates a named location only and does not imply this guide’s tour operator, visitors or current operating conditions."
+      "exact_subject_evidence": "Pexels photo page explicitly identifies Cape Coast Castle in Ghana and records capture at Cape Coast on 11 May 2025; visually inspected image shows cannons on the seaward fort wall. The view is descriptive and does not romanticize the siteâ€™s history.",
+      "reuse_note": "Pexels marks this image free to use; the Pexels License permits website reuse without public attribution. Internal creator and rights provenance is retained. This image illustrates a named location only and does not imply this guideâ€™s tour operator, visitors or current operating conditions."
     },
     "/images/editorial/cape-coast-kakum-guided-visit/elmina-castle-archway-kevin-quarshie.jpg": {
       "slug": "elmina-castle-archway-kevin-quarshie",
@@ -8853,7 +8858,7 @@ export const photoLibrary = {
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-27",
       "exact_subject_evidence": "Pexels photo page identifies Elmina Castle and says the image looks through a castle archway toward the sea; it records capture at Elmina on 15 July 2018. Visual inspection confirms the identified archway.",
-      "reuse_note": "Pexels marks this image free to use; the Pexels License permits website reuse without public attribution. Internal creator and rights provenance is retained. This image illustrates a named location only and does not imply this guide’s tour operator, visitors or current operating conditions."
+      "reuse_note": "Pexels marks this image free to use; the Pexels License permits website reuse without public attribution. Internal creator and rights provenance is retained. This image illustrates a named location only and does not imply this guideâ€™s tour operator, visitors or current operating conditions."
     },
     "/images/editorial/cape-coast-kakum-guided-visit/elmina-fishing-harbor-niyi-david.jpg": {
       "slug": "elmina-fishing-harbor-niyi-david",
@@ -8868,14 +8873,14 @@ export const photoLibrary = {
       "sha256": "816996b9fb0dc181609041485ff1bcd4d783bfd1d1c385b6276f40df8fdd214b",
       "exact_subject": true,
       "subject": "Fishing harbor and coastal town of Elmina, Central Region, Ghana",
-      "alt": "Fishing boats fill Elmina’s harbor beside the coastal town.",
+      "alt": "Fishing boats fill Elminaâ€™s harbor beside the coastal town.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN at 1800 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-10-27",
       "exact_subject_evidence": "Pexels photo page identifies Elmina, Central Region, Ghana, describes its fishing port and town, and records capture on 3 April 2015 and publication on 8 August 2024. Visual inspection shows harbor boats and the surrounding town.",
-      "reuse_note": "Pexels marks this image free to use; the Pexels License permits website reuse without public attribution. Internal creator and rights provenance is retained. This image illustrates a named location only and does not imply this guide’s tour operator, visitors or current operating conditions."
+      "reuse_note": "Pexels marks this image free to use; the Pexels License permits website reuse without public attribution. Internal creator and rights provenance is retained. This image illustrates a named location only and does not imply this guideâ€™s tour operator, visitors or current operating conditions."
     },
     "/images/editorial/sal-island-attraction/santa-maria-beach-rob-mowe.jpg": {
       "slug": "santa-maria-beach-rob-mowe",
@@ -9000,7 +9005,7 @@ export const photoLibrary = {
       "sha256": "a40c2a61332264bca038008b86723a6af6223cc18859ab53fc156d9d3c138138",
       "exact_subject": true,
       "subject": "Textile and craft stalls in a souk in Marrakesh medina, Morocco",
-      "alt": "Textile and craft stalls line a busy souk lane in Marrakesh’s medina.",
+      "alt": "Textile and craft stalls line a busy souk lane in Marrakeshâ€™s medina.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -9022,7 +9027,7 @@ export const photoLibrary = {
       "sha256": "120ed7402ffa502ba0f6ff9dc39a856841f0285e4e87fc791cdb9f1e56da112b9",
       "exact_subject": true,
       "subject": "Narrow alley in the historic medina of Marrakesh, Morocco",
-      "alt": "A narrow alley runs between peach-colored buildings in Marrakesh’s medina.",
+      "alt": "A narrow alley runs between peach-colored buildings in Marrakeshâ€™s medina.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -9058,7 +9063,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/marrakech-and-atlas/marrakech-37818897.jpg",
       "source_page": "https://www.pexels.com/photo/majorelle-garden-oasis-with-cactus-and-palms-37818897/",
       "source_revision": "Pexels photo 37818897, checked 2026-10-27",
-      "creator": "Emre Koşak",
+      "creator": "Emre KoÅŸak",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "source_published_at": "2026-05-28",
@@ -9239,7 +9244,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/tunis-sidi-bou-said-attraction/carthage-mediterranean-ruins-halil-cihat-daricioglu.jpg",
       "source_page": "https://www.pexels.com/photo/carthage-ruins-overlooking-mediterranean-coastline-37257231/",
       "source_revision": "Pexels photo 37257231, checked 2026-10-27",
-      "creator": "Halil Cihat Darıcıoğlu",
+      "creator": "Halil Cihat DarÄ±cÄ±oÄŸlu",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "source_published_at": null,
@@ -9393,7 +9398,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/amboseli-game-drive-safari/amboseli-zebras-kilimanjaro-wladimir-kuhne.jpg",
       "source_page": "https://www.pexels.com/photo/group-of-zebras-grazing-grass-in-savanna-amboseli-national-park-in-kenya-19171291/",
       "source_revision": "Pexels photo 19171291, checked 2026-10-27",
-      "creator": "Wladimir Kühne",
+      "creator": "Wladimir KÃ¼hne",
       "license": "Pexels License",
       "license_url": "https://www.pexels.com/license/",
       "source_published_at": "2023-11-18",
@@ -9929,8 +9934,8 @@ export const photoLibrary = {
       "captured_at": "2026-07-30",
       "sha256": "f03afc8d80fdcd47e1e3938912407651fbb3739572d93ece6646f81fd204dc82",
       "exact_subject": true,
-      "subject": "An elevated view across Kampala’s central urban skyline",
-      "alt": "An elevated view across Kampala’s dense central buildings and skyline.",
+      "subject": "An elevated view across Kampalaâ€™s central urban skyline",
+      "alt": "An elevated view across Kampalaâ€™s dense central buildings and skyline.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
@@ -9959,7 +9964,7 @@ export const photoLibrary = {
       "requires_attribution": false,
       "changes": "Downloaded from the Pexels CDN and locally resized to 1,280 pixels wide with aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-10",
-      "exact_subject_evidence": "Visual inspection of the full-resolution photo confirms the oval sign reads HOTEL DAR SAID with Arabic lettering and DAR SAID SIDI BOU SAID/LA SANTÉ marks, matching the property identity recorded in the Dar Said arrival ledger (darsaid.com.tn, Sidi Bou Said, Tunis). Taken at the entrance bracket on the street wall.",
+      "exact_subject_evidence": "Visual inspection of the full-resolution photo confirms the oval sign reads HOTEL DAR SAID with Arabic lettering and DAR SAID SIDI BOU SAID/LA SANTÃ‰ marks, matching the property identity recorded in the Dar Said arrival ledger (darsaid.com.tn, Sidi Bou Said, Tunis). Taken at the entrance bracket on the street wall.",
       "reuse_note": "Pexels License permits website use without public attribution. Shows the entrance sign as photographed on an undated visit; not a promise of current facilities."
     },
     "/images/editorial/dar-said/dar-said-entrance-sign-bird.jpg": {
@@ -10224,15 +10229,15 @@ export const photoLibrary = {
       "captured_at": null,
       "sha256": "7217f30ff3f045e7a7217faa04fb2922d955c272c1a3d652d5b396f6a6a3b217",
       "exact_subject": true,
-      "subject": "Sunrise near Kibale National Park on the Fort Portal–Kamwenge road, Uganda",
-      "alt": "Sunrise over forested ridges near Kibale National Park, along the Fort Portal–Kamwenge road.",
-      "caption": "Sunrise near Kibale National Park on the Fort Portal–Kamwenge road (published 2022). This regional archival view is not a required trek departure time.",
+      "subject": "Sunrise near Kibale National Park on the Fort Portalâ€“Kamwenge road, Uganda",
+      "alt": "Sunrise over forested ridges near Kibale National Park, along the Fort Portalâ€“Kamwenge road.",
+      "caption": "Sunrise near Kibale National Park on the Fort Portalâ€“Kamwenge road (published 2022). This regional archival view is not a required trek departure time.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": false,
       "changes": "Downloaded as JPEG from the Unsplash CDN at 1,800 pixels wide and quality 85; aspect ratio preserved.",
       "checked_at": "2026-11-06",
-      "exact_subject_evidence": "The Unsplash photo page states: ‘Sunrise near Kibale national park in Uganda on the road from Fort Portal to Kamwenge very early in the morning around 7:30am.’ It names the location as Kibale National Park, Fortportal Kamwenge Rd, Fort Portal, Uganda. Visual review confirms sunrise over forested ridges and mist. The page gives publication date 2022-08-30 but no capture date.",
+      "exact_subject_evidence": "The Unsplash photo page states: â€˜Sunrise near Kibale national park in Uganda on the road from Fort Portal to Kamwenge very early in the morning around 7:30am.â€™ It names the location as Kibale National Park, Fortportal Kamwenge Rd, Fort Portal, Uganda. Visual review confirms sunrise over forested ridges and mist. The page gives publication date 2022-08-30 but no capture date.",
       "reuse_note": "The Unsplash License permits commercial and non-commercial reuse without public attribution. Creator and source version are retained internally. This archival regional view does not establish a trek departure time or current conditions."
     },
     "/images/editorial/fort-portal-local-destination/fort-portal-tea-field-michael-starkie.jpg": {
@@ -10406,7 +10411,7 @@ export const photoLibrary = {
       "requires_attribution": true,
       "changes": "Downloaded the 1,024-pixel Flickr large size; no other edits.",
       "checked_at": "2026-11-09",
-      "exact_subject_evidence": "The Flickr photo page states 'Taken at Governors Camp in the Masai Mara, Kenya', captured 2009-02-27 and uploaded 2009-04-27. Visual inspection confirms a young elephant using a rustic birdbath among dense camp vegetation — the wildlife-in-camp behaviour the camp itself describes (unfenced riverside camp visited by elephants). The same photographer's separate 'Little Governors' river-crossing photos were excluded.",
+      "exact_subject_evidence": "The Flickr photo page states 'Taken at Governors Camp in the Masai Mara, Kenya', captured 2009-02-27 and uploaded 2009-04-27. Visual inspection confirms a young elephant using a rustic birdbath among dense camp vegetation â€” the wildlife-in-camp behaviour the camp itself describes (unfenced riverside camp visited by elephants). The same photographer's separate 'Little Governors' river-crossing photos were excluded.",
       "reuse_note": "CC BY 2.0 permits commercial reuse with attribution, which the photo credit block renders. Illustrates wildlife passing through the camp ground as photographed in 2009; not a promise of sightings."
     },
     "/images/editorial/governors-camp/governors-fig-tree-marsh-sunrise-2009.jpg": {
@@ -10423,7 +10428,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Fig tree at the Musiara marsh beside Governors' Camp at sunrise (property setting)",
       "alt": "Fig tree silhouetted against an orange sunrise over the Musiara marsh near Governors' Camp.",
-      "caption": "Sunrise over the Musiara marsh beside Governors' Camp — property setting, not a photograph of the camp buildings. Mara 1, CC BY 2.0. Original image unchanged.",
+      "caption": "Sunrise over the Musiara marsh beside Governors' Camp â€” property setting, not a photograph of the camp buildings. Mara 1, CC BY 2.0. Original image unchanged.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -11147,8 +11152,8 @@ export const photoLibrary = {
       "changes": "Resized by Wikimedia where necessary; may be cropped for display."
     },
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Gro%C3%9F_Simbabwe%2C_H%C3%BCgelsiedlung.JPG/1280px-Gro%C3%9F_Simbabwe%2C_H%C3%BCgelsiedlung.JPG": {
-      "title": "Groß Simbabwe, Hügelsiedlung.JPG",
-      "description": "Hügelsiedlung",
+      "title": "GroÃŸ Simbabwe, HÃ¼gelsiedlung.JPG",
+      "description": "HÃ¼gelsiedlung",
       "creator": "Graph Geo",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -11231,14 +11236,14 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "A curving Kruger park road past a posted 50 speed-limit sign",
       "alt": "A tarred road curves past a round posted 50 speed-limit sign through dry golden grass in Kruger National Park.",
-      "caption": "Speed limits are posted along Kruger’s roads; this source photograph shows a signed winding section, not current conditions.",
+      "caption": "Speed limits are posted along Krugerâ€™s roads; this source photograph shows a signed winding section, not current conditions.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "attribution_notice": "Chris Eason (CC BY 2.0) via Wikimedia Commons; the page gallery credits the creator and licence.",
       "changes": "Downloaded from Wikimedia Commons and resized to a maximum width of 1,800 pixels with aspect ratio preserved, then re-encoded as JPEG quality 85; no other edits.",
       "checked_at": "2026-11-09",
-      "exact_subject_evidence": "Commons file categorised under Roads in Kruger National Park; visual inspection confirms a winding tarred road with a posted 50 sign — the figure shown is the sign in the photograph, not a claimed park-wide limit.",
+      "exact_subject_evidence": "Commons file categorised under Roads in Kruger National Park; visual inspection confirms a winding tarred road with a posted 50 sign â€” the figure shown is the sign in the photograph, not a claimed park-wide limit.",
       "reuse_note": "CC BY 2.0 permits reuse with attribution and the page gallery credits the creator and licence."
     },
     "/images/editorial/kruger-game-drive/kruger-skukuza-lunch-eason-2017.jpg": {
@@ -11785,7 +11790,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "The Thamalakane River through Maun, Botswana, on the southern edge of the Okavango Delta",
       "alt": "The Thamalakane River meanders through Maun beneath an open sky, with riverbank vegetation on the far side.",
-      "caption": "The Thamalakane River through Maun (Monamodi74, CC BY-SA 4.0 via Wikimedia Commons, March 2021) — Maun’s riverfront setting, not a particular camp or operator.",
+      "caption": "The Thamalakane River through Maun (Monamodi74, CC BY-SA 4.0 via Wikimedia Commons, March 2021) â€” Maunâ€™s riverfront setting, not a particular camp or operator.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -11809,7 +11814,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Aerial view of Maun, Botswana, and the Thamalakane River floodplain",
       "alt": "Maun town seen from the air, with scattered buildings, trees and open floodplain around it.",
-      "caption": "Aerial view of Maun, Botswana (jonrawlinson, CC BY 2.0 via Wikimedia Commons, December 2005) — archival town view, not current conditions.",
+      "caption": "Aerial view of Maun, Botswana (jonrawlinson, CC BY 2.0 via Wikimedia Commons, December 2005) â€” archival town view, not current conditions.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -11833,7 +11838,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Street scene in Maun, Botswana",
       "alt": "A sandy street in Maun town with low buildings and parked vehicles under a bright sky.",
-      "caption": "Maun street scene (Graf-flugplatz, CC BY-SA 3.0 via Wikimedia Commons, May 2002) — archival town view, not current conditions.",
+      "caption": "Maun street scene (Graf-flugplatz, CC BY-SA 3.0 via Wikimedia Commons, May 2002) â€” archival town view, not current conditions.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -11879,8 +11884,8 @@ export const photoLibrary = {
       "sha256": "37b6d00565bba5b2b2f39c38caf63b8d17f15e0ad53653d2bd33ae0ab83a52d1",
       "exact_subject": true,
       "subject": "Maun Airport terminal building, Botswana",
-      "alt": "Maun Airport terminal, Botswana’s gateway airport for flights into the Okavango Delta.",
-      "caption": "Maun Airport terminal (Passportguy, CC BY 2.0 via Wikimedia Commons, December 2009) — stored at the source’s largest listed size.",
+      "alt": "Maun Airport terminal, Botswanaâ€™s gateway airport for flights into the Okavango Delta.",
+      "caption": "Maun Airport terminal (Passportguy, CC BY 2.0 via Wikimedia Commons, December 2009) â€” stored at the sourceâ€™s largest listed size.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -12095,7 +12100,7 @@ export const photoLibrary = {
       "attribution_notice": "Frank Schulenburg (CC BY-SA 3.0) via Wikimedia Commons; the page gallery credits the creator and licence.",
       "changes": "Downloaded from the Wikimedia Commons 1920-pixel thumbnail; resized to max 1,800 px wide (JPEG q85); no other edits.",
       "checked_at": "2026-11-10",
-      "exact_subject_evidence": "Commons description: \"Late evening in Cairo: view of the Qasr al-Nil Bridge and the Cairo Tower at sunset\"; author Frank Schulenburg. Visually inspected 2026-11-10 after resize: bridge light trails, tower silhouette, pink dusk sky — matches.",
+      "exact_subject_evidence": "Commons description: \"Late evening in Cairo: view of the Qasr al-Nil Bridge and the Cairo Tower at sunset\"; author Frank Schulenburg. Visually inspected 2026-11-10 after resize: bridge light trails, tower silhouette, pink dusk sky â€” matches.",
       "caption": "Central Cairo at dusk: the Qasr al-Nil bridge and the Cairo Tower. Frank Schulenburg (CC BY-SA 3.0) via Wikimedia Commons"
     },
     "/images/editorial/cairo-local-destination/cairo-tower-daytime-lemay-2019.jpg": {
@@ -12125,7 +12130,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/cairo-local-destination/saladin-citadel-lascar-2012.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Cairo_Citadel_(14795773755).jpg",
       "source_revision": "Commons file; checked 2026-11-10",
-      "creator": "Jorge Láscar",
+      "creator": "Jorge LÃ¡scar",
       "license": "CC BY 2.0",
       "license_url": "https://creativecommons.org/licenses/by/2.0/",
       "source_published_at": "2012-09-12",
@@ -12136,11 +12141,11 @@ export const photoLibrary = {
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
-      "attribution_notice": "Jorge Láscar (CC BY 2.0) via Wikimedia Commons; the page gallery credits the creator and licence.",
+      "attribution_notice": "Jorge LÃ¡scar (CC BY 2.0) via Wikimedia Commons; the page gallery credits the creator and licence.",
       "changes": "Downloaded from the Wikimedia Commons 1920-pixel thumbnail; resized to max 1,800 px wide (JPEG q85); no other edits.",
       "checked_at": "2026-11-10",
-      "exact_subject_evidence": "Commons description: \"The Saladin Citadel of Cairo is a medieval Islamic fortification in Cairo, Egypt. The location, on Mokattam hill near the center of Cairo\"; author Jorge Láscar. Visually inspected 2026-11-10 after resize: circular bastions and stone walls, matches.",
-      "caption": "The Saladin Citadel walls on the Mokattam hill. Jorge Láscar (CC BY 2.0) via Wikimedia Commons"
+      "exact_subject_evidence": "Commons description: \"The Saladin Citadel of Cairo is a medieval Islamic fortification in Cairo, Egypt. The location, on Mokattam hill near the center of Cairo\"; author Jorge LÃ¡scar. Visually inspected 2026-11-10 after resize: circular bastions and stone walls, matches.",
+      "caption": "The Saladin Citadel walls on the Mokattam hill. Jorge LÃ¡scar (CC BY 2.0) via Wikimedia Commons"
     },
     "/images/editorial/cairo-local-destination/muizz-street-market-argenberg-2007.jpg": {
       "slug": "muizz-street-market-argenberg-2007",
@@ -12313,7 +12318,7 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "White water lilies blooming in an Okavango Delta channel",
       "alt": "White water lilies stand over open blue water in an Okavango Delta channel.",
-      "caption": "Water lilies in an Okavango channel, 8 November 2011 (CC BY-SA 3.0, diego_cue via Wikimedia Commons). The quiet water life is the point of a water camp — and it exists exactly where the channels stay open.",
+      "caption": "Water lilies in an Okavango channel, 8 November 2011 (CC BY-SA 3.0, diego_cue via Wikimedia Commons). The quiet water life is the point of a water camp â€” and it exists exactly where the channels stay open.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
@@ -12419,7 +12424,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/sossusvlei-deadvlei-walk/oryx-big-daddy-2021-strassler.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Oryx_in_front_of_Big_Daddy_Dune,_Sossusvlei,_Namibia.jpg",
       "source_revision": "Wikimedia Commons file File:Oryx_in_front_of_Big_Daddy_Dune,_Sossusvlei,_Namibia.jpg, checked 2026-11-10",
-      "creator": "Christoph Strässler",
+      "creator": "Christoph StrÃ¤ssler",
       "license": "CC BY-SA 2.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
       "source_published_at": null,
@@ -12428,21 +12433,21 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "An oryx standing in scrub in front of the Big Daddy dune at Sossusvlei",
       "alt": "An oryx stands in low scrub on pale ground in front of the red Big Daddy dune.",
-      "caption": "An oryx in front of Big Daddy Dune, 20 September 2021 (CC BY-SA 2.0, Christoph Strässler via Wikimedia Commons). Desert wildlife keeps its distance here; watch from the path and give the animal room.",
+      "caption": "An oryx in front of Big Daddy Dune, 20 September 2021 (CC BY-SA 2.0, Christoph StrÃ¤ssler via Wikimedia Commons). Desert wildlife keeps its distance here; watch from the path and give the animal room.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "changes": "Downloaded from the Wikimedia Commons thumb CDN at 1,800 pixels wide, aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-10",
       "exact_subject_evidence": "Commons description \"Big Daddy Dune\"; Taken on 20 September 2021; cc-by-sa-2.0.",
-      "reuse_note": "Attribution required: credit Christoph Strässler, CC BY-SA 2.0, source file page. Attribution appears on-page in the figure caption."
+      "reuse_note": "Attribution required: credit Christoph StrÃ¤ssler, CC BY-SA 2.0, source file page. Attribution appears on-page in the figure caption."
     },
     "/images/editorial/sossusvlei-deadvlei-walk/dune-45-sunrise-2006-schaufele.jpg": {
       "slug": "dune-45-sunrise-2006-schaufele",
       "local_path": "/images/editorial/sossusvlei-deadvlei-walk/dune-45-sunrise-2006-schaufele.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:SunriseDune45_flip666.jpg",
       "source_revision": "Wikimedia Commons file File:SunriseDune45_flip666.jpg, checked 2026-11-10",
-      "creator": "Philipp Schäufele (WT-shared Flip666)",
+      "creator": "Philipp SchÃ¤ufele (WT-shared Flip666)",
       "license": "CC BY-SA 3.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
       "source_published_at": null,
@@ -12451,14 +12456,14 @@ export const photoLibrary = {
       "exact_subject": true,
       "subject": "Sunrise seen from Dune 45 looking east over the Tsauchab valley",
       "alt": "Sunrise from Dune 45 overlooks shadowed dunes and the dry Tsauchab valley.",
-      "caption": "Sunrise from Dune 45, November 2006 (CC BY-SA 3.0, Philipp Schäufele via Wikimedia Commons). The gateway dune rewards an early start with the morning shadow line moving along the valley floor.",
+      "caption": "Sunrise from Dune 45, November 2006 (CC BY-SA 3.0, Philipp SchÃ¤ufele via Wikimedia Commons). The gateway dune rewards an early start with the morning shadow line moving along the valley floor.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "changes": "Downloaded from the Wikimedia Commons thumb CDN at 1,800 pixels wide, aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-10",
       "exact_subject_evidence": "Commons description \"Sunrise seen from Dune 45. Looking eastward over the valley of the Tsauchab River (most of the time dry), Namib-Naukluft National Park.\"; 2006-11; cc-by-sa-3.0.",
-      "reuse_note": "Attribution required: credit Philipp Schäufele (WT-shared Flip666), CC BY-SA 3.0, source file page. Attribution appears on-page in the figure caption."
+      "reuse_note": "Attribution required: credit Philipp SchÃ¤ufele (WT-shared Flip666), CC BY-SA 3.0, source file page. Attribution appears on-page in the figure caption."
     },
     "/images/editorial/sossusvlei-deadvlei-walk/sesriem-canyon-2018-delso-dd-186.jpg": {
       "slug": "sesriem-canyon-2018-delso-dd-186",
@@ -12519,7 +12524,7 @@ export const photoLibrary = {
       "sha256": "6784c196c4a2af03716016221f9455010da92a4d92f14ed941c8b1f443ffc184",
       "exact_subject": false,
       "subject": "Paje Beach at low tide, southeast Zanzibar",
-      "alt": "Paje Beach at low tide, Zanzibar — contextual image of the southeast coast where the resort is located (CC BY-SA 2.0, Matt Kieffer via Wikimedia Commons).",
+      "alt": "Paje Beach at low tide, Zanzibar â€” contextual image of the southeast coast where the resort is located (CC BY-SA 2.0, Matt Kieffer via Wikimedia Commons).",
       "caption": "Paje Beach at low tide, 15 October 2008 (CC BY-SA 2.0, Matt Kieffer via Wikimedia Commons). This contextual image shows the southeast Zanzibar coastline where Zanzibar White Sand Luxury Villas & Spa is situated; it is not a photograph of the property itself.",
       "property": false,
       "kind": "photograph",
@@ -12541,8 +12546,8 @@ export const photoLibrary = {
       "captured_at": "2019-08-14",
       "sha256": "b5c4b1b29b5de33c0938fefd884f6c32bdaaacf4fc7ddf19e37b9687b0484329",
       "exact_subject": false,
-      "subject": "Paje, Zanzibar — dhows and beach scene",
-      "alt": "Dhows on the beach at Paje, Zanzibar — contextual image of the southeast coast (CC BY-SA 4.0, Jadou5233 via Wikimedia Commons).",
+      "subject": "Paje, Zanzibar â€” dhows and beach scene",
+      "alt": "Dhows on the beach at Paje, Zanzibar â€” contextual image of the southeast coast (CC BY-SA 4.0, Jadou5233 via Wikimedia Commons).",
       "caption": "Dhows at Paje, Zanzibar, 14 August 2019 (CC BY-SA 4.0, Jadou5233 via Wikimedia Commons). Contextual image of the Paje beach area; not a photograph of Zanzibar White Sand Luxury Villas & Spa.",
       "property": false,
       "kind": "photograph",
@@ -12557,7 +12562,7 @@ export const photoLibrary = {
       "local_path": "/images/editorial/zanzibar-white-sand-luxury-villas/jambiani-dhow-race.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Course_de_bateaux_Jambiani,_Zanzibar_1.jpg",
       "source_revision": "Wikimedia Commons file File:Course_de_bateaux_Jambiani,_Zanzibar_1.jpg, checked 2026-11-10",
-      "creator": "Cécile Furet",
+      "creator": "CÃ©cile Furet",
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source_published_at": null,
@@ -12565,15 +12570,15 @@ export const photoLibrary = {
       "sha256": "309f1007852a36b27f0328084384125210ff5186a54048288fc8c24877c8a76a",
       "exact_subject": false,
       "subject": "Dhow racing at Jambiani, adjacent to Paje, southeast Zanzibar",
-      "alt": "Dhow racing at Jambiani, Zanzibar — contextual image of the southeastern coast near Paje (CC BY-SA 4.0, Cécile Furet via Wikimedia Commons).",
-      "caption": "Dhow racing at Jambiani, Zanzibar, 28 December 2018 (CC BY-SA 4.0, Cécile Furet via Wikimedia Commons). Jambiani neighbours Paje on the southeast coast; this contextual image shows local maritime culture near the resort area.",
+      "alt": "Dhow racing at Jambiani, Zanzibar â€” contextual image of the southeastern coast near Paje (CC BY-SA 4.0, CÃ©cile Furet via Wikimedia Commons).",
+      "caption": "Dhow racing at Jambiani, Zanzibar, 28 December 2018 (CC BY-SA 4.0, CÃ©cile Furet via Wikimedia Commons). Jambiani neighbours Paje on the southeast coast; this contextual image shows local maritime culture near the resort area.",
       "property": false,
       "kind": "photograph",
       "requires_attribution": true,
       "changes": "Downloaded from the Wikimedia Commons thumb CDN at 1,920 pixels wide, aspect ratio preserved; no other edits.",
       "checked_at": "2026-11-10",
-      "exact_subject_evidence": "Commons description \"Pendant les vacances scolaires à Jambiani...\"; Category Jambiani; DateTimeOriginal 2018-12-28; cc-by-sa-4.0.",
-      "reuse_note": "Attribution required: credit Cécile Furet, CC BY-SA 4.0, source file page; share-alike terms continue to apply. Attribution appears on-page in the figure caption. Contextual coastal image; not the property."
+      "exact_subject_evidence": "Commons description \"Pendant les vacances scolaires Ã  Jambiani...\"; Category Jambiani; DateTimeOriginal 2018-12-28; cc-by-sa-4.0.",
+      "reuse_note": "Attribution required: credit CÃ©cile Furet, CC BY-SA 4.0, source file page; share-alike terms continue to apply. Attribution appears on-page in the figure caption. Contextual coastal image; not the property."
     },
     "/images/editorial/jollyboys-backpackers/jollyboys-1-2019-achilli.jpg": {
       "slug": "jollyboys-1-2019-achilli",
@@ -12739,14 +12744,14 @@ export const photoLibrary = {
       "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "sha256": "f9fd85f360a7f69fde44f556b4be2ca0b63be67521de555dcccd15c6a927bd36", "source_sha1": "2fba8b77c5abff32ff19719dc15eab4a9d76cbe1", "source_revision_id": null, "source_revision_date": "2016-08-02",
       "checked_date": "2026-11-16", "date": "2016-08-02",
-      "exact_subject": false, "subject": "Bantry Bay coastline, Cape Town — the Atlantic shoreline at the President Hotel's Bantry Bay suburb", "kind": "photograph",
-      "alt": "Rocky Bantry Bay coastline beneath the slopes of Lion’s Head, Cape Town, where the President Hotel stands.",
-      "exact_subject_evidence": "Commons description: \"Bantry Bay is an affluent suburb of Cape Town situated on the slopes of Lion’s Head and overlooking a rocky coastline\". Destination setting, not a photograph of the accommodation.",
+      "exact_subject": false, "subject": "Bantry Bay coastline, Cape Town â€” the Atlantic shoreline at the President Hotel's Bantry Bay suburb", "kind": "photograph",
+      "alt": "Rocky Bantry Bay coastline beneath the slopes of Lionâ€™s Head, Cape Town, where the President Hotel stands.",
+      "exact_subject_evidence": "Commons description: \"Bantry Bay is an affluent suburb of Cape Town situated on the slopes of Lionâ€™s Head and overlooking a rocky coastline\". Destination setting, not a photograph of the accommodation.",
       "restrictions": "Destination-setting image, explicitly labelled as not a photograph of the accommodation. Photo licence only; no endorsement or separate personality/property rights. Follow attribution and share-alike terms where applicable."
     },
     "/images/editorial/president-hotel-bantry-bay/sea-point-promenade-coast.jpg": {
       "slug": "president-sea-point-promenade-coast", "local_path": "/images/editorial/president-hotel-bantry-bay/sea-point-promenade-coast.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Sea_Point_Promenade,_K%C3%BCste_--_2024_--_3632.jpg", "source_title": "Cape Town (ZA), Sea Point Promenade, Küste -- 2024 -- 3632.jpg", "creator": "Dietmar Rabich",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cape_Town_(ZA),_Sea_Point_Promenade,_K%C3%BCste_--_2024_--_3632.jpg", "source_title": "Cape Town (ZA), Sea Point Promenade, KÃ¼ste -- 2024 -- 3632.jpg", "creator": "Dietmar Rabich",
       "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "sha256": "dcfe0b6f71aca7beee08b3a114cd4f0c61483946bf5c02594b5ab16e487682f5", "source_sha1": "1556e3da44e5768ad1a04d9a4cd4b74c84943e24", "source_revision_id": null, "source_revision_date": "2024-03-27",
       "checked_date": "2026-11-16", "date": "2024-03-02",
@@ -12772,7 +12777,7 @@ export const photoLibrary = {
       "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "sha256": "6c0d8666b6543768cc7d6b4c1cb8ba16ac4b390ca35baa5ec56b5f8ab213dc98", "source_sha1": "bd057fc83a54b334b9bae40d4c3a340c73a2ce2d", "source_revision_id": null, "source_revision_date": "2024-03-27",
       "checked_date": "2026-11-16", "date": "2024-03-02",
-      "exact_subject": false, "subject": "Green Point Lighthouse, Cape Town — landmark between Sea Point and the city centre", "kind": "photograph",
+      "exact_subject": false, "subject": "Green Point Lighthouse, Cape Town â€” landmark between Sea Point and the city centre", "kind": "photograph",
       "alt": "Green Point Lighthouse in Cape Town, between the Sea Point shore and the city centre.",
       "exact_subject_evidence": "Commons description: \"Green Point Lighthouse, Cape Town, Western Cape, South Africa\". Destination setting, not a photograph of the accommodation.",
       "restrictions": "Destination-setting image, explicitly labelled as not a photograph of the accommodation. Photo licence only; no endorsement or separate personality/property rights. Follow attribution and share-alike terms where applicable."
@@ -12783,7 +12788,7 @@ export const photoLibrary = {
       "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "sha256": "ef66c7611bb5f92d5e508798600030e3d7dde96a950f1cb0274648d40ec7cc06", "source_sha1": "13fbc28f332c069d503be6143c7c6679d4c5372c", "source_revision_id": null, "source_revision_date": "2017-08-22",
       "checked_date": "2026-11-16", "date": "2017-03-25",
-      "exact_subject": false, "subject": "Sea Point, Cape Town — the neighborhood base of the President Hotel", "kind": "photograph",
+      "exact_subject": false, "subject": "Sea Point, Cape Town â€” the neighborhood base of the President Hotel", "kind": "photograph",
       "alt": "A view across Sea Point, Cape Town, the seaside neighborhood around the President Hotel.",
       "exact_subject_evidence": "Commons description: \"Sea Point, Cape Town, South Africa\". Destination setting, not a photograph of the accommodation.",
       "restrictions": "Destination-setting image, explicitly labelled as not a photograph of the accommodation. Photo licence only; no endorsement or separate personality/property rights. Follow attribution and share-alike terms where applicable."
@@ -12986,7 +12991,7 @@ export const photoLibrary = {
     },
     "/images/editorial/algeria/red-tadrart-orange-sand-algeria.jpeg": {
       "kind": "photograph", "slug": "red-tadrart-orange-sand-algeria", "local_path": "/images/editorial/algeria/red-tadrart-orange-sand-algeria.jpeg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Nice_View_Of_Orange_Sand_At_Red_Tadrart_(168020207).jpeg", "creator": "2 F Ī K Æ Ł T Ë R", "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en", "captured_at": "2015-11-04", "checked_at": "2026-11-18",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Nice_View_Of_Orange_Sand_At_Red_Tadrart_(168020207).jpeg", "creator": "2 F Äª K Ã† Å T Ã‹ R", "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en", "captured_at": "2015-11-04", "checked_at": "2026-11-18",
       "sha256": "c41c478b045de78fe5a2a95119f1d57ea6d15e046c157eacec998d0f238a56e8", "exact_subject": true, "subject": "Orange sand dunes at Red Tadrart, Tassili n'Ajjer, Algeria",
       "alt": "Orange sand dunes at Red Tadrart in the Tassili n'Ajjer region of Algeria.", "property": false, "requires_attribution": false,
       "changes": "Wikimedia Commons original JPEG downloaded unchanged.", "exact_subject_evidence": "Commons file page title places the orange sand scene at Red Tadrart in Tassili n'Ajjer, Algeria; uploader dedicated it under CC0.", "reuse_note": "CC0; commercial reuse without public attribution. No credit shown on page."
@@ -13190,7 +13195,7 @@ export const photoLibrary = {
     },
     "/images/editorial/best-time-southern-africa/okavango-delta-zebras-aerial.jpg": {
       "kind": "photograph", "slug": "okavango-delta-zebras-aerial", "local_path": "/images/editorial/best-time-southern-africa/okavango-delta-zebras-aerial.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_aérea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cebras_de_Burchell_(Equus_quagga_burchellii),_vista_aÃ©rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_30.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "e4930489697d0d600c0eeaa1cc317f7600ce01fb65971b73c86e7dc87e0b55e4", "exact_subject": true, "subject": "Burchell zebras aerial view, Okavango Delta, Botswana",
       "alt": "An aerial view of Burchell zebras in the Okavango Delta in Botswana.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Burchell zebras aerial view of the Okavango Delta, Botswana."
@@ -13225,7 +13230,7 @@ export const photoLibrary = {
     },
     "/images/editorial/cape-town-before-or-after-safari/boulders-beach-penguin-colony.jpg": {
       "kind": "photograph", "slug": "boulders-beach-penguin-colony", "local_path": "/images/editorial/cape-town-before-or-after-safari/boulders-beach-penguin-colony.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Simon’s_Town_(ZA),_Boulders_Beach,_Penguin_Colony_--_2024_--_3408.jpg", "creator": "Dietmar Rabich", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Simonâ€™s_Town_(ZA),_Boulders_Beach,_Penguin_Colony_--_2024_--_3408.jpg", "creator": "Dietmar Rabich", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "f9aee4bda2245f62f78d238d308beaaf970a68a35032a5726f704e7e3fc4ee61", "exact_subject": true, "subject": "Boulders Beach penguin colony, Simon's Town, South Africa",
       "alt": "African penguins on the white sand of Boulders Beach near Simon's Town.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Boulders Beach penguin colony, Simon's Town, 2024."
@@ -13316,21 +13321,21 @@ export const photoLibrary = {
     },
     "/images/editorial/morocco-sahara-itinerary/jemaa-el-fna-marrakesh.jpg": {
       "kind": "photograph", "slug": "jemaa-el-fna-marrakesh", "local_path": "/images/editorial/morocco-sahara-itinerary/jemaa-el-fna-marrakesh.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg", "creator": "Jakub Hałun", "license": "CC BY 4.0", "license_url": "", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg", "creator": "Jakub HaÅ‚un", "license": "CC BY 4.0", "license_url": "", "checked_at": "2026-11-25",
       "sha256": "a6c606e2bae0ea7d92a4640f6d37f2fce1866e3ea8e517b9721f318d496e0ee3", "exact_subject": true, "subject": "Jemaa el-Fnaa square, Marrakesh, Morocco",
       "alt": "The bustling Jemaa el-Fnaa square in Marrakesh filled with market stalls and crowds.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Jamaa El Fna, Marrakesh, Morocco, 2025."
     },
     "/images/editorial/morocco-sahara-itinerary/kasbah-amridil.jpg": {
       "kind": "photograph", "slug": "kasbah-amridil", "local_path": "/images/editorial/morocco-sahara-itinerary/kasbah-amridil.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Kasbah_Amridil,_Marocco_(قصبة_امريديل).jpg", "creator": "Petar Milošević", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Kasbah_Amridil,_Marocco_(Ù‚ØµØ¨Ø©_Ø§Ù…Ø±ÙŠØ¯ÙŠÙ„).jpg", "creator": "Petar MiloÅ¡eviÄ‡", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "8bb55ca9dc1f18ad462bc2d4bd2e04f2f6bff788e5639fe8b48c70a465289d6a", "exact_subject": true, "subject": "Kasbah Amridil, Morocco",
       "alt": "The historic Kasbah Amridil fortress in the Draa Valley of Morocco.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Kasbah Amridil, Morocco."
     },
     "/images/editorial/morocco-sahara-itinerary/ksar-taourirt-ouarzazate.jpg": {
       "kind": "photograph", "slug": "ksar-taourirt-ouarzazate", "local_path": "/images/editorial/morocco-sahara-itinerary/ksar-taourirt-ouarzazate.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Ksar_of_Taourirt,_Ouarzazate,_Morocco_(قصبة_تاوريرت,_ⵜⴰⵡⵔⵉⵔⵜ).jpg", "creator": "Petar Milošević", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ksar_of_Taourirt,_Ouarzazate,_Morocco_(Ù‚ØµØ¨Ø©_ØªØ§ÙˆØ±ÙŠØ±Øª,_âµœâ´°âµ¡âµ”âµ‰âµ”âµœ).jpg", "creator": "Petar MiloÅ¡eviÄ‡", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "5e6b09c6c2792d93538d89988dc9581892f87be24c5ad746155bc1358025ea73", "exact_subject": true, "subject": "Ksar of Taourirt, Ouarzazate, Morocco",
       "alt": "The fortified Ksar of Taourirt in Ouarzazate, Morocco.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Ksar of Taourirt, Ouarzazate, Morocco."
@@ -13365,7 +13370,7 @@ export const photoLibrary = {
     },
     "/images/editorial/cairo-giza-without-burning-out/citadel-cairo.jpg": {
       "kind": "photograph", "slug": "citadel-cairo", "local_path": "/images/editorial/cairo-giza-without-burning-out/citadel-cairo.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_قلعة_صلاح_الدين_الأيوبي_ومسجد_محمد_علي_-_Cairo_-_Egypt_-_17_04_2010_(4).jpg", "creator": "Ahmed Al.Badawy", "license": "CC BY-SA 2.0", "license_url": "https://creativecommons.org/licenses/by-sa/2.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_HuTect_ShOts_-_Citadel_of_Salah_El.Din_and_Masjid_Muhammad_Ali_Ù‚Ù„Ø¹Ø©_ØµÙ„Ø§Ø­_Ø§Ù„Ø¯ÙŠÙ†_Ø§Ù„Ø£ÙŠÙˆØ¨ÙŠ_ÙˆÙ…Ø³Ø¬Ø¯_Ù…Ø­Ù…Ø¯_Ø¹Ù„ÙŠ_-_Cairo_-_Egypt_-_17_04_2010_(4).jpg", "creator": "Ahmed Al.Badawy", "license": "CC BY-SA 2.0", "license_url": "https://creativecommons.org/licenses/by-sa/2.0/", "checked_at": "2026-11-25",
       "sha256": "0e0c97ad3dbb29a0242b45e63ac3e1ea8eb80ba9ec76a22420917b3267123f59", "exact_subject": true, "subject": "Citadel of Salah El Din, Cairo, Egypt",
       "alt": "The Citadel of Salah El Din and Mosque of Muhammad Ali in Cairo.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Citadel of Salah El Din and Masjid Muhammad Ali, Cairo, 2010."
@@ -13505,10 +13510,10 @@ export const photoLibrary = {
     },
     "/images/editorial/ghana-senegal-slow-travel/dakar-sunset-gorree.jpg": {
       "kind": "photograph", "slug": "dakar-sunset-gorree", "local_path": "/images/editorial/ghana-senegal-slow-travel/dakar-sunset-gorree.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Gorée_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg", "creator": "Fawaz.tairou", "license": "CC BY 4.0", "license_url": "", "checked_at": "2026-11-25",
-      "sha256": "3750d54cbcf5e416887409753d3494f3649c98cbe52ef703f2544bb7109b09db", "exact_subject": true, "subject": "Sunset over Dakar from Gorée, Senegal",
-      "alt": "The sun setting over Dakar, Senegal, viewed from Gorée Island.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Gorée 2024 - sunset over Dakar."
+      "source_page": "https://commons.wikimedia.org/wiki/File:GorÃ©e_2024_-_coucher_de_soleil_sur_Dakar_-_25.jpg", "creator": "Fawaz.tairou", "license": "CC BY 4.0", "license_url": "", "checked_at": "2026-11-25",
+      "sha256": "3750d54cbcf5e416887409753d3494f3649c98cbe52ef703f2544bb7109b09db", "exact_subject": true, "subject": "Sunset over Dakar from GorÃ©e, Senegal",
+      "alt": "The sun setting over Dakar, Senegal, viewed from GorÃ©e Island.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "GorÃ©e 2024 - sunset over Dakar."
     },
     "/images/editorial/ghana-senegal-slow-travel/ghana-street-market.jpg": {
       "kind": "photograph", "slug": "ghana-street-market", "local_path": "/images/editorial/ghana-senegal-slow-travel/ghana-street-market.jpg",
@@ -13708,17 +13713,17 @@ export const photoLibrary = {
     },
     "/images/editorial/benin-country/ganvie-pirogue.jpg": {
       "kind": "photograph", "slug": "ganvie-pirogue", "local_path": "/images/editorial/benin-country/ganvie-pirogue.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Pirogue_à_voile_ou_pirogue_à_balancier_de_type_béninois_sur_le_fleuve_de_Ganvié_05.jpg", "creator": "Adoscam", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
-      "sha256": "8348f863cdcbed98632ff4e6127a08ad3c240e46c06255f54ecf8731a9942aaf", "exact_subject": true, "subject": "Pirogue on the Ganvié river, Benin",
-      "alt": "A traditional Beninese pirogue on the lagoon at Ganvié.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Pirogue à voile ou à balancier de type béninois sur le fleuve de Ganvié."
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pirogue_Ã _voile_ou_pirogue_Ã _balancier_de_type_bÃ©ninois_sur_le_fleuve_de_GanviÃ©_05.jpg", "creator": "Adoscam", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "sha256": "8348f863cdcbed98632ff4e6127a08ad3c240e46c06255f54ecf8731a9942aaf", "exact_subject": true, "subject": "Pirogue on the GanviÃ© river, Benin",
+      "alt": "A traditional Beninese pirogue on the lagoon at GanviÃ©.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Pirogue Ã  voile ou Ã  balancier de type bÃ©ninois sur le fleuve de GanviÃ©."
     },
     "/images/editorial/benin-country/ganvie-village.jpg": {
       "kind": "photograph", "slug": "ganvie-village", "local_path": "/images/editorial/benin-country/ganvie-village.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Benin_village_on_water_Ganvié.jpg", "creator": "Dr. Ondřej Havelka", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
-      "sha256": "73a6e09ab38762d110e65b7245a0020ed6cf02dc9ac215e29301caca077dde70", "exact_subject": true, "subject": "Ganvié village on water, Benin",
-      "alt": "The stilt village of Ganvié on Lake Nokoué in Benin.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Benin village on water, Ganvié."
+      "source_page": "https://commons.wikimedia.org/wiki/File:Benin_village_on_water_GanviÃ©.jpg", "creator": "Dr. OndÅ™ej Havelka", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "sha256": "73a6e09ab38762d110e65b7245a0020ed6cf02dc9ac215e29301caca077dde70", "exact_subject": true, "subject": "GanviÃ© village on water, Benin",
+      "alt": "The stilt village of GanviÃ© on Lake NokouÃ© in Benin.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Benin village on water, GanviÃ©."
     },
     "/images/editorial/benin-country/mono-river-pirogue.jpg": {
       "kind": "photograph", "slug": "mono-river-pirogue", "local_path": "/images/editorial/benin-country/mono-river-pirogue.jpg",
@@ -13764,10 +13769,10 @@ export const photoLibrary = {
     },
     "/images/editorial/algeria-country/constantine-medersa.jpg": {
       "kind": "photograph", "slug": "constantine-medersa", "local_path": "/images/editorial/algeria-country/constantine-medersa.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Médersa_de_Constantine_02.jpg", "creator": "Bernard Gagnon", "license": "CC BY 4.0", "license_url": "", "checked_at": "2026-11-25",
-      "sha256": "3a9113a6499e4bfaee9f4dfb421349be317426e0376c55ec160c539b80eb35ac", "exact_subject": true, "subject": "Médersa de Constantine, Algeria",
-      "alt": "The historic Médersa (Islamic school) in Constantine, Algeria.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Médersa de Constantine."
+      "source_page": "https://commons.wikimedia.org/wiki/File:MÃ©dersa_de_Constantine_02.jpg", "creator": "Bernard Gagnon", "license": "CC BY 4.0", "license_url": "", "checked_at": "2026-11-25",
+      "sha256": "3a9113a6499e4bfaee9f4dfb421349be317426e0376c55ec160c539b80eb35ac", "exact_subject": true, "subject": "MÃ©dersa de Constantine, Algeria",
+      "alt": "The historic MÃ©dersa (Islamic school) in Constantine, Algeria.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "MÃ©dersa de Constantine."
     },
     "/images/editorial/algeria-country/hoggar-mountains.jpg": {
       "kind": "photograph", "slug": "hoggar-mountains", "local_path": "/images/editorial/algeria-country/hoggar-mountains.jpg",
@@ -14037,21 +14042,21 @@ export const photoLibrary = {
     },
     "/images/editorial/tanzania-country/zanzibar-anemone.jpg": {
       "kind": "photograph", "slug": "zanzibar-anemone", "local_path": "/images/editorial/tanzania-country/zanzibar-anemone.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Anémona_magnífica_(Radianthus_magnifica),_Zanzíbar,_Tanzania,_2024-05-29,_DD_51.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:AnÃ©mona_magnÃ­fica_(Radianthus_magnifica),_ZanzÃ­bar,_Tanzania,_2024-05-29,_DD_51.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "ed3675c5ccd3f8bc322a8ef383ebb1f60567ed3560a67f9beb297b69e5f88907", "exact_subject": true, "subject": "Magnificent sea anemone, Zanzibar, Tanzania",
       "alt": "A magnificent sea anemone in the waters off Zanzibar, Tanzania.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Magnificent sea anemone, Zanzibar, 2024."
     },
     "/images/editorial/tanzania-country/zanzibar-coral.jpg": {
       "kind": "photograph", "slug": "zanzibar-coral", "local_path": "/images/editorial/tanzania-country/zanzibar-coral.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Coral_(Sclerophytum_densa),_Zanzíbar,_Tanzania,_2024-05-29,_DD_89.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Coral_(Sclerophytum_densa),_ZanzÃ­bar,_Tanzania,_2024-05-29,_DD_89.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "25e6c09610dc48c68fcbf5572f39967ea7b800a890c76471eb8fe63eb7a7913e", "exact_subject": true, "subject": "Coral, Zanzibar, Tanzania",
       "alt": "Coral formations in the waters off Zanzibar, Tanzania.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Coral (Sclerophytum densa), Zanzibar, 2024."
     },
     "/images/editorial/tunisia-country/el-djem-amphitheater-hdr.jpg": {
       "kind": "photograph", "slug": "el-djem-amphitheater-hdr", "local_path": "/images/editorial/tunisia-country/el-djem-amphitheater-hdr.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_Túnez,_2016-09-04,_DD_38-40_HDR.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Anfiteatro,_El_Jem,_TÃºnez,_2016-09-04,_DD_38-40_HDR.jpg", "creator": "Diego Delso", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "ee1438cd84fa7b8e4d07296a621fe36103155e77f931556cef136b8cae718a62", "exact_subject": true, "subject": "El Jem Amphitheatre, Tunisia",
       "alt": "The Roman amphitheatre at El Jem in Tunisia, HDR view.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "El Jem amphitheatre, Tunisia, 2016."
@@ -14079,10 +14084,10 @@ export const photoLibrary = {
     },
     "/images/editorial/tunisia-country/sousse-mosque.jpg": {
       "kind": "photograph", "slug": "sousse-mosque", "local_path": "/images/editorial/tunisia-country/sousse-mosque.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Grande_Mosquée_de_Sousse_11.jpg", "creator": "IssamBarhoumi", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Grande_MosquÃ©e_de_Sousse_11.jpg", "creator": "IssamBarhoumi", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "5dcb5b0b648f52185cbfb1f55a3f6915230decae4942221827445ebf0afa5f77", "exact_subject": true, "subject": "Great Mosque of Sousse, Tunisia",
       "alt": "The Great Mosque of Sousse in Tunisia.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Grande Mosquée de Sousse."
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Grande MosquÃ©e de Sousse."
     },
     "/images/editorial/tunisia-country/sousse-sailing-ship.jpg": {
       "kind": "photograph", "slug": "sousse-sailing-ship", "local_path": "/images/editorial/tunisia-country/sousse-sailing-ship.jpg",
@@ -14149,23 +14154,23 @@ export const photoLibrary = {
     },
     "/images/editorial/cabo-verde-country/fogo-sao-filipe.jpg": {
       "kind": "photograph", "slug": "fogo-sao-filipe", "local_path": "/images/editorial/cabo-verde-country/fogo-sao-filipe.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Fogo_São_Filipe_shop.jpg", "creator": "Cayambe", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "checked_at": "2026-11-25",
-      "sha256": "a55b67f4247741b8a4ef758af13d68ca4b6e9e2845c498260cc047b087e3d7b5", "exact_subject": true, "subject": "São Filipe, Fogo, Cabo Verde",
-      "alt": "A shop in São Filipe on Fogo Island in Cabo Verde.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Fogo, São Filipe shop."
+      "source_page": "https://commons.wikimedia.org/wiki/File:Fogo_SÃ£o_Filipe_shop.jpg", "creator": "Cayambe", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "checked_at": "2026-11-25",
+      "sha256": "a55b67f4247741b8a4ef758af13d68ca4b6e9e2845c498260cc047b087e3d7b5", "exact_subject": true, "subject": "SÃ£o Filipe, Fogo, Cabo Verde",
+      "alt": "A shop in SÃ£o Filipe on Fogo Island in Cabo Verde.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Fogo, SÃ£o Filipe shop."
     },
     "/images/editorial/cabo-verde-country/mindelo-2.jpg": {
       "kind": "photograph", "slug": "mindelo-2", "local_path": "/images/editorial/cabo-verde-country/mindelo-2.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Mindelo.jpg", "creator": "Inisheer", "license": "CC BY 2.0", "license_url": "https://creativecommons.org/licenses/by/2.0/", "checked_at": "2026-11-25",
-      "sha256": "4853558d42809c6f84d354dae1e021d96abda1d938ed223b008a5c5589b4eb42", "exact_subject": true, "subject": "Mindelo, São Vicente, Cabo Verde",
-      "alt": "The town of Mindelo on São Vicente Island in Cabo Verde.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Mindelo, São Vicente, Cabo Verde."
+      "sha256": "4853558d42809c6f84d354dae1e021d96abda1d938ed223b008a5c5589b4eb42", "exact_subject": true, "subject": "Mindelo, SÃ£o Vicente, Cabo Verde",
+      "alt": "The town of Mindelo on SÃ£o Vicente Island in Cabo Verde.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Mindelo, SÃ£o Vicente, Cabo Verde."
     },
     "/images/editorial/cabo-verde-country/mindelo.jpg": {
       "kind": "photograph", "slug": "mindelo", "local_path": "/images/editorial/cabo-verde-country/mindelo.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Mindelo_(S_Vicente,_Cabo_Verde).JPG", "creator": "Manuel de Sousa", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "checked_at": "2026-11-25",
-      "sha256": "253a1283470ec4d69c48a6cf5fa024a5706f120a6d321433ca7b027ac423076c", "exact_subject": true, "subject": "Mindelo, São Vicente, Cabo Verde",
-      "alt": "A view of Mindelo on São Vicente Island in Cabo Verde.", "property": false, "requires_attribution": true,
+      "sha256": "253a1283470ec4d69c48a6cf5fa024a5706f120a6d321433ca7b027ac423076c", "exact_subject": true, "subject": "Mindelo, SÃ£o Vicente, Cabo Verde",
+      "alt": "A view of Mindelo on SÃ£o Vicente Island in Cabo Verde.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Mindelo, S. Vicente, Cabo Verde."
     },
     "/images/editorial/cabo-verde-country/sal-cistanche.jpg": {
@@ -14184,14 +14189,14 @@ export const photoLibrary = {
     },
     "/images/editorial/cabo-verde-country/santa-maria-wreck-1.jpg": {
       "kind": "photograph", "slug": "santa-maria-wreck-1", "local_path": "/images/editorial/cabo-verde-country/santa-maria-wreck-1.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg", "creator": "Ximonic (Simo Räsänen)", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December_-_4.jpg", "creator": "Ximonic (Simo RÃ¤sÃ¤nen)", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "a37278fb497cdecfef12d2e6712993b0cf0030a47d3762b5a4aa392e89e2b8da", "exact_subject": true, "subject": "Wreck of Cabo de Santa Maria, Cabo Verde",
       "alt": "The shipwreck of the Cabo de Santa Maria on the beach of Sal Island.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Wreck of Cabo de Santa Maria, December 2010."
     },
     "/images/editorial/cabo-verde-country/santa-maria-wreck-2.jpg": {
       "kind": "photograph", "slug": "santa-maria-wreck-2", "local_path": "/images/editorial/cabo-verde-country/santa-maria-wreck-2.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December.jpg", "creator": "Ximonic (Simo Räsänen)", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Wreck_of_Cabo_de_Santa_Maria,_2010_December.jpg", "creator": "Ximonic (Simo RÃ¤sÃ¤nen)", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
       "sha256": "9750212e7f7e0ea7a5eb5df48a086ae85750ccec84be96fc91ea36f00fb67e59", "exact_subject": true, "subject": "Wreck of Cabo de Santa Maria, Cabo Verde",
       "alt": "The rusting hull of the Cabo de Santa Maria shipwreck on Sal Island.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Wreck of Cabo de Santa Maria, December 2010."
@@ -14262,16 +14267,16 @@ export const photoLibrary = {
     "/images/editorial/west-africa-region/le-de-gore-vue-de-la-chaloupe-15jpg.jpg": {
       "kind": "photograph", "slug": "goree-island-from-boat", "local_path": "/images/editorial/west-africa-region/le-de-gore-vue-de-la-chaloupe-15jpg.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:%C3%8Ele_de_Gor%C3%A9e_vue_de_la_chaloupe_15.jpg", "creator": "Fawaz.tairou", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
-      "sha256": "7911a2daab05de2eb12645eceae26948ee190b6260946aa7344842f91d5812c2", "exact_subject": true, "subject": "Île de Gorée, Senegal, seen from a boat",
-      "alt": "Île de Gorée rising from the Atlantic, viewed from a passing boat off Senegal.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Île de Gorée vue de la chaloupe."
+      "sha256": "7911a2daab05de2eb12645eceae26948ee190b6260946aa7344842f91d5812c2", "exact_subject": true, "subject": "ÃŽle de GorÃ©e, Senegal, seen from a boat",
+      "alt": "ÃŽle de GorÃ©e rising from the Atlantic, viewed from a passing boat off Senegal.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "ÃŽle de GorÃ©e vue de la chaloupe."
     },
     "/images/editorial/west-africa-region/ctes-de-lle-de-gore-au-sngal-11jpg.jpg": {
       "kind": "photograph", "slug": "goree-island-coast", "local_path": "/images/editorial/west-africa-region/ctes-de-lle-de-gore-au-sngal-11jpg.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:C%C3%B4tes_de_l%27%C3%AEle_de_Gor%C3%A9e_au_S%C3%A9n%C3%A9gal_11.jpg", "creator": "Fawaz.tairou", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
-      "sha256": "482dcf76d9e6f369749989ca7aded9f9bccee3660197d63f1f4461fe933e16fd", "exact_subject": true, "subject": "Coast of Île de Gorée, Senegal",
-      "alt": "The rocky Atlantic coastline of Île de Gorée in Senegal.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Côtes de l'île de Gorée au Sénégal, vues de l'océan atlantique."
+      "sha256": "482dcf76d9e6f369749989ca7aded9f9bccee3660197d63f1f4461fe933e16fd", "exact_subject": true, "subject": "Coast of ÃŽle de GorÃ©e, Senegal",
+      "alt": "The rocky Atlantic coastline of ÃŽle de GorÃ©e in Senegal.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "CÃ´tes de l'Ã®le de GorÃ©e au SÃ©nÃ©gal, vues de l'ocÃ©an atlantique."
     },
     "/images/editorial/west-africa-region/pointe-des-almadies---senegaljpg.jpg": {
       "kind": "photograph", "slug": "pointe-des-almadies", "local_path": "/images/editorial/west-africa-region/pointe-des-almadies---senegaljpg.jpg",
@@ -14290,9 +14295,9 @@ export const photoLibrary = {
     "/images/editorial/west-africa-region/ganvi-fishing-village-on-stilts-in-benin-10282059623-2jpg.jpg": {
       "kind": "photograph", "slug": "ganvie-stilt-village", "local_path": "/images/editorial/west-africa-region/ganvi-fishing-village-on-stilts-in-benin-10282059623-2jpg.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Ganvi%C3%A9_fishing_village_on_stilts_in_Benin_(10282059623)_(2).jpg", "creator": "jbdodane", "license": "CC BY 2.0", "license_url": "https://creativecommons.org/licenses/by/2.0/", "checked_at": "2026-11-26",
-      "sha256": "49038a1e1e4f291b2cf125829805d70a916012545635a9ee72df558dc00b52fb", "exact_subject": true, "subject": "Ganvié fishing village on stilts, Benin",
-      "alt": "The stilt houses of Ganvié fishing village on Lake Nokoué in Benin.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Ganvié fishing village on stilts in Benin, October 2013."
+      "sha256": "49038a1e1e4f291b2cf125829805d70a916012545635a9ee72df558dc00b52fb", "exact_subject": true, "subject": "GanviÃ© fishing village on stilts, Benin",
+      "alt": "The stilt houses of GanviÃ© fishing village on Lake NokouÃ© in Benin.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "GanviÃ© fishing village on stilts in Benin, October 2013."
     },
     "/images/editorial/southern-africa-region/cape-town-za-table-mountain----2024----2825jpg.jpg": {
       "kind": "photograph", "slug": "cape-town-table-mountain", "local_path": "/images/editorial/southern-africa-region/cape-town-za-table-mountain----2024----2825jpg.jpg",
@@ -14345,14 +14350,14 @@ export const photoLibrary = {
     },
     "/images/editorial/northern-africa-region/jamaa-el-fna-marrakesh-morocco-20250124-1804-7017jpg.jpg": {
       "kind": "photograph", "slug": "jemaa-el-fnaa-marrakesh", "local_path": "/images/editorial/northern-africa-region/jamaa-el-fna-marrakesh-morocco-20250124-1804-7017jpg.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg", "creator": "Jakub Hałun", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "checked_at": "2026-11-26",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg", "creator": "Jakub HaÅ‚un", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "checked_at": "2026-11-26",
       "sha256": "a6c606e2bae0ea7d92a4640f6d37f2fce1866e3ea8e517b9721f318d496e0ee3", "exact_subject": true, "subject": "Jemaa el-Fnaa square, Marrakesh, Morocco",
       "alt": "The bustling Jemaa el-Fnaa square in Marrakesh at dusk.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Jemaa el-Fnaa square in Marrakesh, Morocco, 2025-01-24."
     },
     "/images/editorial/northern-africa-region/drawing-a-henna-jemaa-el-fnaa-marrakesh-jpg.jpg": {
       "kind": "photograph", "slug": "jemaa-el-fnaa-henna", "local_path": "/images/editorial/northern-africa-region/drawing-a-henna-jemaa-el-fnaa-marrakesh-jpg.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Drawing_a_henna,_Jemaa_el-Fnaa,_Marrakesh_(%D9%88%D8%B4%D9%85_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A1%D8%8C_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%8C_%D9%85%D8%B1%D8%A7%D9%83%D8%B4).jpg", "creator": "Petar Milošević", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Drawing_a_henna,_Jemaa_el-Fnaa,_Marrakesh_(%D9%88%D8%B4%D9%85_%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D8%A1%D8%8C_%D8%AC%D8%A7%D9%85%D8%B9_%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%8C_%D9%85%D8%B1%D8%A7%D9%83%D8%B4).jpg", "creator": "Petar MiloÅ¡eviÄ‡", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
       "sha256": "e2dc54db522e574975275d02f6f2b9593d239d0ef71fd612348b808756503b31", "exact_subject": true, "subject": "Henna being drawn at Jemaa el-Fnaa, Marrakesh, Morocco",
       "alt": "A henna artist drawing a design on a visitor's hand at Jemaa el-Fnaa in Marrakesh.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Drawing a henna, Jemaa el-Fnaa, Marrakesh, Morocco."
@@ -14373,7 +14378,7 @@ export const photoLibrary = {
     },
     "/images/editorial/northern-africa-region/sand-dunes-in-the-sahara-desert-on-the-border-of-algeria-and.jpg": {
       "kind": "photograph", "slug": "sahara-dunes-algeria-morocco", "local_path": "/images/editorial/northern-africa-region/sand-dunes-in-the-sahara-desert-on-the-border-of-algeria-and.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Sand_dunes_in_the_Sahara_Desert_on_the_border_of_Algeria_and_Morocco.tif", "creator": "Dr. Ondřej Havelka (cestovatel)", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "checked_at": "2026-11-26",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Sand_dunes_in_the_Sahara_Desert_on_the_border_of_Algeria_and_Morocco.tif", "creator": "Dr. OndÅ™ej Havelka (cestovatel)", "license": "CC BY 4.0", "license_url": "https://creativecommons.org/licenses/by/4.0/", "checked_at": "2026-11-26",
       "sha256": "bb7edddd73e52de77f8772ee60a5c818a0106b7a5eea6e63e162b4bd8ea3df9f", "exact_subject": true, "subject": "Sand dunes in the Sahara Desert on the Algeria-Morocco border",
       "alt": "The sweeping sand dunes of the Sahara Desert on the border of Algeria and Morocco.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Sand dunes in the Sahara Desert on the border of Algeria and Morocco."
@@ -14408,7 +14413,7 @@ export const photoLibrary = {
     },
     "/images/editorial/cairo-and-giza/great-sphinx-jpg.jpg": {
       "kind": "photograph", "slug": "giza-great-sphinx", "local_path": "/images/editorial/cairo-and-giza/great-sphinx-jpg.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg", "creator": "Petar Milošević", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg", "creator": "Petar MiloÅ¡eviÄ‡", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
       "sha256": "cb116423782780ac6217709d8807667914bbef70ee47369889ce8d4155403c34", "exact_subject": true, "subject": "Great Sphinx of Giza, Egypt",
       "alt": "The Great Sphinx of Giza on the Giza plateau in Egypt.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Great Sphinx, Giza, Egypt."
@@ -14436,7 +14441,7 @@ export const photoLibrary = {
     },
     "/images/editorial/lalibela/rock-hewn-churches-lalibela-ethiopia-6jpg.jpg": {
       "kind": "photograph", "slug": "lalibela-rock-hewn-churches", "local_path": "/images/editorial/lalibela/rock-hewn-churches-lalibela-ethiopia-6jpg.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(6).jpg", "creator": "Radosław Botev", "license": "CC BY 3.0 pl", "license_url": "https://creativecommons.org/licenses/by/3.0/pl/", "checked_at": "2026-11-26",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rock-Hewn_Churches,_Lalibela_Ethiopia_(6).jpg", "creator": "RadosÅ‚aw Botev", "license": "CC BY 3.0 pl", "license_url": "https://creativecommons.org/licenses/by/3.0/pl/", "checked_at": "2026-11-26",
       "sha256": "10ea19bd3951231f4274b1d43803350c185ab41ab702e345caf7c82e84f751d6", "exact_subject": true, "subject": "Rock-Hewn Churches of Lalibela, Ethiopia",
       "alt": "The rock-hewn churches of Lalibela carved from volcanic rock in Ethiopia.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "The Rock-Hewn Churches, Lalibela, Ethiopia."
@@ -14478,7 +14483,7 @@ export const photoLibrary = {
     },
     "/images/editorial/sahara-dunes/merzouga-dunes-du-sahara-avril2005-2jpg.jpg": {
       "kind": "photograph", "slug": "merzouga-sahara-dunes", "local_path": "/images/editorial/sahara-dunes/merzouga-dunes-du-sahara-avril2005-2jpg.jpg",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Merzouga,_Dunes_du_Sahara_(avril2005)_(2).jpg", "creator": "Pierre André Leclercq", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Merzouga,_Dunes_du_Sahara_(avril2005)_(2).jpg", "creator": "Pierre AndrÃ© Leclercq", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
       "sha256": "7bc35a43b5b73b499d575973738afc20df4072acc3742f5360210a7ac169e9e5", "exact_subject": true, "subject": "Dunes of the Sahara at Merzouga, Morocco",
       "alt": "The golden dunes of the Sahara at Merzouga in Morocco.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Merzouga, Dunes du Sahara, April 2005."
@@ -14579,7 +14584,7 @@ export const photoLibrary = {
       "source_page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_Temple_des_Pythons_(Ouidah).jpg", "creator": "Ji-Elle", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
       "sha256": "d1773f73222bfcbcaa7a7997113cb34c144224c3afbb9a51dc1f97486f1ef16c", "exact_subject": true, "subject": "Entrance of the Temple of Pythons, Ouidah, Benin",
       "alt": "The entrance to the Temple of Pythons in Ouidah in Benin.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Entrée du Temple des Pythons, Ouidah."
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "EntrÃ©e du Temple des Pythons, Ouidah."
     },
     "/images/editorial/ouidah-and-ganvie/market-at-ganvie-benin-dec-2017jpg.jpg": {
       "kind": "photograph", "slug": "ganvie-market", "local_path": "/images/editorial/ouidah-and-ganvie/market-at-ganvie-benin-dec-2017jpg.jpg",
@@ -14591,9 +14596,9 @@ export const photoLibrary = {
     "/images/editorial/ouidah-and-ganvie/ganvie-lake-village-lake-nokou-benin-02jpg.jpg": {
       "kind": "photograph", "slug": "ganvie-lake-village", "local_path": "/images/editorial/ouidah-and-ganvie/ganvie-lake-village-lake-nokou-benin-02jpg.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Ganvie,_Lake_Village,_Lake_Nokou%C3%A9,_Benin_02.jpg", "creator": "Asabiyya", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-26",
-      "sha256": "42987ba71af4274f1d57d937702a955d8dd1050715452565e59d8e9475a8ef7c", "exact_subject": true, "subject": "Ganvie lake village, Lake Nokoué, Benin",
-      "alt": "The stilt houses of Ganvie village on Lake Nokoué in Benin.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Ganvie, Lake Village, Lake Nokoué, Benin."
+      "sha256": "42987ba71af4274f1d57d937702a955d8dd1050715452565e59d8e9475a8ef7c", "exact_subject": true, "subject": "Ganvie lake village, Lake NokouÃ©, Benin",
+      "alt": "The stilt houses of Ganvie village on Lake NokouÃ© in Benin.", "property": false, "requires_attribution": true,
+      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Ganvie, Lake Village, Lake NokouÃ©, Benin."
     },
     "/images/editorial/tokeh-and-river-no2/tokeh-beachjpg.jpg": {
       "kind": "photograph", "slug": "tokeh-beach", "local_path": "/images/editorial/tokeh-and-river-no2/tokeh-beachjpg.jpg",
@@ -14685,7 +14690,7 @@ export const photoLibrary = {
       "source_page": "https://commons.wikimedia.org/wiki/File:Cape_Verde_Sal_Santa_Maria_square_M_Leitao.jpg", "creator": "Cayambe", "license": "CC BY-SA 3.0", "license_url": "https://creativecommons.org/licenses/by-sa/3.0/", "checked_at": "2026-11-27",
       "sha256": "2ce9438f207a9655310a390e8fae9669d94e7910433d27f577f3314ceebfc0ff", "exact_subject": true, "subject": "Santa Maria square, Sal, Cape Verde",
       "alt": "The Marcelo Leitao square in Santa Maria on Sal island, with its old windmill.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "Cape Verde, island of Sal: square Marcelo Leitão in Santa Maria, with an ancient windmill."
+      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "Cape Verde, island of Sal: square Marcelo LeitÃ£o in Santa Maria, with an ancient windmill."
     },
     "/images/editorial/sal-island-circuit-excursion/cape-verde-sal-espargos-squarejpg.jpg": {
       "kind": "photograph", "slug": "sal-island-circuit-excursion", "local_path": "/images/editorial/sal-island-circuit-excursion/cape-verde-sal-espargos-squarejpg.jpg",
@@ -14790,14 +14795,14 @@ export const photoLibrary = {
       "source_page": "https://commons.wikimedia.org/wiki/File:OL_PEJETA_conservancy_%C3%A0_Nanyuki_au_Kenya_06.jpg", "creator": "Kibengado", "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/", "checked_at": "2026-11-27",
       "sha256": "7a20756409e78daac050168fa1387c1ed4e464ff4f311ae35516c4385794c85b", "exact_subject": true, "subject": "Ol Pejeta Conservancy, Nanyuki",
       "alt": "Landscape inside Ol Pejeta Conservancy near Nanyuki, Kenya.", "property": false, "requires_attribution": false,
-      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "OL PEJETA conservancy à Nanyuki : Kenya"
+      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "OL PEJETA conservancy Ã  Nanyuki : Kenya"
     },
     "/images/editorial/nanyuki/ol-pejeta-conservancy-nanyuki-au-kenya-19jpg.jpg": {
       "kind": "photograph", "slug": "nanyuki", "local_path": "/images/editorial/nanyuki/ol-pejeta-conservancy-nanyuki-au-kenya-19jpg.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:OL_PEJETA_conservancy_%C3%A0_Nanyuki_au_Kenya_19.jpg", "creator": "Kibengado", "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/", "checked_at": "2026-11-27",
       "sha256": "43ca4b0e75a5791a246a60a9bd8eab22dedbcf5512112d363b44495b54655f4f", "exact_subject": true, "subject": "Ol Pejeta Conservancy, Nanyuki",
       "alt": "Wildlife habitat at Ol Pejeta Conservancy near Nanyuki.", "property": false, "requires_attribution": false,
-      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "OL PEJETA conservancy à Nanyuki : Kenya"
+      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "OL PEJETA conservancy Ã  Nanyuki : Kenya"
     },
     "/images/editorial/nanyuki/mtkenyajpg.jpg": {
       "kind": "photograph", "slug": "nanyuki", "local_path": "/images/editorial/nanyuki/mtkenyajpg.jpg",
@@ -14811,7 +14816,7 @@ export const photoLibrary = {
       "source_page": "https://commons.wikimedia.org/wiki/File:OL_PEJETA_conservancy_%C3%A0_Nanyuki_au_Kenya_34.jpg", "creator": "Kibengado", "license": "CC0", "license_url": "https://creativecommons.org/publicdomain/zero/1.0/", "checked_at": "2026-11-27",
       "sha256": "9a0f9f7ffc0cbc8805ddf91ff5e285cb80c77736152e0f7540010aa745e4fc90", "exact_subject": true, "subject": "Ol Pejeta Conservancy, Nanyuki",
       "alt": "Another view of Ol Pejeta Conservancy on the edge of Nanyuki.", "property": false, "requires_attribution": false,
-      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "OL PEJETA conservancy à Nanyuki : Kenya"
+      "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "OL PEJETA conservancy Ã  Nanyuki : Kenya"
     },
     "/images/editorial/arusha/one-of-the-arusha-city-viewjpg.jpg": {
       "kind": "photograph", "slug": "arusha", "local_path": "/images/editorial/arusha/one-of-the-arusha-city-viewjpg.jpg",
@@ -14948,7 +14953,7 @@ export const photoLibrary = {
     },
     "/images/editorial/sal-destination/piscina-natural-da-buracona-na-ilha-do-saljpg.JPG": {
       "kind": "photograph", "slug": "sal", "local_path": "/images/editorial/sal-destination/piscina-natural-da-buracona-na-ilha-do-saljpg.JPG",
-      "source_page": "https://commons.wikimedia.org/wiki/File:Piscina_natural_da_buracona_na_ilha_do_sal.JPG", "creator": "Adrião", "license": "CC BY 3.0", "license_url": "https://creativecommons.org/licenses/by/3.0/", "checked_at": "2026-11-27",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Piscina_natural_da_buracona_na_ilha_do_sal.JPG", "creator": "AdriÃ£o", "license": "CC BY 3.0", "license_url": "https://creativecommons.org/licenses/by/3.0/", "checked_at": "2026-11-27",
       "sha256": "5a62a2d151eaef5b51e7ca624253b50bd9513c88a18355cdc2c1e6b80efd6ee5", "exact_subject": true, "subject": "Buracona rock pool, Sal",
       "alt": "The natural rock pool at Buracona on Sal island.", "property": false, "requires_attribution": true,
       "changes": "Wikimedia Commons thumbnail resized to 1600px wide; no other edits.", "exact_subject_evidence": "Piscina natural chamada \"buracona\", na ilha do Sal, em Cabo Verde."
@@ -15134,8 +15139,8 @@ export const photoLibrary = {
       "sha256": "81fbd96c2630921e5b58c59e9f5ff5ac76a80617378341ec1af6465385682570", "exact_subject": false, "subject": "A troop of elephants moving through Amboseli National Park",
       "alt": "A troop of elephants moves gently across the Amboseli National Park plains.", "property": false, "requires_attribution": false,
       "changes": "Wikimedia Commons thumbnail resized to 1200 pixels wide; no other edits.", "exact_subject_evidence": "Commons file title and description place a troop of elephants on the Amboseli National Park plains."
-    }
-  },
+    },
+    "/images/editorial/tokeh-river-number-two/tokeh-beach.jpg": {"kind":"photograph","slug":"tokeh-river-number-two","local_path":"/images/editorial/tokeh-river-number-two/tokeh-beach.jpg","source_page":"https://commons.wikimedia.org/wiki/File:Tokeh_Beach.jpg","creator":"Lars Bessel","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","checked_at":"2026-12-24","sha256":"a7ba7b9fa4a991b76e136c7536cc17a7209dea8f6624b4b2eedcb37743bd8856","subject":"Tokeh Beach, Freetown Peninsula, Sierra Leone","exact_subject":true,"alt":"Tokeh Beach on the Freetown Peninsula, Sierra Leone.","property":false,"requires_attribution":true,"changes":"Original Commons JPEG; no edits.","width":3264,"height":2448,"exact_subject_evidence":"Exact Tokeh Beach subject; original file and CC BY-SA 4.0 source verified."},},
   "listings": {
     "attractions": {
       "kwame-nkrumah-memorial-park": {
@@ -15222,7 +15227,7 @@ export const photoLibrary = {
       },
       "cape-town": {
         "hero_image_url": "/images/editorial/cape-town-attraction/castle-of-good-hope-2017.jpg",
-        "hero_image_alt": "The Castle of Good Hope’s stone bastions and moat reflect its 17th-century Cape Town setting.",
+        "hero_image_alt": "The Castle of Good Hopeâ€™s stone bastions and moat reflect its 17th-century Cape Town setting.",
         "replaces": [
           "/images/stock/destinations/cape-town.jpg"
         ],
@@ -15375,7 +15380,7 @@ export const photoLibrary = {
       },
       "ouidah-and-ganvie": {
         "hero_image_url": "/images/stock/destinations/ouidah-and-ganvie.jpg",
-        "hero_image_alt": "Benin village on water Ganvié",
+        "hero_image_alt": "Benin village on water GanviÃ©",
         "replaces": [
           "/images/stock/destinations/ouidah-and-ganvie.jpg"
         ],
@@ -15645,7 +15650,7 @@ export const photoLibrary = {
       },
       "benin": {
         "hero_image_url": "/images/editorial/benin-country/ganvie-village.jpg",
-        "hero_image_alt": "The stilt village of Ganvié on Lake Nokoué in Benin.",
+        "hero_image_alt": "The stilt village of GanviÃ© on Lake NokouÃ© in Benin.",
         "replaces": [
           "C:/Program Files/Git/images/stock/destinations/ouidah-and-ganvie.jpg"
         ],
@@ -16365,7 +16370,7 @@ export const photoLibrary = {
       },
       "les-paletuviers": {
         "hero_image_url": "",
-        "hero_image_alt": "Les Palétuviers Boutique Hotel",
+        "hero_image_alt": "Les PalÃ©tuviers Boutique Hotel",
         "replaces": [
           "/images/stock/destinations/sine-saloum-delta.jpg"
         ],
@@ -16414,7 +16419,7 @@ export const photoLibrary = {
       },
       "mount-nelson-a-belmond-hotel": {
         "hero_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mount_Nelson_Hotel.jpg/1280px-Mount_Nelson_Hotel.jpg",
-        "hero_image_alt": "Mount Nelson, A Belmond Hotel — property photograph 1",
+        "hero_image_alt": "Mount Nelson, A Belmond Hotel â€” property photograph 1",
         "replaces": [
           "/images/stock/destinations/cape-town.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mount_Nelson_Hotel.jpg/1280px-Mount_Nelson_Hotel.jpg"
@@ -16536,7 +16541,7 @@ export const photoLibrary = {
       },
       "victoria-falls-hotel": {
         "hero_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Victoria_Falls_Hotel.jpg/1280px-The_Victoria_Falls_Hotel.jpg",
-        "hero_image_alt": "The Victoria Falls Hotel — property photograph 1",
+        "hero_image_alt": "The Victoria Falls Hotel â€” property photograph 1",
         "replaces": [
           "/images/stock/destinations/victoria-falls.jpg",
           "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Victoria_Falls_Hotel.jpg/1280px-The_Victoria_Falls_Hotel.jpg"
@@ -16758,7 +16763,7 @@ export const photoLibrary = {
       },
       "kampala": {
         "hero_image_url": "/images/editorial/kampala/kampala-city-view-pexels-39554460.jpeg",
-        "hero_image_alt": "An elevated view across Kampala’s dense central buildings and skyline.",
+        "hero_image_alt": "An elevated view across Kampalaâ€™s dense central buildings and skyline.",
         "replaces": [],
         "gallery": [
           "/images/editorial/kampala/kampala-city-view-pexels-39554460.jpeg",
