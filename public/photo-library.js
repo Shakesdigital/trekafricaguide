@@ -2967,7 +2967,7 @@ export const photoLibrary = {
       "sha256": "3474a19f7328805fb6aa86b4f2201afc047234fe994bd55ef1cafe11456a19fd",
       "exact_subject": true,
       "subject": "Djanet And Tassili",
-      "alt": "Djanet region (Tassili, Algeria)",
+      "alt": "A Hoggar landscape from the Tassili heights in Algeria.",
       "property": false
     },
     "/images/stock/starter/amboseli-national-park.jpg": {

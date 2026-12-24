@@ -1714,9 +1714,11 @@
       "terres-touareg-guest-house"
     ],
     "travel_insight_slugs": [],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/stock/destinations/djanet-and-tassili.jpg",
+    "hero_image_alt": "A Hoggar landscape from the Tassili heights in Algeria.",
+    "gallery": [
+      "/images/stock/destinations/djanet-and-tassili.jpg"
+    ],
     "last_researched": "2026-11-20",
     "research_sources": [
       {
