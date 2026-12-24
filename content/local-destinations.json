@@ -1026,6 +1026,11 @@
         "url": "https://trekafricaguide.com/attractions/volcanoes-national-park/",
         "checked_at": "2026-11-11"
       }
+    ],
+    "hero_image_url": "/images/editorial/volcanoes-national-park-attraction/musanze-volcano-peak-tamrat-touloumon.jpg",
+    "hero_image_alt": "A forested volcano rises over green Musanze fields with grazing cattle under storm clouds.",
+    "gallery": [
+      "/images/editorial/volcanoes-national-park-attraction/musanze-volcano-peak-tamrat-touloumon.jpg"
     ]
   },
   {
@@ -1781,9 +1786,11 @@
       "choose-cape-town-base-by-outings",
       "table-mountain-weather-cableway-or-hike"
     ],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/editorial/kruger-attraction/elephant-graham-hunt.jpg",
+    "hero_image_alt": "Elephant among trees and brush in Kruger National Park",
+    "gallery": [
+      "/images/editorial/kruger-attraction/elephant-graham-hunt.jpg"
+    ],
     "last_researched": "2026-12-05",
     "research_sources": [
       {
@@ -2217,9 +2224,11 @@
       "governors-camp"
     ],
     "travel_insight_slugs": [],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/stock/destinations/maasai-mara.jpg",
+    "hero_image_alt": "Acacia tree on Maasai Mara landscape, Kenya",
+    "gallery": [
+      "/images/stock/destinations/maasai-mara.jpg"
+    ],
     "sort_order": 29,
     "status": "published",
     "last_researched": "2026-12-02",
@@ -2333,9 +2342,11 @@
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
     "show_activity_booking_offers": true,
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/editorial/unguja/stone-town-lane-2002.jpg",
+    "hero_image_alt": "Narrow lane between Stone Town buildings, photographed in February 2002",
+    "gallery": [
+      "/images/editorial/unguja/stone-town-lane-2002.jpg"
+    ],
     "sort_order": 32,
     "status": "published",
     "last_researched": "2026-12-16",
@@ -2548,9 +2559,11 @@
     "activity_slugs": [],
     "accommodation_slugs": [],
     "travel_insight_slugs": [],
-    "hero_image_url": "",
-    "hero_image_alt": "",
-    "gallery": [],
+    "hero_image_url": "/images/editorial/morocco-country/merzouga-dunes-francesco-ungaro.jpg",
+    "hero_image_alt": "Curving sand dunes cast long shadows near Merzouga at sunset.",
+    "gallery": [
+      "/images/editorial/morocco-country/merzouga-dunes-francesco-ungaro.jpg"
+    ],
     "last_researched": "2026-12-23",
     "research_sources": [
       {
