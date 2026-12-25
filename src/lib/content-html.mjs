@@ -8,6 +8,12 @@ export function safeExternalUrl(value) {
   } catch { return ''; }
 }
 
+function safeImageUrl(value) {
+  const raw = String(value || '').trim();
+  if (raw.startsWith('/') && !raw.startsWith('//') && !raw.includes('\\') && !/[\u0000-\u001f]/.test(raw)) return raw;
+  return safeExternalUrl(raw);
+}
+
 const ALLOWED_TAGS = [
   'p',
   'br',
@@ -37,9 +43,9 @@ export function sanitizeRichText(value, { allowImages = false } = {}) {
     },
     allowedSchemes: ['http', 'https', 'mailto'],
     allowedSchemesByTag: { img: ['http', 'https'] },
-    exclusiveFilter: (frame) => frame.tag === 'img' && (!safeExternalUrl(frame.attribs.src) || ++imageCount > 17),
+    exclusiveFilter: (frame) => frame.tag === 'img' && (!safeImageUrl(frame.attribs.src) || ++imageCount > 17),
     transformTags: {
-      img: (tagName, attribs) => ({ tagName, attribs: { src: safeExternalUrl(attribs.src), alt: attribs.alt || '', loading: 'lazy', decoding: 'async' } }),
+      img: (tagName, attribs) => ({ tagName, attribs: { src: safeImageUrl(attribs.src), alt: attribs.alt || '', loading: 'lazy', decoding: 'async' } }),
       a: (tagName, attribs) => {
         if (!isAllowedHref(attribs.href)) return { tagName, attribs: {} };
         const original = attribs.href;
