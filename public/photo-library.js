@@ -13716,9 +13716,9 @@ export const photoLibrary = {
     "/images/editorial/benin-country/ganvie-village.jpg": {
       "kind": "photograph", "slug": "ganvie-village", "local_path": "/images/editorial/benin-country/ganvie-village.jpg",
       "source_page": "https://commons.wikimedia.org/wiki/File:Benin_village_on_water_Ganvié.jpg", "creator": "Dr. Ondřej Havelka", "license": "CC BY-SA 4.0", "license_url": "https://creativecommons.org/licenses/by-sa/4.0/", "checked_at": "2026-11-25",
-      "sha256": "73a6e09ab38762d110e65b7245a0020ed6cf02dc9ac215e29301caca077dde70", "exact_subject": true, "subject": "Ganvié village on water, Benin",
+      "sha256": "320624de9299610471ec97c6e76dc9befe9e72164ccebebcb74a32f53f09a37d", "exact_subject": true, "subject": "Ganvié village on water, Benin",
       "alt": "The stilt village of Ganvié on Lake Nokoué in Benin.", "property": false, "requires_attribution": true,
-      "changes": "Wikimedia Commons thumbnail resized to 1200px wide; no other edits.", "exact_subject_evidence": "Benin village on water, Ganvié."
+      "changes": "Original 2448×1244 JPEG; no edits.", "exact_subject_evidence": "Benin village on water, Ganvié."
     },
     "/images/editorial/benin-country/mono-river-pirogue.jpg": {
       "kind": "photograph", "slug": "mono-river-pirogue", "local_path": "/images/editorial/benin-country/mono-river-pirogue.jpg",
