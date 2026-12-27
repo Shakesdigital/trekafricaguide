@@ -404,13 +404,14 @@
           "checked_at": "2026-12-20"
         }
       ],
-      "last_researched": "2026-12-20",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "",
       "nearby_stay_options": [],
       "featured": false,
       "sort_order": 38,
       "status": "published",
-      "published_at": "2026-12-20T12:00:00+03:00"
+      "published_at": "2026-12-20T12:00:00+03:00",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for Chobe National Park is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.botswanatourism.co.bw/explore/chobe-national-park\">Check the cited site or booking information for Chobe National Park</a>.</p>"
     },
     {
       "slug": "bwindi-impenetrable-national-park",
@@ -813,7 +814,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for cape town is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.sanparks.org/parks/table-mountain/what-to-do/attractions\">Check the cited site or booking information for cape town</a>.</p>"
     },
     {
       "slug": "cairo-and-giza",
@@ -915,7 +917,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for sahara dunes is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.visitmorocco.com/fr/idees-de-voyage/escale-du-desert\">Check the cited site or booking information for sahara dunes</a>.</p>"
     },
     {
       "slug": "tunis-and-sidi-bou-said",
@@ -946,7 +949,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-11-06"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for tunis and sidi bou said is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.discovertunisia.com/en/discover/around-carthage-and-sidi-bou-said\">Check the cited site or booking information for tunis and sidi bou said</a>.</p>"
     },
     {
       "slug": "djanet-and-tassili",
@@ -1011,7 +1015,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for lalibela is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://whc.unesco.org/en/list/18\">Check the cited site or booking information for lalibela</a>.</p>"
     },
     {
       "slug": "cape-coast-kakum",
@@ -1090,7 +1095,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for ouidah and ganvie is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://benintourisme.bj/villes/ouidah/\">Check the cited site or booking information for ouidah and ganvie</a>.</p>"
     },
     {
       "slug": "namib-desert",
@@ -1117,14 +1123,15 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11",
+      "last_researched": "2026-12-27",
       "nearby_stay_options": [
         {
           "name": "Desert Quiver Camp",
           "url": "https://www.desertquivercamp.com/",
           "description": "Air-conditioned self-catering chalets five kilometres from the Sesriem entrance. Positioning: Midrange self-catering; check current rates and inclusions directly."
         }
-      ]
+      ],
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for namib desert is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.nwr.com.na/resorts/sossus-dune-lodge/\">Check the cited site or booking information for namib desert</a>.</p>"
     },
     {
       "slug": "okavango-delta",
@@ -1258,7 +1265,8 @@
       "traveler_feedback": "Tripadvisor traveler perspectives checked 27 October 2026: visitors writing in July and September 2025 described Buracona’s blue light effect as most striking around midday; one island-circuit visitor wanted more time at the stop, while another reviewer mentioned queues and difficulty finding the turnoff from Palmeira. These are individual experiences and may not reflect current operations. No aggregate Sal Island rating, review total or firsthand visit is claimed.",
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-27"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for sal island is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://turismo.cv/page/sal\">Check the cited site or booking information for sal island</a>.</p>"
     },
     {
       "slug": "sine-saloum-delta",
@@ -1303,7 +1311,7 @@
       "rating": null,
       "review_count": 0,
       "traveler_feedback": "Tripadvisor traveler perspectives checked 19 October 2026: a visitor's review written 22 April 2025 praised the mangrove and bird scenery and a lunch stop over the water; a review written 15 November 2024 found the boat noisy for birdwatching and the route between stops repetitive. These individual accounts offer questions to ask about route length, motor noise and opportunities for quiet observation, not a guarantee of wildlife or service. No aggregate rating or firsthand visit is claimed.",
-      "last_researched": "2026-10-19",
+      "last_researched": "2026-12-27",
       "hero_image_url": "/images/editorial/sine-saloum/mangrove-channel.jpg",
       "hero_image_alt": "Dense mangroves meet open water in Saloum Delta National Park.",
       "gallery": [
@@ -1313,7 +1321,8 @@
         "/images/editorial/sine-saloum/saloum-birds-in-flight.jpg",
         "/images/editorial/sine-saloum/missirah-delta-shoreline.jpg",
         "/images/editorial/sine-saloum/saloum-shore-crab.jpg"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for sine saloum delta is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://whc.unesco.org/en/list/1359/\">Check the cited site or booking information for sine saloum delta</a>.</p>"
     },
     {
       "slug": "tokeh-and-river-no2",
@@ -1340,7 +1349,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for tokeh and river no2 is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.visitsierraleone.org/river-number-2/\">Check the cited site or booking information for tokeh and river no2</a>.</p>"
     },
     {
       "slug": "zanzibar",
@@ -1367,7 +1377,8 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for zanzibar is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.zanzibartourism.go.tz/\">Check the cited site or booking information for zanzibar</a>.</p>"
     },
     {
       "slug": "nyungwe-national-park",
@@ -1519,7 +1530,7 @@
       "published_at": "2026-10-16T16:00:00Z",
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-16",
+      "last_researched": "2026-12-27",
       "hero_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Jozani_Forest_at_Jozani_Chwaka_Bay_National_Park%2C_Kusini_DC%2C_South_Zanzibar%2C_Tanzania.jpg/1280px-Jozani_Forest_at_Jozani_Chwaka_Bay_National_Park%2C_Kusini_DC%2C_South_Zanzibar%2C_Tanzania.jpg",
       "hero_image_alt": "Jozani Forest at Jozani Chwaka Bay National Park, Kusini DC, South Zanzibar, Tanzania",
       "gallery": [
@@ -1530,7 +1541,8 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_19.jpg/1280px-Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_19.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_07.jpg/1280px-Colobo_rojo_de_Zanz%C3%ADbar_%28Piliocolobus_kirkii%29%2C_parque_nacional_de_la_Bah%C3%ADa_Jozani_Chwaka%2C_Zanz%C3%ADbar%2C_Tanzania%2C_2024-06-02%2C_DD_07.jpg"
       ],
-      "traveler_feedback": "Tripadvisor reviews retrieved on 16 October 2026 show differing experiences. A review by angeliki achillles, posted 4 May 2026 about an April visit, praised the guide and mangroves. Michela P, writing on 30 June 2026, felt the visit was too brief for its cost. These individual opinions suggest asking about the planned walking time and inclusions; they are not a representative survey or confirmation of current prices. No rating has been assigned to this guide."
+      "traveler_feedback": "Tripadvisor reviews retrieved on 16 October 2026 show differing experiences. A review by angeliki achillles, posted 4 May 2026 about an April visit, praised the guide and mangroves. Michela P, writing on 30 June 2026, felt the visit was too brief for its cost. These individual opinions suggest asking about the planned walking time and inclusions; they are not a representative survey or confirmation of current prices. No rating has been assigned to this guide.",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for Jozani Forest is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://maliasilismz.go.tz/index.php\">Check the cited site or booking information for Jozani Forest</a>.</p>"
     },
     {
       "slug": "elmina-castle",
@@ -1707,11 +1719,12 @@
         }
       ],
       "traveler_feedback": "One Tripadvisor visitor who went in August 2025 and posted on 2 September described the site as well marked and the museum collection as worthwhile, but said the shop and restaurant were basic and advised against relying on them for lunch. This is one individual report, not a guarantee of current facilities or conditions.",
-      "last_researched": "2026-10-23",
+      "last_researched": "2026-12-27",
       "featured": false,
       "sort_order": 29,
       "published_at": "2026-10-23",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for Great Zimbabwe National Monument is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://whc.unesco.org/en/list/364/\">Check the cited site or booking information for Great Zimbabwe National Monument</a>.</p>"
     },
     {
       "region_id": 14,
@@ -1764,11 +1777,12 @@
         }
       ],
       "traveler_feedback": "",
-      "last_researched": "2026-11-27",
+      "last_researched": "2026-12-27",
       "featured": false,
       "sort_order": 30,
       "published_at": "2026-11-27",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for Kilimanjaro National Park is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.tanzaniaparks.go.tz/nationalparks/kilimanjaro\">Check the cited site or booking information for Kilimanjaro National Park</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2057,11 +2071,12 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-12-14",
+      "last_researched": "2026-12-27",
       "featured": false,
       "sort_order": 35,
       "published_at": "2026-12-14",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Admission budget status (USD; checked 27 December 2026).</strong> A reliable current per-visitor USD admission amount for Sossusvlei is not confirmed in the sources assembled for this guide, so no amount is guessed here. Ask the site authority or your operator for the applicable ticket and visitor category, then confirm whether the charge covers only admission or also any local guide, vehicle, activity, conservation fee or tax. Transport, accommodation and meals should be budgeted separately unless explicitly included in a written package. <a href=\"https://www.meft.gov.na/national-parks/namib-naukluft-park/224\">Check the cited site or booking information for Sossusvlei</a>.</p>"
     },
     {
       "slug": "akagera-national-park",
@@ -2130,7 +2145,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Fairmont Mount Kenya Safari Club, Nanyuki, Kenya",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.fairmont.com/en/hotels/nanyuki/fairmont-mount-kenya-safari-club.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Fairmont Mount Kenya Safari Club has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.fairmont.com/en/hotels/nanyuki/fairmont-mount-kenya-safari-club.html\">Request or check a current rate for Fairmont Mount Kenya Safari Club</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2219,7 +2234,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Camp Okavango",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://desertdelta.com/camps/camp-okavango/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Camp Okavango has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://desertdelta.com/camps/camp-okavango/\">Request or check a current rate for Camp Okavango</a>.</p>"
     },
     {
       "region_id": 15,
@@ -2261,7 +2276,7 @@
       "gallery": [
         "/images/stock/starter/casa-del-papa.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.casadelpapa.com/fr\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Casa del Papa Resort & Spa has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.casadelpapa.com/fr\">Request or check a current rate for Casa del Papa Resort & Spa</a>.</p>"
     },
     {
       "region_id": 17,
@@ -2299,7 +2314,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Dar Saïd",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.darsaid.com.tn/en/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Dar Saïd has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.darsaid.com.tn/en/\">Request or check a current rate for Dar Saïd</a>.</p>"
     },
     {
       "region_id": 17,
@@ -2337,7 +2352,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Desert Luxury Camp",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://desertluxurycamp.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Desert Luxury Camp has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://desertluxurycamp.com/\">Request or check a current rate for Desert Luxury Camp</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2387,7 +2402,7 @@
         "/images/editorial/emerson-spice/emerson-spice-i.jpg",
         "/images/editorial/emerson-spice/emerson-spice-ii.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://emersonspice.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Emerson Spice has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://emersonspice.com/\">Request or check a current rate for Emerson Spice</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2473,7 +2488,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Hilton Cabo Verde Sal Resort",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.hilton.com/en/hotels/sidcvhi-hilton-cabo-verde-sal-resort/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Hilton Cabo Verde Sal Resort has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.hilton.com/en/hotels/sidcvhi-hilton-cabo-verde-sal-resort/\">Request or check a current rate for Hilton Cabo Verde Sal Resort</a>.</p>"
     },
     {
       "region_id": 16,
@@ -2516,7 +2531,7 @@
       "gallery": [
         "/images/stock/starter/kruger-shalati.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.krugershalati.co.za/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Kruger Shalati — The Train on the Bridge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.krugershalati.co.za/\">Request or check a current rate for Kruger Shalati — The Train on the Bridge</a>.</p>"
     },
     {
       "region_id": 15,
@@ -2555,7 +2570,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Les Palétuviers Boutique Hotel",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://lespaletuviers.com/nl/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Les Palétuviers Boutique Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://lespaletuviers.com/nl/\">Request or check a current rate for Les Palétuviers Boutique Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2592,7 +2607,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Maribela Hotel",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/et/maribela-lalibela.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Maribela Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/et/maribela-lalibela.en-gb.html\">Request or check a current rate for Maribela Hotel</a>.</p>"
     },
     {
       "region_id": 17,
@@ -2640,7 +2655,7 @@
         "/images/editorial/marriott-mena-house-cairo/meeting-room.jpg",
         "/images/editorial/marriott-mena-house-cairo/columned-interior.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/overview/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Marriott Mena House, Cairo has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/overview/\">Request or check a current rate for Marriott Mena House, Cairo</a>.</p>"
     },
     {
       "region_id": 16,
@@ -2758,7 +2773,7 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/AHI_Treasures_of_Southern_Africa_C_067_%28556015420%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_067_%28556015420%29.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/AHI_Treasures_of_Southern_Africa_C_069_%28556015856%29.jpg/1280px-AHI_Treasures_of_Southern_Africa_C_069_%28556015856%29.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.belmond.com/en/hotels/africa/south-africa/mount-nelson-cape-town\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Mount Nelson, A Belmond Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.belmond.com/en/hotels/africa/south-africa/mount-nelson-cape-town\">Request or check a current rate for Mount Nelson, A Belmond Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2799,7 +2814,7 @@
       "gallery": [
         "/images/stock/starter/ol-tukai-lodge-amboseli.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://oltukailodge.com/book-your-stay-at-ol-tukai-lodge/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Ol Tukai Lodge Amboseli has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://oltukailodge.com/book-your-stay-at-ol-tukai-lodge/\">Request or check a current rate for Ol Tukai Lodge Amboseli</a>.</p>"
     },
     {
       "region_id": 14,
@@ -2861,7 +2876,7 @@
         "/images/editorial/paraa-safari-lodge/guest-room.jpg"
       ],
       "traveler_feedback": "Tripadvisor reports checked 20 October 2026 show why room-specific confirmation matters during the refurbishment. A family reviewing an August 2026 stay praised a modern, comfortable room and attentive staff, including help with dietary needs, but said the shower left the bathroom floor wet. A July 2026 guest described refurbished and older rooms as differing in condition. A late-August guest reported that several shared areas were unavailable; management replied that the work was phased and that the old pool was being replaced. These are individual, conflicting experiences rather than a representative survey or a promise of current conditions. Confirm the exact room and operating facilities directly before booking.",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://paraalodge.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Paraa Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://paraalodge.com/\">Request or check a current rate for Paraa Safari Lodge</a>.</p>"
     },
     {
       "region_id": 17,
@@ -2901,7 +2916,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Rosemary Marrakech",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://rosemarymarrakech.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Rosemary Marrakech has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://rosemarymarrakech.com/\">Request or check a current rate for Rosemary Marrakech</a>.</p>"
     },
     {
       "region_id": 15,
@@ -2962,7 +2977,7 @@
       "hero_image_alt": "Ridge Royal Hotel",
       "gallery": [],
       "traveler_feedback": "On Tripadvisor, a family reviewer who stayed in July 2026 praised the room cleanliness, staff and the hotel as a base for Cape Coast-area sightseeing; the review also described the journeys to the castles and Kakum as separate drives. Another guest who stayed in August 2026 highlighted the spacious room and Ghanaian decor. These are individual accounts, not a guarantee of service or journey time. A March 2025 reviewer reported slow lunch and dinner service and said a beach shuttle they had used before was no longer running, so confirm current meal timing and transport with the hotel. Read the <a href=\"https://www.tripadvisor.com/Hotel_Review-g303866-d12676020-Reviews-Ridge_Royal_Hotel-Cape_Coast_Central_Region.html\">dated Tripadvisor reviews</a> for context.",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/gh/ridge-royal-cape-coast.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Ridge Royal Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/gh/ridge-royal-cape-coast.en-gb.html\">Request or check a current rate for Ridge Royal Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3000,7 +3015,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Wilderness Sabyinyo",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.wildernessdestinations.com/africa/rwanda/volcanoes-national-park/sabyinyo-lodge\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Wilderness Sabyinyo has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.wildernessdestinations.com/africa/rwanda/volcanoes-national-park/sabyinyo-lodge\">Request or check a current rate for Wilderness Sabyinyo</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3038,7 +3053,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Gorilla Forest Lodge, an A&K Sanctuary",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.abercrombiekent.com/stays/safari-lodges/gorilla-forest-lodge\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Gorilla Forest Lodge, an A&K Sanctuary has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.abercrombiekent.com/stays/safari-lodges/gorilla-forest-lodge\">Request or check a current rate for Gorilla Forest Lodge, an A&K Sanctuary</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3100,7 +3115,7 @@
       "gallery": [
         "/images/stock/starter/serengeti-serena-safari-lodge.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.serenahotels.com/serengeti\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Serengeti Serena Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.serenahotels.com/serengeti\">Request or check a current rate for Serengeti Serena Safari Lodge</a>.</p>"
     },
     {
       "region_id": 16,
@@ -3177,7 +3192,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Terres Touareg Guest House",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.terres-touareg.com/en/guest-house/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Terres Touareg Guest House has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.terres-touareg.com/en/guest-house/\">Request or check a current rate for Terres Touareg Guest House</a>.</p>"
     },
     {
       "region_id": 15,
@@ -3215,7 +3230,7 @@
       "hero_image_url": "",
       "hero_image_alt": "The Place Resort, Tokeh",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.stayattheplace.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for The Place Resort, Tokeh has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.stayattheplace.com/\">Request or check a current rate for The Place Resort, Tokeh</a>.</p>"
     },
     {
       "region_id": 16,
@@ -3270,7 +3285,7 @@
         "/images/editorial/victoria-falls-hotel/hotel-kitchen-chefs-2019.jpg",
         "/images/editorial/victoria-falls-hotel/hotel-branded-tableware-2012.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.victoriafallshotel.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for The Victoria Falls Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.victoriafallshotel.com/\">Request or check a current rate for The Victoria Falls Hotel</a>.</p>"
     },
     {
       "slug": "red-chilli-rest-camp",
@@ -3374,7 +3389,7 @@
         "/images/editorial/buhoma-community-rest-camp/usaid-26421439078.jpg"
       ],
       "traveler_feedback": "The exact Booking.com listing checked on 16 October 2026 displayed no review score and was not accepting reservations. That provides too little evidence for a reliable guest-consensus summary. We have therefore not assigned a rating, invented traveler quotations or transferred reviews from the similarly named Buhoma Lodge or Haven Lodge. Ask for recent room photographs and details of bathrooms, meals and transfers when comparing this stay; the community background describes its ownership model, not a guarantee of an individual guest experience.",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://buhomacommunityrestcamp.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Buhoma Community Rest Camp has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://buhomacommunityrestcamp.com/\">Request or check a current rate for Buhoma Community Rest Camp</a>.</p>"
     },
     {
       "slug": "desert-quiver-camp",
@@ -3496,7 +3511,7 @@
         "/images/editorial/amboseli-serena-safari-lodge/property-4.jpg"
       ],
       "traveler_feedback": "Tripadvisor’s property-page summary, checked on 15 October 2026, highlights guest praise for cleanliness and maintained facilities. Booking.com’s indexed property summary also highlights attentive staff and the location for nature trips. These are platform summaries rather than a representative survey or a promise about every stay. Direct Booking.com retrieval required JavaScript verification, and individual stay dates were not available in the retrieved excerpts, so we do not reproduce a current rating or review count. Read recent detailed reviews for your room category, meal expectations and any service concerns before choosing a package.",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/ke/amboseli-serena-safari-lodge.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Amboseli Serena Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/ke/amboseli-serena-safari-lodge.en-gb.html\">Request or check a current rate for Amboseli Serena Safari Lodge</a>.</p>"
     },
     {
       "slug": "jollyboys-backpackers",
@@ -3552,7 +3567,7 @@
         }
       ],
       "last_researched": "2026-12-27",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.expedia.com/Livingstone-Hotels-Jollyboys-Backpackers.h14704528.Hotel-Information\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Jollyboys Backpackers has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.expedia.com/Livingstone-Hotels-Jollyboys-Backpackers.h14704528.Hotel-Information\">Request or check a current rate for Jollyboys Backpackers</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3615,7 +3630,7 @@
       "hero_image_url": "",
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/ug/fairway-amp-spa.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Fairway Boutique Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/ug/fairway-amp-spa.en-gb.html\">Request or check a current rate for Fairway Boutique Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3670,7 +3685,7 @@
       "hero_image_url": "",
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/ug/mountains-of-the-moon.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Mountains of the Moon Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/ug/mountains-of-the-moon.en-gb.html\">Request or check a current rate for Mountains of the Moon Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3726,7 +3741,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Kigali Serena Hotel",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/rw/kigali-serena.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Kigali Serena Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/rw/kigali-serena.en-gb.html\">Request or check a current rate for Kigali Serena Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3805,7 +3820,7 @@
       "featured": false,
       "sort_order": 131,
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://nyungwehotel.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Nyungwe Top View Hill Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://nyungwehotel.com/\">Request or check a current rate for Nyungwe Top View Hill Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3856,7 +3871,7 @@
       "hero_image_url": "",
       "hero_image_alt": "Nairobi Serena Hotel",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/ke/nairobi-serena.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Nairobi Serena Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/ke/nairobi-serena.html\">Request or check a current rate for Nairobi Serena Hotel</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3928,7 +3943,7 @@
         "/images/editorial/zanzibar-white-sand-luxury-villas/jambiani-dhow-race.jpg"
       ],
       "traveler_feedback": "No attributable dated guest reviews verified for this property at time of research; field omitted.",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/tz/white-sand-luxury-villas-amp-spa.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Zanzibar White Sand Luxury Villas & Spa has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/tz/white-sand-luxury-villas-amp-spa.en-gb.html\">Request or check a current rate for Zanzibar White Sand Luxury Villas & Spa</a>.</p>"
     },
     {
       "region_id": 15,
@@ -4069,7 +4084,7 @@
       "hero_image_url": "",
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://greatzimbabwehotels.com/\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Great Zimbabwe Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://greatzimbabwehotels.com/\">Request or check a current rate for Great Zimbabwe Hotel</a>.</p>"
     },
     {
       "region_id": 15,
@@ -4142,7 +4157,7 @@
       "traveler_feedback": "Booking.com aggregate, browser-verified 12 November 2026: 8.1/10 (Very good) from 116 reviews (Cleanliness 8.5, Comfort 8.6, Facilities 7.7, Location 9.0, Staff 8.9, Value 7.2, Free WiFi 7.2), with the location the standout category (9.0) and value the lowest. Recent guest comment cards: Mark (France) named front-desk, valet, breakfast/bar and laundry staff; Clara (United Kingdom) reported clean rooms and a helpful offer of a 2 p.m. late checkout; Jacqueline (United Kingdom) praised the 'huge breakfast buffet and a nice pool right in the centre of Accra'; Penn (US Virgin Islands) noted that after a while the breakfast and dinner options 'seem repetitive'. Tripadvisor aggregate via search index (checked 12 November 2026): 631 reviews, ranked #20 of 144 Accra hotels, rated 3 of 5. These are individual accounts and platform aggregates, not a guarantee of current service or food.",
       "status": "published",
       "published_at": null,
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/gh/accra-city-hotel.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Accra City Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/gh/accra-city-hotel.en-gb.html\">Request or check a current rate for Accra City Hotel</a>.</p>"
     },
     {
       "region_id": 16,
@@ -4219,7 +4234,7 @@
       "traveler_feedback": "No attributable dated guest reviews verified from independent platforms; operator testimonials on website note riverfront setting, boat cruises, elephant sightings, staff, food, and room comfort. Booking.com and Tripadvisor aggregates not independently verified this run — reader should confirm current ratings on the platforms.",
       "status": "published",
       "published_at": null,
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/bw/chobe-safari-lodge.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Chobe Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/bw/chobe-safari-lodge.en-gb.html\">Request or check a current rate for Chobe Safari Lodge</a>.</p>"
     },
     {
       "region_id": 16,
@@ -4282,7 +4297,7 @@
       "traveler_feedback": "No attributable dated guest reviews verified for this guide. Booking.com and Tripadvisor aggregates exist but are not reproduced here per site policy; compare current platform reviews directly.",
       "status": "published",
       "published_at": null,
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/bw/maun-lodge.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Maun Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/bw/maun-lodge.en-gb.html\">Request or check a current rate for Maun Lodge</a>.</p>"
     },
     {
       "region_id": 15,
@@ -4396,7 +4411,7 @@
       "hero_image_url": "",
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/zm/the-royal-livingstone.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Royal Livingstone Hotel by Anantara has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/zm/the-royal-livingstone.html\">Request or check a current rate for Royal Livingstone Hotel by Anantara</a>.</p>"
     },
     {
       "region_id": 16,
@@ -4458,7 +4473,7 @@
         "/images/editorial/president-hotel-bantry-bay/sea-point-view.jpg",
         "/images/editorial/president-hotel-bantry-bay/sea-point-aerial.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/za/president-cape-town.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for President Hotel has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/za/president-cape-town.en-gb.html\">Request or check a current rate for President Hotel</a>.</p>"
     },
     {
       "region_id": 17,
@@ -4512,7 +4527,7 @@
         "/images/editorial/steigenberger-hotel-el-tahrir-cairo/tahrir-square-cairo-the-egy-king.jpg",
         "/images/editorial/steigenberger-hotel-el-tahrir-cairo/tahrir-square-cairo-radoslaw-botev.jpg"
       ],
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/eg/steigenberger-el-tahrir.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Steigenberger Hotel El Tahrir Cairo has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/eg/steigenberger-el-tahrir.en-gb.html\">Request or check a current rate for Steigenberger Hotel El Tahrir Cairo</a>.</p>"
     },
     {
       "region_id": 15,
@@ -4563,7 +4578,7 @@
       "traveler_feedback": "No attributable dated guest reviews verified for this specific listing at research time. The property operates under the former Zambezi Sun Booking.com profile; direct review fetch is automation-blocked. Confirm recent guest experience directly with the operator or on the OTA platform for your dates.",
       "last_researched": "2026-12-27",
       "status": "published",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.booking.com/hotel/zm/zambezi-sun.en-gb.html\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Avani Victoria Falls Resort has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/zm/zambezi-sun.en-gb.html\">Request or check a current rate for Avani Victoria Falls Resort</a>.</p>"
     },
     {
       "region_id": 14,
@@ -4749,7 +4764,7 @@
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
       "published_at": "2026-12-04",
-      "cost_estimate": "<p><strong>Nightly cost estimate (USD; rate status checked 27 December 2026).</strong> The linked property or reservation page does not provide a stable, date-specific USD nightly amount that can be responsibly quoted here. Room type, travel dates, occupancy, meal plan and taxes may change the total; use the live quote for your dates rather than the broad price category shown elsewhere on this page. Before booking, ask the property to confirm the room price and currency, taxes and service charges, breakfast or other meals, transfers, cancellation terms, and any mandatory park, resort or conservation fees. Those inclusions and exclusions are not established by the public listing alone. <a href=\"https://www.serenahotels.com/ngorongoro\">View the property or booking page for a current quote</a>.</p>"
+      "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Ngorongoro Serena Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.serenahotels.com/ngorongoro\">Request or check a current rate for Ngorongoro Serena Safari Lodge</a>.</p>"
     },
     {
       "region_id": 14,
@@ -4887,7 +4902,7 @@
       "booking_url": "https://www.getyourguide.com/zanzibar-tsiti-l872/kameni-grad-vodjeni-istorijski-obilazak-grada-t566480/",
       "status": "published",
       "published_at": "2026-10-16T13:00:00Z",
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "research_sources": [
         {
           "label": "UNESCO: Stone Town of Zanzibar",
@@ -4904,9 +4919,15 @@
           "label": "Tanganyika Expeditions Stone Town route and dress guidance",
           "url": "https://www.tanganyika.com/userfiles/files/Stone-Town-City-Tour.pdf",
           "checked_at": "2026-10-24"
+        },
+        {
+          "label": "Cited provider or authority reviewed for pricing status, checked 27 December 2026",
+          "url": "https://www.getyourguide.com/zanzibar-tsiti-l872/kameni-grad-vodjeni-istorijski-obilazak-grada-t566480/",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Walk Stone Town’s lanes and market area with a guide, connecting its Indian Ocean history with the working town around you. Agree the interiors, meeting poin"
+      "meta_description": "Walk Stone Town’s lanes and market area with a guide, connecting its Indian Ocean history with the working town around you. Agree the interiors, meeting poin",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Stone Town historical walking tour is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/zanzibar-tsiti-l872/kameni-grad-vodjeni-istorijski-obilazak-grada-t566480/\">Check the cited provider or booking information for Stone Town historical walking tour</a>.</p>"
     },
     {
       "slug": "marrakech-medina-street-food-tour",
@@ -5018,7 +5039,8 @@
           "checked_at": "2026-10-24"
         }
       ],
-      "last_researched": "2026-10-24"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Victoria Falls Zambezi white-water rafting is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://wildhorizons.co.za/experiences/white-water-rafting-victoria-falls/\">Check the cited provider or booking information for Victoria Falls Zambezi white-water rafting</a>.</p>"
     },
     {
       "slug": "giza-pyramids-guided-tour",
@@ -5196,8 +5218,9 @@
           "checked_at": "2026-10-24"
         }
       ],
-      "last_researched": "2026-10-24",
-      "meta_description": "Climb Table Mountain with a guide on India Venster, a route involving hands-on scrambling. Plan for exposure, changing weather and a confirmed descent rather"
+      "last_researched": "2026-12-27",
+      "meta_description": "Climb Table Mountain with a guide on India Venster, a route involving hands-on scrambling. Plan for exposure, changing weather and a confirmed descent rather",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for table mountain guided hike is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/cape-town-l103/cape-town-table-mountain-hike-via-india-venster-t302403/\">Check the cited provider or booking information for table mountain guided hike</a>.</p>"
     },
     {
       "slug": "atlas-mountains-day-trip",
@@ -5493,13 +5516,14 @@
           "checked_at": "2026-10-27"
         }
       ],
-      "last_researched": "2026-10-27",
+      "last_researched": "2026-12-27",
       "source_url": "https://greatzimbabwehotels.com/great-zimbabwe-tour/",
       "featured": false,
       "sort_order": 15,
       "status": "published",
       "published_at": "2026-10-27",
-      "meta_description": "Plan a guided Great Zimbabwe visit across the Hill Complex, Great Enclosure and Valley Ruins, with current access, walking and meeting-point checks."
+      "meta_description": "Plan a guided Great Zimbabwe visit across the Hill Complex, Great Enclosure and Valley Ruins, with current access, walking and meeting-point checks.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Great Zimbabwe guided monument visit is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.nmmz.co.zw/southern-region-masvingo/\">Check the cited provider or booking information for Great Zimbabwe guided monument visit</a>.</p>"
     },
     {
       "slug": "murchison-falls-nile-launch-trip",
@@ -5885,7 +5909,7 @@
       "published_at": "2026-11-10",
       "featured": false,
       "sort_order": 95,
-      "last_researched": "2026-11-10",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "Users of the park on Tripadvisor (retrieved 16 October 2026, per the Jozani attraction ledger): angeliki achillles, posted 4 May 2026 about an April visit, praised the guide and the mangroves; Michela P, writing 30 June 2026, felt the visit was too brief for its cost. The verified GetYourGuide option listed 5/5 from 2 reviews — checked in a browser session 8 November 2026 and confirmed still listed on the platform’s Jozani category pages on 10 November 2026 — a sample too small to be representative, and ratings can change. Published reviews of one product are not a guarantee for the park as a whole.",
       "research_sources": [
         {
@@ -5914,7 +5938,8 @@
           "checked_at": "2026-11-10"
         }
       ],
-      "meta_description": "Plan a Jozani Forest guided walk on Unguja: the forest-and-mangrove route, the endemic red colobus, licensed guiding, transport from Stone Town or the east coast, and what to confirm before paying."
+      "meta_description": "Plan a Jozani Forest guided walk on Unguja: the forest-and-mangrove route, the endemic red colobus, licensed guiding, transport from Stone Town or the east coast, and what to confirm before paying.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Jozani Forest guided walk is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.tanzaniatourism.com/safari/jozani-chwaka-bay-national-park\">Check the cited provider or booking information for Jozani Forest guided walk</a>.</p>"
     },
     {
       "slug": "sossusvlei-guided-dune-excursion",
@@ -6083,7 +6108,7 @@
       "published_at": "2026-11-12",
       "featured": false,
       "sort_order": 97,
-      "last_researched": "2026-11-12",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "Tripadvisor traveler perspectives checked 19 October 2026: a visitor's review written 22 April 2025 praised the mangrove and bird scenery and a lunch stop over the water. A review written 15 November 2024 found the boat noisy for birdwatching and the route between stops repetitive. These individual accounts offer questions to ask about route length, motor noise and opportunities for quiet observation, not a guarantee of wildlife or service. No aggregate rating or firsthand visit is claimed. GetYourGuide shows 5/5 from 1 review (checked 2026-10-11) — sample too small to be representative.",
       "research_sources": [
         {
@@ -6112,7 +6137,8 @@
           "checked_at": "2026-11-12"
         }
       ],
-      "meta_description": "Plan a Sine Saloum Delta pirogue excursion from Toubacouta: bolong routes, shell middens, birdwatching, hosted villages, and why to arrange locally not from Dakar."
+      "meta_description": "Plan a Sine Saloum Delta pirogue excursion from Toubacouta: bolong routes, shell middens, birdwatching, hosted villages, and why to arrange locally not from Dakar.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Sine Saloum Delta pirogue excursion is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/dakar-l32481/dakar-saloum-islands-full-day-tour-with-lunch-drinks-t1243074/\">Check the cited provider or booking information for Sine Saloum Delta pirogue excursion</a>.</p>"
     },
     {
       "slug": "tunis-carthage-sidi-bou-said-guided-walk",
@@ -6150,7 +6176,7 @@
       "published_at": "2026-11-13",
       "featured": false,
       "sort_order": 98,
-      "last_researched": "2026-11-13",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "GetYourGuide displays 4.8/5 from 142 reviews on the t553079 listing (checked 2026-10-11 per attraction page). Individual reviews praise guide knowledge and the combined Carthage-Sidi Bou Said route; ratings can change. No firsthand visit or aggregate rating claimed.",
       "research_sources": [
         {
@@ -6184,7 +6210,8 @@
           "checked_at": "2026-11-06"
         }
       ],
-      "meta_description": "Plan a guided walk of Carthage's Antonine Baths and Magon Quarter, Sidi Bou Said village lanes, and the TGM coastal railway link. Confirm grouped ticket, opening hours and mobility needs."
+      "meta_description": "Plan a guided walk of Carthage's Antonine Baths and Magon Quarter, Sidi Bou Said village lanes, and the TGM coastal railway link. Confirm grouped ticket, opening hours and mobility needs.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Tunis, Carthage and Sidi Bou Said guided walk is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/en-gb/tunis-l304/tunis-medina-carthage-sidi-bousaid-private-trip-w-lunch-t553079/\">Check the cited provider or booking information for Tunis, Carthage and Sidi Bou Said guided walk</a>.</p>"
     },
     {
       "attraction_id": 64,
@@ -6210,7 +6237,7 @@
       "status": "published",
       "published_at": "2026-11-13",
       "sort_order": 99,
-      "last_researched": "2026-11-13",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "GetYourGuide aggregate, browser-verified 13 November 2026: 4.8/5 from 4,514 reviews (guide 4.9, transportation 4.7, value for money 4.8). Dated verified-booking reviews: Ana Monte (Germany), 11 November 2026 — wonderful day with guide Christian, but wished for more time with the sharks and the Blue Eye swim was not possible that day due to sea conditions; Sissi (Cape Verde), 9 November 2026 — many small places explored, recommends it over renting a car, professional and humorous guide, never pushy about purchases. Individual experiences, not guarantees; ratings can change.",
       "research_sources": [
         {
@@ -6239,7 +6266,8 @@
           "checked_at": "2026-11-13"
         }
       ],
-      "meta_description": "Plan a full-day guided Sal Island circuit: Santa Maria, Murdeira Bay, Palmeira, the Pedra de Lume salt crater and the Buracona Blue Eye, with stops, fees and season checks."
+      "meta_description": "Plan a full-day guided Sal Island circuit: Santa Maria, Murdeira Bay, Palmeira, the Pedra de Lume salt crater and the Buracona Blue Eye, with stops, fees and season checks.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Sal Island circuit excursion is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/santa-maria-cape-verde-l141321/cape-verde-6-hour-sal-experience-t268017/\">Check the cited provider or booking information for Sal Island circuit excursion</a>.</p>"
     },
     {
       "attraction_id": "repo:attractions:kwame-nkrumah-memorial-park",
@@ -6330,7 +6358,7 @@
       "published_at": "2026-11-15",
       "featured": false,
       "sort_order": 98,
-      "last_researched": "2026-12-22",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "<p>The exact GetYourGuide listing displayed 5/5 from two reviews when checked on 22 December 2026. This is a very small sample and can change; it is not a broad measure of service quality. Check current reviews, availability and booking terms on the product page.</p>",
       "research_sources": [
         {
@@ -6374,7 +6402,8 @@
           "checked_at": "2026-11-15"
         }
       ],
-      "meta_description": "Compare the seven-hour Cotonou Ouidah and Ganvié excursion with slower separate outings; check the memorial route, pirogue safety, sacred-site access and current Benin entry rules."
+      "meta_description": "Compare the seven-hour Cotonou Ouidah and Ganvié excursion with slower separate outings; check the memorial route, pirogue safety, sacred-site access and current Benin entry rules.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Ouidah and Ganvié heritage excursion is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/ganvie-l241520/explore-ganvie-ouidah-at-the-heart-of-history-and-traditions-t1144752/\">Check the cited provider or booking information for Ouidah and Ganvié heritage excursion</a>.</p>"
     },
     {
       "slug": "djanet-tassili-rock-art-expedition",
@@ -6469,7 +6498,7 @@
       "published_at": "2026-11-21",
       "featured": false,
       "sort_order": 100,
-      "last_researched": "2026-11-21",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "<p>No traveller review is available for a specific Tokeh/River Number Two coastal excursion product; GetYourGuide search for Sierra Leone, Freetown, Tokeh and River Number Two returned no published products on 21 November 2026. The NTB's peninsula beach activities list and the live attraction guide describe the experience as locally arranged. Confirm current arrangements, community fees and safety briefings directly with your host or accommodation before departure.</p>",
       "research_sources": [
         {
@@ -6509,7 +6538,8 @@
           "retrieval_note": "Search query returned no Sierra Leone coastal excursion products; honest no-booking-link state retained."
         }
       ],
-      "meta_description": "Plan a locally arranged Freetown Peninsula coastal excursion to River Number Two estuary and Tokeh Beach: agree tide windows, community guide, boat equipment and return plan before departure."
+      "meta_description": "Plan a locally arranged Freetown Peninsula coastal excursion to River Number Two estuary and Tokeh Beach: agree tide windows, community guide, boat equipment and return plan before departure.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Tokeh and River Number Two coastal excursion is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://tourism.gov.sl/beaches/\">Check the cited provider or booking information for Tokeh and River Number Two coastal excursion</a>.</p>"
     },
     {
       "slug": "rwenzori-mountains-trekking",
@@ -6613,7 +6643,7 @@
       "published_at": "2026-11-27",
       "featured": false,
       "sort_order": 101,
-      "last_researched": "2026-12-02",
+      "last_researched": "2026-12-27",
       "research_sources": [
         {
           "label": "Tanzania National Parks (TANAPA): Kilimanjaro National Park — park identity, Kibo as the 5,895 m summit objective, gazettement and UNESCO context; checked 27 November 2026 (park detail page is a JavaScript app; core facts corroborated via the TANAPA geopark page and UNESCO listing)",
@@ -6643,7 +6673,8 @@
       ],
       "meta_title": "Kilimanjaro Kibo Summit Trek: Routes, Guides and Planning | Trek Africa Guide",
       "meta_description": "Plan a Kilimanjaro Kibo summit trek: the non-technical multi-day climb to 5,895 m, licensed-guide and operator booking, acclimatisation, and what to confirm before you pay a deposit.",
-      "traveler_feedback": "GetYourGuide reviews for Kilimanjaro multi-day treks highlight the importance of route choice (Lemosho, Machame, Marangu, Rongai), acclimatisation days, and operator support. Ratings vary by operator; confirm current guide team and evacuation plan."
+      "traveler_feedback": "GetYourGuide reviews for Kilimanjaro multi-day treks highlight the importance of route choice (Lemosho, Machame, Marangu, Rongai), acclimatisation days, and operator support. Ratings vary by operator; confirm current guide team and evacuation plan.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Kilimanjaro Kibo summit trek is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/en-gb/kilimanjaro-national-park-l1202/5-day-kilimanjaro-climb-marangu-route-t1112253/\">Check the cited provider or booking information for Kilimanjaro Kibo summit trek</a>.</p>"
     },
     {
       "slug": "mount-kenya-point-lenana-trek",
@@ -6794,7 +6825,7 @@
       "source_url": "https://www.getyourguide.com/s/?q=Merzouga+overnight+camel+trek",
       "status": "published",
       "published_at": "2026-12-01T00:00:00+01:00",
-      "last_researched": "2026-12-01",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "GetYourGuide search for Merzouga (checked 1 December 2026) shows multiple Merzouga-based overnight camel trek products. The leading product \"Merzouga Overnight in a Luxury Camp with Dinner & Camel Trek 1 - 2 days\" displays 4.9/5 from 386 reviews, from €65, with pickup available. Individual reviews are not guarantees of your experience; scores and availability change.",
       "research_sources": [
         {
@@ -6811,9 +6842,15 @@
           "label": "Moroccan National Tourist Office: desert journey itinerary and planning guidance",
           "url": "https://www.visitmorocco.com/fr/idees-de-voyage/escale-du-desert",
           "checked_at": "2026-12-01"
+        },
+        {
+          "label": "Cited provider or authority reviewed for pricing status, checked 27 December 2026",
+          "url": "https://www.getyourguide.com/s/?q=Merzouga+overnight+camel+trek",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Spend a night in a desert camp among the Erg Chebbi dunes with a camel trek at sunset and sunrise. Confirm the camp standard, transfer from Merzouga, inclusions and cancellation terms before booking."
+      "meta_description": "Spend a night in a desert camp among the Erg Chebbi dunes with a camel trek at sunset and sunrise. Confirm the camp standard, transfer from Merzouga, inclusions and cancellation terms before booking.",
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Erg Chebbi overnight camel trek is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://www.getyourguide.com/s/?q=Merzouga+overnight+camel+trek\">Check the cited provider or booking information for Erg Chebbi overnight camel trek</a>.</p>"
     },
     {
       "slug": "chobe-river-cruise",
