@@ -6810,7 +6810,7 @@
       "published_at": "2026-12-02",
       "featured": false,
       "sort_order": 105,
-      "last_researched": "2026-12-02",
+      "last_researched": "2026-12-27",
       "research_sources": [
         {
           "label": "Botswana Tourism Organisation: Chobe National Park — established 1968, ~11,700 sq km, four ecosystems, Chobe River, wildlife, birding, river cruises; checked 2 December 2026",
@@ -6836,9 +6836,15 @@
           "label": "Chobe Safari Lodge official experiences page — boat cruises marketed as 'Africa's best boat safari', game drives, Victoria Falls day trips; checked 2 December 2026",
           "url": "https://www.chobesafarilodge.com/experiences",
           "checked_at": "2026-12-02"
+        },
+        {
+          "label": "Visit Chobe current full-day cruise rate and inclusions, checked 27 December 2026",
+          "url": "https://www.visit-chobe.com/activities/chobe-river-cruise/full-day-chobe-river-cruise/",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "A boat cruise on the Chobe River along Chobe National Park's northern boundary. Dry-season elephant concentrations, hippos, crocodiles, 460+ birds. Morning and afternoon departures from Kasane. Confirm fees and schedule with your operator."
+      "meta_description": "A boat cruise on the Chobe River along Chobe National Park's northern boundary. Dry-season elephant concentrations, hippos, crocodiles, 460+ birds. Morning and afternoon departures from Kasane. Confirm fees and schedule with your operator.",
+      "cost_estimate": "<p><strong>Full-day cruise estimate (USD; operator page checked 27 December 2026).</strong> Visit Chobe lists its seven-hour full-day river cruise at US$157 per adult. The operator describes an all-inclusive bar and barbecue lunch; children 11 and under pay half the adult rate. A separate US$20 national-park fee is excluded and payable on arrival, making the listed adult total at least US$177 before any personal extras or optional arrangements. The price page does not establish hotel transfers or other extras; confirm pickup, date availability, child ages and final charges when booking. <a href=\"https://www.visit-chobe.com/activities/chobe-river-cruise/full-day-chobe-river-cruise/\">Visit Chobe: full-day river cruise rate and inclusions</a>.</p>"
     },
     {
       "slug": "ngorongoro-crater-game-drive",
