@@ -874,11 +874,17 @@
         {
           "label": "Official tourism seasonal guidance",
           "url": "https://www.visitmorocco.com/en/travel-info/climate-and-seasons"
+        },
+        {
+          "label": "Live GetYourGuide price and pickup details, checked 27 December 2026",
+          "url": "https://www.getyourguide.com/asni-l115647/marrakech-atlas-mountains-ourika-5-valleys-day-tour-t11542/",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Sample day-trip starting price (USD; live listing checked 27 December 2026).</strong> The linked GetYourGuide “Atlas Mountains and 5 Valleys Day Tour with Lunch” showed a starting price of US$74 per person, with pickup included for the selected option. The listing states about eight hours and a live guide; price and availability depend on date and group option. It is a useful example, not a universal Atlas Mountains rate. Confirm the exact pickup area, lunch, local guide, stops, cancellation terms and any optional gratuities or personal purchases in the selected option before booking. <a href=\"https://www.getyourguide.com/asni-l115647/marrakech-atlas-mountains-ourika-5-valleys-day-tour-t11542/\">GetYourGuide: Atlas Mountains and 5 Valleys day tour</a>.</p>"
     },
     {
       "slug": "sahara-dunes",
@@ -5206,8 +5212,9 @@
           "checked_at": "2026-10-24"
         }
       ],
-      "last_researched": "2026-10-24",
-      "meta_description": "Leave Marrakech for a road-based journey through Atlas valleys, with a short optional walk and a hosted lunch. Choose it for changing landscapes and an intro"
+      "last_researched": "2026-12-27",
+      "meta_description": "Leave Marrakech for a road-based journey through Atlas valleys, with a short optional walk and a hosted lunch. Choose it for changing landscapes and an intro",
+      "cost_estimate": "<p><strong>Sample day-trip starting price (USD; live listing checked 27 December 2026).</strong> The linked GetYourGuide “Atlas Mountains and 5 Valleys Day Tour with Lunch” showed a starting price of US$74 per person, with pickup included for the selected option. The listing states about eight hours and a live guide; price and availability depend on date and group option. It is a useful example, not a universal Atlas Mountains rate. Confirm the exact pickup area, lunch, local guide, stops, cancellation terms and any optional gratuities or personal purchases in the selected option before booking. <a href=\"https://www.getyourguide.com/asni-l115647/marrakech-atlas-mountains-ourika-5-valleys-day-tour-t11542/\">GetYourGuide: Atlas Mountains and 5 Valleys day tour</a>.</p>"
     },
     {
       "slug": "maasai-mara-balloon-safari",
