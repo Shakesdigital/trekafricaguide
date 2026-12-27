@@ -969,11 +969,22 @@
         {
           "label": "UK travel advice: Algeria safety and security",
           "url": "https://www.gov.uk/foreign-travel-advice/algeria/safety-and-security"
+        },
+        {
+          "label": "GetYourGuide four-day adventure listing",
+          "url": "https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Expedia date-sensitive price snapshot including taxes and fees, checked 27 December 2026",
+          "url": "https://www.expedia.com/Centre-Commercial-Bab-Ezzouar-Bab-Ezzouar.d553248635938333965.Vacation-Attraction",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Four-day expedition example (USD; booking listing checked 27 December 2026).</strong> A live Expedia activity listing for the linked GetYourGuide Djanet–Tassili four-day adventure showed US$2,115 per adult, including taxes and fees; the page notes that groups larger than two may receive lower per-person prices. This is a date-sensitive snapshot, not a universal expedition tariff. The public summary does not provide a complete itemized inclusion list, so get written confirmation of flights, local transfers, guide, permits, meals, camping/accommodation, equipment and cancellation terms before paying. <a href=\"https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/\">GetYourGuide: four-day Djanet and Tassili adventure</a>; <a href=\"https://www.expedia.com/Centre-Commercial-Bab-Ezzouar-Bab-Ezzouar.d553248635938333965.Vacation-Attraction\">Expedia listing and displayed price</a>.</p>"
     },
     {
       "slug": "lalibela",
@@ -6393,7 +6404,7 @@
       "published_at": "2026-11-20",
       "featured": false,
       "sort_order": 99,
-      "last_researched": "2026-11-20",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "<p>No traveller review is available for the exact Cozy Vibes Travel Algeria product; the GetYourGuide listing shows no published reviews at our check on 20 November 2026. Confirm current reviews, cancellation terms and operator responsiveness on the product page before booking.</p>",
       "research_sources": [
         {
@@ -6420,9 +6431,15 @@
           "label": "Trek Africa Guide live attraction page and Terres Touareg Guest House accommodation (checked 20 November 2026)",
           "url": "https://trekafricaguide.com/attractions/djanet-and-tassili/",
           "checked_at": "2026-11-20"
+        },
+        {
+          "label": "Expedia date-sensitive price snapshot including taxes and fees, checked 27 December 2026",
+          "url": "https://www.expedia.com/Centre-Commercial-Bab-Ezzouar-Bab-Ezzouar.d553248635938333965.Vacation-Attraction",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Plan a four-day Tassili n'Ajjer rock-art expedition from Djanet: confirm UNESCO site access, guide, camping, permits, FCDO advisory and the exact GetYourGuide product before booking."
+      "meta_description": "Plan a four-day Tassili n'Ajjer rock-art expedition from Djanet: confirm UNESCO site access, guide, camping, permits, FCDO advisory and the exact GetYourGuide product before booking.",
+      "cost_estimate": "<p><strong>Four-day expedition example (USD; booking listing checked 27 December 2026).</strong> A live Expedia activity listing for the linked GetYourGuide Djanet–Tassili four-day adventure showed US$2,115 per adult, including taxes and fees; the page notes that groups larger than two may receive lower per-person prices. This is a date-sensitive snapshot, not a universal expedition tariff. The public summary does not provide a complete itemized inclusion list, so get written confirmation of flights, local transfers, guide, permits, meals, camping/accommodation, equipment and cancellation terms before paying. <a href=\"https://www.getyourguide.com/djanet-l232012/djanet-4-day-desert-adventure-in-tassili-n-ajjer-t1110780/\">GetYourGuide: four-day Djanet and Tassili adventure</a>; <a href=\"https://www.expedia.com/Centre-Commercial-Bab-Ezzouar-Bab-Ezzouar.d553248635938333965.Vacation-Attraction\">Expedia listing and displayed price</a>.</p>"
     },
     {
       "slug": "tokeh-river-no2-coastal-excursion",
