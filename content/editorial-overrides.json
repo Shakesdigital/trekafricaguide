@@ -6486,7 +6486,7 @@
       "published_at": "2026-11-28",
       "featured": false,
       "sort_order": 101,
-      "last_researched": "2026-11-28",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "<p>No traveller review is available for a specific bookable Rwenzori trek product on major OTA platforms at the time of writing. Rwenzori Mountaineering Services (RMS) operates the UWA concession and is the long-standing operator; confirm current guide team, hut conditions and evacuation arrangements directly. Individual trek reports on travel forums describe the Afro-alpine flora and sustained wet conditions as the defining experience.</p>",
       "research_sources": [
         {
@@ -6514,9 +6514,15 @@
           "url": "https://www.getyourguide.com/s/?q=Rwenzori",
           "checked_at": "2026-11-28",
           "retrieval_note": "Search query returned no Rwenzori multi-day trek products on major OTA platforms."
+        },
+        {
+          "label": "UWA Conservation Tariff 2027–2028, checked 27 December 2026",
+          "url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Plan a Rwenzori Mountains multi-day trek to Margherita Peak (5,109 m): UNESCO five vegetation zones, licensed operator requirement, glacier travel, route choices and what to confirm before booking."
+      "meta_description": "Plan a Rwenzori Mountains multi-day trek to Margherita Peak (5,109 m): UNESCO five vegetation zones, licensed operator requirement, glacier travel, route choices and what to confirm before booking.",
+      "cost_estimate": "<p><strong>Park-entry component and guided-trek quote (USD; UWA tariff checked 27 December 2026).</strong> Uganda Wildlife Authority’s tariff valid for 2027–2028 lists Rwenzori Mountains National Park adult park entry at US$35 for foreign non-residents, US$25 for foreign residents, US$20 for other African residents and UGX 15,000 for East African Community citizens. The park fee is separate from a multi-day trekking package unless your operator confirms it is included. Ask for a written itemization of guide and porter services, rescue cover, hut or camping charges, transfers, meals, equipment and any local fees; these cannot be inferred from the park-entry tariff. Confirm traveller category and exact route with UWA and the operator before paying. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf\">Uganda Wildlife Authority Conservation Tariff 2027–2028</a>.</p>"
     },
     {
       "slug": "kilimanjaro-kibo-summit-trek",
