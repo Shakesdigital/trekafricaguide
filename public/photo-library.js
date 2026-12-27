@@ -3188,7 +3188,7 @@ export const photoLibrary = {
     },
     "/images/stock/starter/tokeh-and-river-no2.jpg": {
       "subject": "Tokeh And River No2",
-      "alt": "Palm trees beside Tokeh Beach, Sierra Leone",
+      "alt": "Illustrative Tokeh Beach shoreline; not The Place Resort.",
       "title": "Tokeh Beach.jpg",
       "creator": "Lars Bessel",
       "license": "CC BY-SA 4.0",
