@@ -1130,11 +1130,22 @@
         {
           "label": "Official tourism seasonal guidance",
           "url": "https://www.botswanatourism.co.bw/index.php/climate"
+        },
+        {
+          "label": "Current operator package prices and 24 December 2026 exchange rate, checked 27 December 2026",
+          "url": "https://mahangotours.com/",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Current operator package prices and 24 December 2026 exchange rate, checked 27 December 2026",
+          "url": "https://www.bankofbotswana.bw/content/exchange-rates",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Mokoro tour estimate (USD equivalent; operator and exchange rate checked 27 December 2026).</strong> Maun-based Mahango Mokoro Tours lists non-citizen adult packages at BWP 350 for one hour, BWP 700 for a half day, BWP 1,400 for a full day and BWP 600 for a sunset trip. At the Bank of Botswana’s 24 December 2026 rate of US$0.0709 per pula, these are approximately US$25, US$50, US$99 and US$43. The operator lists separate child rates and a separate euro tariff for international visitors, so confirm which category applies. The public rate page does not fully itemize what each package includes; confirm the poler/guide, transfers, park or concession fees, refreshments, duration and cancellation terms in writing. <a href=\"https://mahangotours.com/\">Mahango Mokoro Tours: package prices</a>; <a href=\"https://www.bankofbotswana.bw/content/exchange-rates\">Bank of Botswana exchange rates, 24 December 2026</a>.</p>"
     },
     {
       "slug": "south-luangwa",
@@ -4810,15 +4821,26 @@
           "label": "GetYourGuide live product/reviews, checked 2026-10-24: 4.7/5, 119 reviews; Motolani (France), 30 September 2026, praised the smooth pickup and peaceful ride, noting wildlife was incidental.",
           "url": "https://www.getyourguide.com/maun-l116302/okavango-delta-full-day-mokorocanoe-tour-all-inclusive-t604726/",
           "checked_at": "2026-10-24"
+        },
+        {
+          "label": "Current operator package prices and 24 December 2026 exchange rate, checked 27 December 2026",
+          "url": "https://mahangotours.com/",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Current operator package prices and 24 December 2026 exchange rate, checked 27 December 2026",
+          "url": "https://www.bankofbotswana.bw/content/exchange-rates",
+          "checked_at": "2026-12-27"
         }
       ],
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "highlights": [
         "Travel low along waterways with a skilled poler",
         "Combine mokoro time with a guided walk",
         "Plan a full-day departure from Maun"
       ],
-      "meta_description": "A Maun-based full-day outing combines a 4WD transfer, poler-guided mokoro journey and walk; confirm the launch area, water conditions, included community or "
+      "meta_description": "A Maun-based full-day outing combines a 4WD transfer, poler-guided mokoro journey and walk; confirm the launch area, water conditions, included community or ",
+      "cost_estimate": "<p><strong>Mokoro tour estimate (USD equivalent; operator and exchange rate checked 27 December 2026).</strong> Maun-based Mahango Mokoro Tours lists non-citizen adult packages at BWP 350 for one hour, BWP 700 for a half day, BWP 1,400 for a full day and BWP 600 for a sunset trip. At the Bank of Botswana’s 24 December 2026 rate of US$0.0709 per pula, these are approximately US$25, US$50, US$99 and US$43. The operator lists separate child rates and a separate euro tariff for international visitors, so confirm which category applies. The public rate page does not fully itemize what each package includes; confirm the poler/guide, transfers, park or concession fees, refreshments, duration and cancellation terms in writing. <a href=\"https://mahangotours.com/\">Mahango Mokoro Tours: package prices</a>; <a href=\"https://www.bankofbotswana.bw/content/exchange-rates\">Bank of Botswana exchange rates, 24 December 2026</a>.</p>"
     },
     {
       "slug": "stone-town-historical-walking-tour",
