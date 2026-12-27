@@ -1176,11 +1176,17 @@
         {
           "label": "Zimbabwe Parks: Victoria Falls National Park",
           "url": "https://www.zimparks.org.zw/victoria-falls-national-park/"
+        },
+        {
+          "label": "ZimParks 2026 official tariff checked 27 December 2026",
+          "url": "https://www.zimparks.org.zw/media/2026/02/De-Gazetted-Tariff-2026.pdf#page=12",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Zimbabwe Rainforest entry estimate (USD; ZimParks tariff checked 27 December 2026).</strong> The 2026 ZimParks tariff lists US$58 per international day visitor at the Victoria Falls Rainforest main gate. The VIP gate is listed separately at US$174 and moonlight viewing at US$116 for international visitors. The US$58 is conservation/park admission only; it does not include transport, a guide, meals, accommodation, activities or access on the Zambia side. Check which side and gate your itinerary uses, and confirm the current category and charge before arrival. <a href=\"https://www.zimparks.org.zw/media/2026/02/De-Gazetted-Tariff-2026.pdf#page=12\">ZimParks 2026 tariff, Victoria Falls Rainforest</a>.</p>"
     },
     {
       "slug": "sal-island",
@@ -5321,15 +5327,21 @@
           "label": "GetYourGuide live product/reviews, checked 2026-10-24: 4.7/5, 516 reviews; Samantha (South Africa), 30 September 2026, reported that fatigue prevented completing the Zambia portion despite a guide accommodating her pace.",
           "url": "https://www.getyourguide.com/victoria-falls-town-l127068/zimbabwe-zambia-guided-tour-of-the-falls-from-both-sides-t414370/",
           "checked_at": "2026-10-24"
+        },
+        {
+          "label": "ZimParks 2026 official tariff checked 27 December 2026",
+          "url": "https://www.zimparks.org.zw/media/2026/02/De-Gazetted-Tariff-2026.pdf#page=12",
+          "checked_at": "2026-12-27"
         }
       ],
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "highlights": [
         "Compare Zimbabwe and Zambia viewpoints",
         "Plan passport, entry and re-entry requirements",
         "Choose a walking pace and route suited to current conditions"
       ],
-      "meta_description": "A guided cross-border visit compares Zimbabwe and Zambia viewpoints; plan for separate park entries, passport and immigration checks, a long exposed walk and"
+      "meta_description": "A guided cross-border visit compares Zimbabwe and Zambia viewpoints; plan for separate park entries, passport and immigration checks, a long exposed walk and",
+      "cost_estimate": "<p><strong>Entry-fee component and guided-walk quote (USD; ZimParks tariff checked 27 December 2026).</strong> For the Zimbabwe Rainforest main gate, the ZimParks 2026 tariff lists US$58 per international day visitor. That is admission only, not a guided-walk package. It excludes the guide/operator charge, transport, meals, accommodation and any separate activity or Zambia-side ticket. Ask whether the operator’s quote already includes the Rainforest ticket and which gate/side it covers; confirm visitor category and date-specific final total before paying. <a href=\"https://www.zimparks.org.zw/media/2026/02/De-Gazetted-Tariff-2026.pdf#page=12\">ZimParks 2026 tariff, Victoria Falls Rainforest</a>.</p>"
     },
     {
       "slug": "great-zimbabwe-guided-monument-visit",
