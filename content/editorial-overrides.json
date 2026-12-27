@@ -414,7 +414,7 @@
     },
     {
       "slug": "bwindi-impenetrable-national-park",
-      "cost_estimate": "<p><strong>Gorilla-permit budget (USD; official tariff checked 27 December 2026).</strong> Uganda Wildlife Authority's revised rates take effect 1 January 2027: a foreign non-resident permit is $800 per person, a foreign resident permit is $700, and an East African Community citizen permit is UGX 300,000. For April, May and November 2026 only, UWA's temporary low-season notice lists $600 for foreign non-residents and $500 for foreign residents; it says those permits cannot be rescheduled. The permit is for tracking access, not a complete trip. Accommodation, transport, meals, visas, porter or porter-support arrangements and other activities are separate unless an operator's written package says otherwise. Confirm category, date, availability and payment terms with UWA or its authorised booking channel before purchase. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf#page=1\">UWA tariff notice, dated 26 February 2026</a>.</p>",
+      "cost_estimate": "<p><strong>Gorilla-permit estimate (USD; UWA 2027?2028 tariff).</strong> From 1 January 2027, UWA lists a standard gorilla permit at $800 for a foreign non-resident, $700 for a foreign resident, $500 for a rest-of-Africa visitor, or UGX 300,000 for an East African Community citizen. The permit is for tracking access, not a complete trip. Park entry, transport, accommodation, meals, visas, porter arrangements and other activities are separate unless an operator's written package confirms otherwise. Confirm category, dates, availability and payment terms with UWA or an authorised operator before purchase. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=12\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>",
       "detail_intro": "Bwindi is a mountain rainforest destination whose appeal reaches beyond the moment a gorilla family comes into view. Steep wooded slopes, birdsong and small settlements at the forest edge shape the journey, while the four trekking sectors make advance planning essential. A stay here works best when the permit, accommodation and arrival route are considered together: a lodge described as being near Bwindi can still be inconvenient for a different sector. For travelers who value wildlife and time outdoors, the strongest visit combines the trek with space to understand the forest and the people whose lives are connected to it.",
       "full_description": "The main draw is a ranger-led encounter with habituated mountain gorillas. Uganda Wildlife Authority identifies Buhoma, Ruhija, Rushaga and Nkuringo as the principal trekking sectors. These are different starting areas, not interchangeable entrances to a single short walking circuit. Standard tracking and specialist habituation products should also be distinguished when checking a booking.\n\nThe forest deserves more than an overnight stop arranged around a permit. Birdwatching and guided nature walks offer another way to appreciate the habitat, while community-led visits can introduce local livelihoods when the hosts genuinely welcome visitors. Choose experiences whose organizers explain who leads the visit and where the income goes. Our planning recommendation is to arrive before trekking day, keep the following morning flexible, and select any additional activity after considering how demanding the trek has been.",
       "getting_there": "Confirm the sector named on your permit before arranging a road transfer or domestic flight. Ask the lodge to specify the correct arrival airstrip, final road approach and transfer arrangement; an airport-to-Bwindi quote without a sector is not sufficiently precise. Overland itineraries can combine the forest with western Uganda, but use a dedicated transfer day rather than assuming that a map's driving estimate leaves time for an afternoon activity.",
@@ -558,7 +558,8 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Wildlife_in_murchison_falls_national_park_Uganda.jpg/1280px-Wildlife_in_murchison_falls_national_park_Uganda.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Wildlife_in_Murchison_Falls_National_Park_Uganda_04.jpg/1280px-Wildlife_in_Murchison_Falls_National_Park_Uganda_04.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nile_in_Uganda_-_by_Michael_Shade.jpg"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Park-entry estimate (USD; UWA 2027?2028 tariff).</strong> Adult day entry to Murchison Falls National Park is listed at $45 for a foreign non-resident, $35 for a foreign resident, $30 for a rest-of-Africa visitor, or UGX 25,000 for an East African Community citizen. Children are listed at $25, $15, $10 and UGX 10,000 respectively. The entrance pass covers park access only, not vehicle entry, launch cruise, accommodation, guide, meals or transfers; those need separate budgeting unless your booking states otherwise. Check current eligibility and entry terms with UWA before travel. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=4\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>"
     },
     {
       "slug": "ngorongoro-conservation-area",
@@ -1417,7 +1418,8 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/A_road_through_the_green_scenery_of_Kibale_National_Park_in_Western_Uganda_05.jpg/1280px-A_road_through_the_green_scenery_of_Kibale_National_Park_in_Western_Uganda_05.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Kibale_National_Park_20190920_100942.jpg/1280px-Kibale_National_Park_20190920_100942.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kibale_NP_P1000256.JPG/1280px-Kibale_NP_P1000256.JPG"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Park-entry estimate (USD; UWA 2027?2028 tariff).</strong> Adult day entry to Kibale National Park is listed at $40 for a foreign non-resident, $30 for a foreign resident, $25 for a rest-of-Africa visitor, or UGX 20,000 for an East African Community citizen. The corresponding child rates are $20, $10, $5 and UGX 10,000. This is park access only: chimpanzee tracking and habituation permits, accommodation, transport, meals and other activities are additional unless a written package includes them. Confirm eligibility and the applicable visit dates with UWA. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=4\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>"
     },
     {
       "slug": "jozani-forest",
@@ -1740,7 +1742,8 @@
       "featured": false,
       "sort_order": 31,
       "published_at": "2026-11-28",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Park-entry estimate (USD; UWA 2027?2028 tariff).</strong> Adult entry to Rwenzori Mountains National Park is listed at $35 for a foreign non-resident, $25 for a foreign resident, $20 for a rest-of-Africa visitor, or UGX 15,000 for an East African Community citizen. Child entry is listed at $5 in each of the three USD categories, or UGX 5,000 for EAC citizens. These are entrance-pass amounts, not a trekking package: guides, porters, equipment, hut fees, food, accommodation, transport and any specialist trek charges are separate unless confirmed in writing. Verify your visitor category and intended route with UWA or the operator. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=4\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>"
     },
     {
       "region_id": 14,
@@ -1803,7 +1806,8 @@
       "featured": false,
       "sort_order": 32,
       "published_at": "2026-11-30",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Park-entry estimate (USD; UWA 2027?2028 tariff).</strong> UWA lists adult entry to Queen Elizabeth National Park at $40 for foreign non-residents, $30 for foreign residents, $25 for rest-of-Africa visitors, or UGX 20,000 for East African Community citizens. The child rates are $20, $10, $5 and UGX 10,000 respectively. These are park entrance fees, not the total cost of a safari day: vehicle entry, launch cruises, guides, accommodation, transfers, meals and any other activities are priced separately unless your booking explicitly bundles them. Check current eligibility and payment rules with UWA before travel. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=4\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>"
     },
     {
       "region_id": 14,
@@ -3200,7 +3204,8 @@
       "hero_image_url": "",
       "hero_image_alt": "Red Chilli Rest Camp",
       "gallery": [],
-      "traveler_feedback": "Booking.com reviews checked on 16 October 2026 describe both value and practical compromises. Tony, reviewing a February 2026 stay, praised the welcoming communal atmosphere and value while describing the shared showers and toilets as basic. Michelle, reviewing a March 2026 stay, liked the spacious, clean rooms and quiet setting but reported limited meal choices and inconsistent power in some rooms. Henrik’s February 2026 review also raised heat and overnight fan availability. These are individual experiences in different room categories, not guarantees of current conditions; confirm dietary needs, bathroom type and electricity arrangements before booking."
+      "traveler_feedback": "Booking.com reviews checked on 16 October 2026 describe both value and practical compromises. Tony, reviewing a February 2026 stay, praised the welcoming communal atmosphere and value while describing the shared showers and toilets as basic. Michelle, reviewing a March 2026 stay, liked the spacious, clean rooms and quiet setting but reported limited meal choices and inconsistent power in some rooms. Henrik’s February 2026 review also raised heat and overnight fan availability. These are individual experiences in different room categories, not guarantees of current conditions; confirm dietary needs, bathroom type and electricity arrangements before booking.",
+      "cost_estimate": "<p><strong>2027 room and camping estimates (USD per night; official rate page checked 27 December 2026).</strong> Red Chilli lists self-camping at $10 per person; a standard twin safari tent at $40 for two; a twin banda at $50 for two; a self-contained twin banda at $65; a triple self-contained banda at $80; family bandas at $100 for up to four or $115 for up to five; and a superior self-contained banda at $95 for two, plus $15 per additional person up to five. A $20 twin-tent rate is limited to guests booking a Red Chilli safari through the company. Published rates are bed/room only and include local hotel tax and VAT. Meals and drinks cost extra; UWA park-entry fees are explicitly excluded. Linen, mosquito nets and fan are supplied in bandas, while tent towels are not; power hours are limited. Confirm availability, occupancy and the total invoice for your dates. <a href=\"https://redchillihideaway.com/red-chilli-accommodation-rates/\">Red Chilli official accommodation rates</a>.</p>"
     },
     {
       "slug": "buhoma-community-rest-camp",
@@ -4478,7 +4483,8 @@
         "https://upload.wikimedia.org/wikipedia/commons/d/de/Giant_lobelia_in_the_lower_bigo.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/1/17/Nyakalengija_at_1615m_the_start_of_hiking.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/7/74/Mount_Speke_Lake_Bujuku.jpg"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Published lodge-rate estimate (USD per room per night; official Geo Lodges page checked 27 December 2026).</strong> Equator Snow Lodge lists non-resident full-board rates of $242 for double occupancy, $132 for single occupancy and $342 for triple occupancy, with the page showing the same figures in its high- and low-season columns. Children aged 5?12 sharing with adults are listed at half the adult rate; children under five sharing are listed free. Full board is stated, but community and forest walks are specifically excluded, and mountain trekking or other guided activities need a separate quote. The page says rates may change without notice, so reconfirm room configuration, exact meal inclusions, taxes, park charges and availability for your dates. <a href=\"https://geolodgesafrica.com/equator-snow-lodge/\">Geo Lodges Uganda: Equator Snow Lodge rates and amenities</a>.</p>"
     },
     {
       "region_id": 14,
@@ -4548,7 +4554,8 @@
         "https://upload.wikimedia.org/wikipedia/commons/d/de/Giant_lobelia_in_the_lower_bigo.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/0/09/Mount_Baker_%28Ruwenzori%29_from_Bujuku_Hut.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/7/74/Mount_Speke_Lake_Bujuku.jpg"
-      ]
+      ],
+      "cost_estimate": "<p><strong>2027 seasonal lodge estimate (USD per person sharing, per night; official lodge rates checked 27 December 2026).</strong> The published standard-banda rate is $995 in low season and $1,645 in high season; the deluxe banda is $1,195 low season and $1,990 high season. Single-occupancy supplements are separately listed at $1,195?$2,380. A $50 community and conservation fee per guest per night applies. High season is 1 June?30 September and 15 December?28 February; low season is 1 March?31 May and 1 October?14 December. The lodge says rates include accommodation, meals, soft drinks, standard and premium alcoholic drinks, laundry, lodge activities and massages when booked and available, with government taxes and levies included. International flights, transfers and the separate UWA chimpanzee permit are not established as included here; confirm your complete itinerary and the applicable child rate directly before booking. <a href=\"https://kyamburagorgelodge.com/\">Kyambura Gorge Lodge official rates and terms</a>.</p>"
     },
     {
       "region_id": 14,
@@ -4987,7 +4994,8 @@
         }
       ],
       "last_researched": "2026-10-24",
-      "meta_description": "A ranger-led gorilla trek in Rwanda’s Volcanoes National Park, beginning with registration at Kinigi. Compare a Kigali day departure with a nearby overnight "
+      "meta_description": "A ranger-led gorilla trek in Rwanda’s Volcanoes National Park, beginning with registration at Kinigi. Compare a Kigali day departure with a nearby overnight ",
+      "cost_estimate": "<p><strong>Rwanda gorilla-permit estimate (USD; official Visit Rwanda page checked 27 December 2026).</strong> Visit Rwanda lists the standard permit at $1,500 per person per day for Volcanoes National Park. It notes that special offers are available for Rwandan and East African Community residents, so confirm the applicable resident category and current offer directly with the booking channel. This is the permit cost, not the total Kigali day-tour price: the linked Vista Safaris option describes its transport and guiding package but excludes the gorilla permit. Confirm the permit-inclusive amount, transfers, meals, guide services and any additional activities in writing before booking. <a href=\"https://visitrwanda.com/interests/gorilla-tracking/\">Visit Rwanda: Gorilla Tracking and permits</a>.</p>"
     },
     {
       "slug": "table-mountain-guided-hike",
@@ -5362,7 +5370,8 @@
           "checked_at": "2026-11-04"
         }
       ],
-      "meta_description": "Plan the roughly three-hour Murchison Falls launch trip from Paraa, including jetty logistics, the optional ranger-guided hike, weather changes and respectful wildlife viewing."
+      "meta_description": "Plan the roughly three-hour Murchison Falls launch trip from Paraa, including jetty logistics, the optional ranger-guided hike, weather changes and respectful wildlife viewing.",
+      "cost_estimate": "<p><strong>UWA launch-cruise tariff estimate (USD; 2027?2028 schedule).</strong> Uganda Wildlife Authority lists the Murchison Falls National Park launch cruise at $30 for a foreign non-resident, $25 for a foreign resident, $20 for a rest-of-Africa visitor, or UGX 30,000 for an East African Community visitor. This is the listed cruise tariff, not a complete safari-day price: park entry, vehicle access, transfers, accommodation, meals and private-boat or guide arrangements may be separate. Confirm which cruise operator the booking uses and get the total inclusions and departure time in writing. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=8\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>"
     },
     {
       "slug": "volcanoes-golden-monkey-trekking",
@@ -5476,7 +5485,8 @@
           "checked_at": "2026-11-08"
         }
       ],
-      "meta_description": "Plan the Kanyanchu chimpanzee trek in Kibale: UWA departures and group limits, operator-only permit booking, the age-divergence caveat, seeding odds and how to base yourself near the trailhead."
+      "meta_description": "Plan the Kanyanchu chimpanzee trek in Kibale: UWA departures and group limits, operator-only permit booking, the age-divergence caveat, seeding odds and how to base yourself near the trailhead.",
+      "cost_estimate": "<p><strong>Chimpanzee permit estimate (USD; UWA 2027?2028 tariff).</strong> From 1 January 2027, a standard Kibale chimpanzee-tracking permit is listed at $300 for a foreign non-resident, $200 for a foreign resident, $100 for a rest-of-Africa visitor, or UGX 180,000 for an East African Community citizen. This is the UWA permit fee for the Kanyanchu tracking experience, not a complete holiday or a bundled operator price. Park entry is a separate charge; transfers, accommodation, meals and any porter or other optional service are extra unless the booking confirms otherwise. Ask an authorised operator to confirm your category, date, permit availability and every package inclusion before paying. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=12\">UWA Conservation Tariff 2027?2028 (official schedule, published October 2026)</a>.</p>"
     },
     {
       "slug": "south-luangwa-walking-safari",
@@ -5833,7 +5843,8 @@
           "checked_at": "2026-11-11"
         }
       ],
-      "meta_description": "Plan the Kibale chimpanzee habituation experience: a full forest day with a semi-habituated group, how it differs from the standard Kanyanchu trek, UWA's operator-only permit route, season guidance and where to stay."
+      "meta_description": "Plan the Kibale chimpanzee habituation experience: a full forest day with a semi-habituated group, how it differs from the standard Kanyanchu trek, UWA's operator-only permit route, season guidance and where to stay.",
+      "cost_estimate": "<p><strong>Chimpanzee habituation permit estimate (USD; UWA 2027?2028 tariff).</strong> From 1 January 2027, UWA lists the Kibale chimpanzee habituation permit at $400 for a foreign non-resident, $300 for a foreign resident, $250 for a rest-of-Africa visitor, or UGX 250,000 for an East African Community citizen. This is the specialist permit fee for the longer habituation experience, not a complete holiday or a bundled operator price. Park entry is charged separately; transfers, accommodation, meals and any porter or other optional service are extra unless the booking confirms otherwise. Ask an authorised operator to confirm eligibility, date, availability and package inclusions before paying. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=12\">UWA Conservation Tariff 2027?2028 (official schedule, published October 2026)</a>.</p>"
     },
     {
       "slug": "sine-saloum-pirogue-excursion",
@@ -6538,7 +6549,8 @@
           "checked_at": "2026-11-30"
         }
       ],
-      "meta_description": "A UWA-operated boat cruise on the 40 km Kazinga Channel connecting Lake Edward and Lake George. Departures typically 09:00 and 14:00, duration 2–5 hours. Confirm current fees and schedule with UWA or your operator."
+      "meta_description": "A UWA-operated boat cruise on the 40 km Kazinga Channel connecting Lake Edward and Lake George. Departures typically 09:00 and 14:00, duration 2–5 hours. Confirm current fees and schedule with UWA or your operator.",
+      "cost_estimate": "<p><strong>UWA launch-cruise tariff estimate (USD; 2027?2028 schedule).</strong> Uganda Wildlife Authority lists the Queen Elizabeth National Park launch cruise at $30 for a foreign non-resident, $25 for a foreign resident, $20 for a rest-of-Africa visitor, or UGX 30,000 for an East African Community visitor. This is the UWA tariff line for the cruise, not a full safari-day quote; park entry, vehicle access, transfers, accommodation, meals and any private boat or guide arrangement may be separate. Confirm the operator, departure, visitor category and total inclusions before booking. <a href=\"https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf#page=8\">UWA Conservation Tariff 2027?2028, published October 2026</a>.</p>"
     },
     {
       "slug": "erg-chebbi-merzouga-camel-trek",
