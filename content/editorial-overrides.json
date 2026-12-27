@@ -5702,7 +5702,7 @@
       "published_at": "2026-11-09",
       "featured": false,
       "sort_order": 92,
-      "last_researched": "2026-12-05",
+      "last_researched": "2026-12-27",
       "research_sources": [
         {
           "label": "SANParks Kruger National Park overview ? park facilities, access, gate hours and visitor guidance; checked 5 December 2026",
@@ -5733,9 +5733,20 @@
           "label": "SANParks: Skukuza Rest Camp Gate reopened on 20 November 2026 after structural repairs; checked 5 December 2026",
           "url": "https://www.sanparks.org/news/skukuza-rest-camp-gate-re-opens-to-visitors",
           "checked_at": "2026-12-05"
+        },
+        {
+          "label": "SANParks Kruger fees valid 1 November 2026–31 October 2027",
+          "url": "https://www.sanparks.org/parks/kruger/rates-entry-fees",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "SARB historical exchange rates, 24 December 2026",
+          "url": "https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/selected-historical-rates",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Plan a Kruger National Park game drive: SANParks’ self-drive-first park model, gate hours and day-visitor caps, guided-drive options and what to confirm before the day."
+      "meta_description": "Plan a Kruger National Park game drive: SANParks’ self-drive-first park model, gate hours and day-visitor caps, guided-drive options and what to confirm before the day.",
+      "cost_estimate": "<p><strong>Park-entry component (USD estimate; SANParks fee schedule checked 27 December 2026).</strong> For 1 November 2026–31 October 2027, SANParks lists an international adult conservation fee of R692 per day and R345 for a child aged 2–11. At the South African Reserve Bank’s 24 December 2026 reference rate of R17.75 per US dollar, these are about US$39 and US$19 respectively. This covers the conservation-fee component only. A game-drive operator, vehicle hire, fuel, guide, transfers, accommodation, meals and optional activities are separate unless the written package says otherwise. Residents and SADC categories have different fees; verify the visitor category and any booking conditions before entering. <a href=\"https://www.sanparks.org/parks/kruger/rates-entry-fees\">SANParks Kruger rates and entry fees</a>; <a href=\"https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/selected-historical-rates\">South African Reserve Bank exchange rates</a>.</p>"
     },
     {
       "slug": "jozani-forest-guided-visit",
