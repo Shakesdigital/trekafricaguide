@@ -35,6 +35,7 @@ const sidebar = relatedSidebar(model, activity, 'activity');
     <div class="detail-section"><h2>Highlights</h2><ul class="check-list">{normalizeList(activity.highlights).map((item) => <li>{item}</li>)}</ul></div>
     <div class="detail-section"><h2>Best time to participate</h2><div class="rich-text" set:html={activityText(activity.best_time || '')} /></div>
     <div class="detail-section"><h2>Planning notes</h2><div class="rich-text" set:html={activityText(activity.practical_info || '')} /></div>
+    {activity.cost_estimate && <div class="detail-section"><h2>Cost estimate</h2><div class="rich-text" set:html={activityText(activity.cost_estimate)} /></div>}
   </div><aside class="detail-rail"><BookingOffers listing={activity} offers={activity.bookingOffers} /><SidebarExtras {...sidebar} /></aside></div></section>
   {relatedActivities.length > 0 && <section class="section section--alt"><div class="container"><h2>You may also like</h2><CardCarousel label="You may also like">{relatedActivities.map((item) => <ListingCard item={item} type="activity" />)}</CardCarousel></div></section>}
   <section class="section section--alt"><div class="container"><h2>Nearby stays</h2><CardCarousel label="Nearby stays">{activity.attraction.nearbyStays.map((item) => <ListingCard item={item} type="accommodation" />)}</CardCarousel></div></section>

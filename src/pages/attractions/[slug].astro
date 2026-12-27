@@ -45,6 +45,7 @@ const sidebar = relatedSidebar(model, attraction, 'attraction');
         <div class="detail-section"><h2>How to get there</h2><EditorialText attractions={linkedAttractions} text={attraction.getting_there} /></div>
         <div class="detail-section"><h2>Best time</h2><EditorialText attractions={linkedAttractions} text={attraction.best_time} /></div>
         <div class="detail-section"><h2>Planning notes</h2><EditorialText attractions={linkedAttractions} text={attraction.practical_info} /></div>
+        {attraction.cost_estimate && <div class="detail-section"><h2>Cost estimate</h2><EditorialText attractions={linkedAttractions} text={attraction.cost_estimate} /></div>}
         <ResearchNotes record={attraction} showStayCards={false} />
       </div>
       <aside class="detail-rail"><BookingOffers listing={attraction} offers={attraction.bookingOffers} /><SidebarExtras {...sidebar} /></aside>
