@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T16:55:06.593Z",
+  "updated_at": "2026-12-27T23:15:21.698Z",
   "blocked_runs": [
     {
       "id": "image-source-access-blocked-2026-11-21-1607z",
@@ -5193,6 +5193,42 @@
       "email_id": null,
       "report_status": "NOT SENT: live-confirmed, but Gmail requires an interactive owner sign-in with no session available; takeover barred for this run. Recorded as non-send; owner receives this progress in chat.",
       "next_action": "Rotate to another zero-photo page across destinations, attractions, activities, travel insights and accommodations; continue Lalibela insight toward 10-17 distinct images (6-13 more needed)."
+    },
+    {
+      "id": "contextual-accommodation-images-2026-12-28",
+      "page_type": "accommodation",
+      "status": "source_added_deployment_pending",
+      "checked_date": "2026-12-28",
+      "source_ledger": "docs/editorial-research/2026-12-28-contextual-accommodation-photo-update.md",
+      "items": [
+        {
+          "slug": "lemon-beach-resort-elmina",
+          "previous_photo_count": 0,
+          "photo_count": 1,
+          "file": "public/images/editorial/lemon-beach-resort-elmina/elmina-shoreline-abby-imani-2023-3840px.jpg",
+          "creator": "Abby Imani",
+          "source": "https://commons.wikimedia.org/wiki/File:Beach_in_Elmina,_Cape-Coast,_Ghana.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "dimensions": "3840x2880 derivative",
+          "sha256": "405FA83347EFA34587F65AD76D605EFFBAB2462FBE2BD365138E44E56A95A5A2",
+          "cms_revision_before": 4
+        },
+        {
+          "slug": "sabyinyo-silverback-lodge",
+          "previous_photo_count": 1,
+          "photo_count": 2,
+          "file": "public/images/editorial/sabyinyo-silverback-lodge/volcanoes-park-muhabura-2018-maxime-ishmax.jpg",
+          "creator": "Maxime Ishmax",
+          "source": "https://commons.wikimedia.org/wiki/File:View_from_afar_the_Volcanoes_Park_in_Kinigi_sector,_Musanze_district,_Rwanda.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "dimensions": "1280x843",
+          "sha256": "7F6534D319BAEA9230C174322F898837DEEA38BA443E6027DF4316E757519B69",
+          "cms_revision_before": 4
+        }
+      ],
+      "note": "Only contextual location images; captions explicitly state neither image depicts its listed property. No live deployment claimed yet."
     }
   ],
   "review_checkpoints": [
@@ -5284,4 +5320,4 @@
     },
     "next_action": "Rotate to another zero-photo page across destinations, attractions, activities, travel insights and accommodations; continue Lalibela destination toward 7-12 exact-subject photos without reusing the attraction collection."
   }
-}
+}\n

@@ -10072,6 +10072,58 @@ export const photoLibrary = {
       "exact_subject_evidence": "Visual inspection confirms the hand-lettered sign reads SABYINYO SILVERBACK LODGE with altitude 8251 ft / 2515 m and coordinates S.01.24.900' E.029.34.225', matching the lodge's Kinigi location near Volcanoes National Park headquarters. The Flickr page is titled '04 Sabyinyo Silverback Lodge', described by the photographer as 'Our home base for gorilla trekking. Amazing place, wonderful hosts.', taken 5 August 2016 and licensed CC BY 2.0.",
       "reuse_note": "CC BY 2.0 permits website use with attribution; the credit renders in the gallery credit block. Guest photo of the entrance sign; not a promise of current facilities."
     },
+    "/images/editorial/sabyinyo-silverback-lodge/volcanoes-park-muhabura-2018-maxime-ishmax.jpg": {
+      "slug": "volcanoes-park-muhabura-2018-maxime-ishmax",
+      "local_path": "/images/editorial/sabyinyo-silverback-lodge/volcanoes-park-muhabura-2018-maxime-ishmax.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:View_from_afar_the_Volcanoes_Park_in_Kinigi_sector,_Musanze_district,_Rwanda.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/View_from_afar_the_Volcanoes_Park_in_Kinigi_sector%2C_Musanze_district%2C_Rwanda.jpg",
+      "source_revision": "Wikimedia Commons File:View from afar the Volcanoes Park in Kinigi sector, Musanze district, Rwanda.jpg, checked 2026-12-28",
+      "creator": "Maxime Ishmax",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_published_at": "2020-06-20",
+      "captured_at": "2018-12-16",
+      "sha256": "7F6534D319BAEA9230C174322F898837DEEA38BA443E6027DF4316E757519B69",
+      "width": 1280,
+      "height": 843,
+      "exact_subject": false,
+      "subject": "Muhabura volcano in Volcanoes National Park, viewed from Kinigi sector, Musanze district, Rwanda",
+      "alt": "Illustrative view of Muhabura volcano from Kinigi, Rwanda; not Wilderness Sabyinyo Lodge.",
+      "caption": "Illustrative view of Muhabura volcano in Volcanoes National Park from Kinigi, Rwanda; not Wilderness Sabyinyo Lodge. Photo by Maxime Ishmax, CC BY-SA 4.0. Original image unchanged.",
+      "property": false,
+      "kind": "photograph",
+      "requires_attribution": true,
+      "changes": "Original Commons JPEG used unchanged; no edits.",
+      "checked_at": "2026-12-28",
+      "exact_subject_evidence": "Commons description identifies a view of Muhabura volcano in Volcanoes National Park from Kinigi sector, Musanze district; visually checked source image. Regional context only, not the lodge.",
+      "reuse_note": "CC BY-SA 4.0 permits reuse with creator credit, source and license links, and a change statement. Share-alike applies to adaptations; this original is unmodified."
+    },
+    "/images/editorial/lemon-beach-resort-elmina/elmina-shoreline-abby-imani-2023-3840px.jpg": {
+      "slug": "elmina-shoreline-abby-imani-2023-3840px",
+      "local_path": "/images/editorial/lemon-beach-resort-elmina/elmina-shoreline-abby-imani-2023-3840px.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Beach_in_Elmina,_Cape-Coast,_Ghana.jpg",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Beach_in_Elmina%2C_Cape-Coast%2C_Ghana.jpg/3840px-Beach_in_Elmina%2C_Cape-Coast%2C_Ghana.jpg",
+      "source_revision": "Wikimedia Commons File:Beach in Elmina, Cape-Coast, Ghana.jpg, checked 2026-12-28",
+      "creator": "Abby Imani",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_published_at": "2025-09-09",
+      "captured_at": "2023-09-05",
+      "sha256": "405FA83347EFA34587F65AD76D605EFFBAB2462FBE2BD365138E44E56A95A5A2",
+      "width": 3840,
+      "height": 2880,
+      "exact_subject": false,
+      "subject": "Elmina shoreline; contextual destination image, not the resort",
+      "alt": "Illustrative Elmina shoreline; not Lemon Beach Resort.",
+      "caption": "Illustrative Elmina shoreline; not Lemon Beach Resort. Photo by Abby Imani, CC BY-SA 4.0. Original derivative unchanged.",
+      "property": false,
+      "kind": "photograph",
+      "requires_attribution": true,
+      "changes": "Commons 3840×2880 JPEG derivative used unchanged; no edits.",
+      "checked_at": "2026-12-28",
+      "exact_subject_evidence": "Commons file is categorized Beaches of Elmina and titled Shoreline in Elmina, Ghana. Visually checked; sea, rocky shore and palms, with no identifiable people. This is contextual destination imagery only, not Lemon Beach Resort.",
+      "reuse_note": "Commons lists Abby Imani as creator and CC BY-SA 4.0. The original endpoint was rate-limited; use the Commons 3840×2880 derivative unchanged. Visible attribution, source and license links are required; share-alike applies to adaptations."
+    },
     "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg": {
       "slug": "fairway-kampala-street-life-pexels-35603022",
       "local_path": "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg",
@@ -16504,6 +16556,14 @@ export const photoLibrary = {
           "/images/editorial/kruger-shalati/kruger-shalati-hotel-train-dietmar-rabich-2024.jpg"
         ]
       },
+      "lemon-beach-resort-elmina": {
+        "hero_image_url": "",
+        "hero_image_alt": "Illustrative Elmina shoreline; not Lemon Beach Resort.",
+        "replaces": [],
+        "gallery": [
+          "/images/editorial/lemon-beach-resort-elmina/elmina-shoreline-abby-imani-2023-3840px.jpg"
+        ]
+      },
       "les-paletuviers": {
         "hero_image_url": "",
         "hero_image_alt": "Les PalÃ©tuviers Boutique Hotel",
@@ -16633,7 +16693,8 @@ export const photoLibrary = {
           "/images/stock/destinations/volcanoes-national-park.jpg"
         ],
         "gallery": [
-          "/images/editorial/sabyinyo-silverback-lodge/sabyinyo-entrance-sign-2016-dickinson.jpg"
+          "/images/editorial/sabyinyo-silverback-lodge/sabyinyo-entrance-sign-2016-dickinson.jpg",
+          "/images/editorial/sabyinyo-silverback-lodge/volcanoes-park-muhabura-2018-maxime-ishmax.jpg"
         ]
       },
       "sanctuary-gorilla-forest-camp": {
