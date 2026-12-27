@@ -675,11 +675,21 @@
         {
           "label": "SafariBookings: individual traveler reviews",
           "url": "https://www.safaribookings.com/serengeti/user-reviews"
+        },
+        {
+          "label": "TANAPA 2026–27 park tariff checked 27 December 2026",
+          "url": "https://tanzaniaparks.go.tz/tourism/visitor-information/tariff/serengeti",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Bank of Tanzania exchange rates, 24 December 2026",
+          "url": "https://www.bot.go.tz/ExchangeRate/excRates?lang=sw",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "In a SafariBookings review dated 27 September 2026, Angie wished she had allocated more time to the Serengeti. Reviews by Elena on 25 September and Flavia on 20 September highlight wildlife and big-cat encounters. These enthusiastic individual reports illustrate the appeal of time in the park, but do not guarantee the same sightings or migration conditions.",
       "hero_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/029_African_buffalo_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg/1280px-029_African_buffalo_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
       "hero_image_alt": "African buffalo in the Serengeti National Park",
@@ -692,7 +702,8 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg/1280px-Serengeti_National_Park_20_-_Zebra_-_Equus_quagga.jpg",
         "https://images.pexels.com/photos/32382764/pexels-photo-32382764.jpeg?cs=srgb&dl=pexels-charmain-32382764.jpg&fm=jpg",
         "https://upload.wikimedia.org/wikipedia/commons/2/2f/Serengeti_5_%2814698255204%29.jpg"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Park-entry component (USD estimate; official tariff checked 27 December 2026).</strong> TANAPA’s current Serengeti tariff lists the non-resident adult high-season “Entrance Adults (EX)” fee at TZS 89,425 for 16 May 2026–14 March 2027. At the Bank of Tanzania’s 24 December 2026 mean rate of TZS 2,781.5713 per US dollar, that is about US$32 per adult for this listed fee line. The tariff also has other charges and dates/categories; this line alone is not the all-in cost of a safari. Vehicle, accommodation/concession, guide, meals, activities, transport and any additional applicable park charges are not included in this estimate. Recheck your entry date and visitor category on TANAPA’s live tariff before payment. <a href=\"https://tanzaniaparks.go.tz/tourism/visitor-information/tariff/serengeti\">TANAPA Serengeti tariff</a>; <a href=\"https://www.bot.go.tz/ExchangeRate/excRates?lang=sw\">Bank of Tanzania exchange rates, 24 December 2026</a>.</p>"
     },
     {
       "slug": "volcanoes-national-park",
@@ -5188,15 +5199,26 @@
           "label": "GetYourGuide live product/reviews, checked 2026-10-24: 4.2/5, 14 reviews; Liem (US), 15 April 2025, praised the smooth flight and breakfast and considered it expensive.",
           "url": "https://www.getyourguide.com/serengeti-national-park-l123040/serengeti-national-park-balloon-safari-at-dawn-t383490/",
           "checked_at": "2026-10-24"
+        },
+        {
+          "label": "TANAPA 2026–27 park tariff checked 27 December 2026",
+          "url": "https://tanzaniaparks.go.tz/tourism/visitor-information/tariff/serengeti",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Bank of Tanzania exchange rates, 24 December 2026",
+          "url": "https://www.bot.go.tz/ExchangeRate/excRates?lang=sw",
+          "checked_at": "2026-12-27"
         }
       ],
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "highlights": [
         "Fly at dawn with Serengeti Balloon Safaris",
         "Match the launch region to your camp",
         "Rejoin your ground safari after breakfast"
       ],
-      "meta_description": "A pre-dawn transfer leads to a roughly one-hour sunrise flight and bush breakfast; launch region, lodge pickup, park entry and weather arrangements must be c"
+      "meta_description": "A pre-dawn transfer leads to a roughly one-hour sunrise flight and bush breakfast; launch region, lodge pickup, park entry and weather arrangements must be c",
+      "cost_estimate": "<p><strong>Park balloon-safari fee, not the flight package (USD estimate; official tariff checked 27 December 2026).</strong> TANAPA lists a Serengeti “Balloon Safari Fee” of TZS 127,750 for 1 July 2026–30 June 2027. At the Bank of Tanzania’s 24 December 2026 mean exchange rate, this is approximately US$46 per listed park fee. This is not the balloon operator’s full passenger price and does not establish that it includes the flight, transfers, breakfast, taxes or accommodation. Request the operator’s written all-in rate and check whether this park fee is already included, to avoid paying it twice. <a href=\"https://tanzaniaparks.go.tz/tourism/visitor-information/tariff/serengeti\">TANAPA Serengeti tariff</a>; <a href=\"https://www.bot.go.tz/ExchangeRate/excRates?lang=sw\">Bank of Tanzania exchange rates, 24 December 2026</a>.</p>"
     },
     {
       "slug": "cape-coast-kakum-guided-visit",
