@@ -3297,7 +3297,7 @@ export const photoLibrary = {
       "kind": "photograph",
       "property": false,
       "exact_subject": false,
-      "requires_attribution": false,
+      "requires_attribution": true,
       "changes": "Unsplash CDN JPEG downloaded at full source dimensions without edits.",
       "caption": "Ouidah beach at sunset; illustrative destination photo, not Casa del Papa Resort. Photo by Omoniyi David via Unsplash.",
       "description": "The Unsplash source page identifies the location as Ouidah, Benin. This image does not depict Casa del Papa Resort."
