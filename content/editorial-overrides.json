@@ -1535,6 +1535,7 @@
     },
     {
       "slug": "kwame-nkrumah-memorial-park",
+      "cost_estimate": "<p><strong>Admission estimate (USD equivalent; official fees checked 27 December 2026).</strong> The Park's official rate page lists non-Ghanaian adult admission at GHS 100, tertiary students GHS 60 and children GHS 30; Ghanaian adult admission is GHS 25, with lower tertiary and child categories also listed. Using the 26 December 2026 Xe mid-market rate of GHS 11.9877 per US$1, that is approximately US$8.34, US$5.01 and US$2.50 for the non-Ghanaian categories, and US$2.09 for a Ghanaian adult. Your card or cash exchange rate may differ. This is admission only: travel to the park, any separately arranged guide, meals, souvenirs and event logistics are not included. Confirm age/student evidence, current cedi fees and the rate used at checkout with the park. Sources: <a href=\"https://knmp.gov.gh/new/visiting-hours-rates/\">official park rates</a> and <a href=\"https://www.xe.com/en-us/currencytables/?from=GHS\">dated GHS/USD reference</a>.</p>",
       "name": "Kwame Nkrumah Memorial Park",
       "region_id": 15,
       "country_id": 45,
@@ -2050,6 +2051,7 @@
       "country_id": 55,
       "attraction_id": "repo:attractions:kibale-national-park",
       "slug": "kibale-forest-camp",
+      "cost_estimate": "<p><strong>2026 nightly estimate (USD per unit; checked 27 December 2026, valid through 31 December 2026).</strong> Nature Lodges Uganda publishes Kibale Forest Camp double/twin rates of $80–$205 per unit per night, depending on Explorer versus Luxury Safari Tent and room-only meal plan selection among bed and breakfast, half-board and full-board. Single occupancy is listed at $50–$135 per night. The rate page says its amounts include VAT and accommodation taxes. Explorer Tents use a nearby shared bathroom block; Luxury Safari Tents are self-contained. Park admission, chimpanzee permits, transfers, transport and other activities are not part of these accommodation rates unless separately included in a written offer. The 2026 table expires on 31 December, so ask the lodge for its 2027 tariff before booking next-year dates. <a href=\"https://naturelodgesuganda.com/rates-offers/\">Nature Lodges Uganda official rates and offers</a>.</p>",
       "name": "Kibale Forest Camp",
       "property_type": "Tented camp",
       "location_name": "Kibale National Park forest edge, Kyenjojo District, western Uganda",
@@ -6023,6 +6025,7 @@
     {
       "attraction_id": "repo:attractions:kwame-nkrumah-memorial-park",
       "slug": "kwame-nkrumah-memorial-park-guided-visit",
+      "cost_estimate": "<p><strong>Ticket and tour budget (USD equivalent; official admission fees checked 27 December 2026).</strong> The official Park rate page lists non-Ghanaian admission at GHS 100 for adults, GHS 60 for tertiary students and GHS 30 for children. At the 26 December 2026 Xe mid-market reference of GHS 11.9877 per US$1, these are about US$8.34, US$5.01 and US$2.50; exchange providers and card issuers may use different rates. The admission tariff does not state a guided-tour charge, so treat this as the ticket component only and get a written guide or tour quote if you want a hosted visit. Transport, meals, souvenirs and event logistics are also extra. Confirm category documents and current GHS prices with the Park. Sources: <a href=\"https://knmp.gov.gh/new/visiting-hours-rates/\">official visiting-hours and rates</a> and <a href=\"https://www.xe.com/en-us/currencytables/?from=GHS\">dated exchange reference</a>.</p>",
       "name": "Kwame Nkrumah Memorial Park guided visit",
       "location_name": "Accra, Ghana",
       "listing_summary": "A guided half-day visit to Ghana's founding father's memorial: museum, mausoleum, Freedom Wall and gardens. Agree the guide, meeting point and pace before booking; combine with Independence Square and the Arts Centre.",
