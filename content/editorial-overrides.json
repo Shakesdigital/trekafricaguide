@@ -1153,11 +1153,17 @@
         {
           "label": "Zambia Tourism: South Luangwa visitor guide",
           "url": "https://www.zambiatourism.com/destinations/national-parks/south-luangwa-national-park/"
+        },
+        {
+          "label": "Published fee schedule reviewed 27 December 2026; see date caveat in estimate",
+          "url": "https://www.zambiatourism.com/park-entry-fees/",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11"
+      "last_researched": "2026-12-27",
+      "cost_estimate": "<p><strong>Park-entry planning estimate (USD; published table checked 27 December 2026).</strong> Zambia Tourism’s public park-entry table, explicitly labelled for 2025, lists South Luangwa at US$25 per international visitor per day, US$20 for residents/SADC visitors and US$30 for self-drivers in the applicable category. Children aged 5–13 are listed at half the person-entry fee. Because the table is dated 2025 and newer public tariff confirmation was not found, use these figures only as a planning reference and confirm the current charge with the Department of National Parks and Wildlife or your lodge. Entry does not include a vehicle hire, guide, walking-safari operator, accommodation, transfers, meals or other activities. <a href=\"https://www.zambiatourism.com/park-entry-fees/\">Zambia Tourism: park-entry fees</a>.</p>"
     },
     {
       "slug": "victoria-falls",
@@ -1536,13 +1542,18 @@
         {
           "label": "Ridge Royal Hotel: official address and property information",
           "url": "https://www.ridgeroyalhotel.com.gh/"
+        },
+        {
+          "label": "Published fee schedule reviewed 27 December 2026; see date caveat in estimate",
+          "url": "https://gmmb.gov.gh/st-georges-castle-elmina-castle-elmina-1482/",
+          "checked_at": "2026-12-27"
         }
       ],
       "status": "published",
       "published_at": null,
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-13",
+      "last_researched": "2026-12-27",
       "hero_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Elmina_Castle_-_Elmina.jpg/1280px-Elmina_Castle_-_Elmina.jpg",
       "hero_image_alt": "Elmina Castle, Elmina",
       "gallery": [
@@ -1561,7 +1572,8 @@
           "url": "https://www.ridgeroyalhotel.com.gh/",
           "description": "Cape Coast base on Residential Road; arrange a separate transfer to Elmina and confirm the complete room and transport quotation."
         }
-      ]
+      ],
+      "cost_estimate": "<p><strong>Published admission reference (GHS; latest GMMB schedule located, checked 27 December 2026).</strong> Ghana Museums and Monuments Board lists GH₵80 for a non-Ghanaian adult at St George’s Castle (Elmina Castle). The same page says its entrance fees were reviewed on 1 July 2023, so treat GH₵80 as the latest public posted rate found, not a guaranteed 2026 price; confirm with the castle before travelling. Admission is separate from transport, meals, a private guide or a broader Cape Coast excursion. <a href=\"https://gmmb.gov.gh/st-georges-castle-elmina-castle-elmina-1482/\">GMMB: St George’s Castle rates and opening details</a>.</p>"
     },
     {
       "slug": "kwame-nkrumah-memorial-park",
@@ -5638,7 +5650,7 @@
       "source_url": "https://www.zambiatourism.com/destinations/national-parks/south-luangwa-national-park/",
       "featured": false,
       "sort_order": 91,
-      "last_researched": "2026-11-19",
+      "last_researched": "2026-12-27",
       "research_sources": [
         {
           "label": "Zambia Tourism: South Luangwa National Park visitor guide — walking safari originated in South Luangwa; mobile walking safaris camp-to-camp through roadless river country; nature walks a few hours with a qualified walking guide and armed ranger; night drives; park 9,050 km², founded 1972; April–October dry-season progression, November–March wet season; Mfuwe airport hub with Proflight Zambia year-round flights; Chipata road 123 km/≈2 h; Valley of the Leopard; checked 9 November 2026",
@@ -5654,9 +5666,15 @@
           "label": "Publication verification — activity page live verification at 2026-11-19",
           "url": "https://trekafricaguide.com/activities/south-luangwa-walking-safari/",
           "checked_at": "2026-11-19"
+        },
+        {
+          "label": "Published fee schedule reviewed 27 December 2026; see date caveat in estimate",
+          "url": "https://www.zambiatourism.com/park-entry-fees/",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Plan a South Luangwa walking safari: Zambia Tourism's guided-walk and armed-ranger framework, half-day versus mobile walks, dry-season timing and what to confirm before booking."
+      "meta_description": "Plan a South Luangwa walking safari: Zambia Tourism's guided-walk and armed-ranger framework, half-day versus mobile walks, dry-season timing and what to confirm before booking.",
+      "cost_estimate": "<p><strong>Park-entry component and activity quote (USD; published fee reference checked 27 December 2026).</strong> Zambia Tourism’s public 2025 fee table lists South Luangwa entry at US$25 per international visitor per day (US$20 for residents/SADC categories); it lists US$30 in the self-driver category. That dated table is not a current walking-safari package tariff. A guided walking safari’s total depends on the lodge/operator, season, transfers and whether park fees are bundled. Request a written breakdown for the walk, guides, transfers, conservation fee, meals and accommodation; confirm current park charges before payment. <a href=\"https://www.zambiatourism.com/park-entry-fees/\">Zambia Tourism: park-entry fees</a>.</p>"
     },
     {
       "slug": "nyungwe-canopy-walk",
