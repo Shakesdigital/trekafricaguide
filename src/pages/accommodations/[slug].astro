@@ -20,6 +20,7 @@ export async function getStaticPaths() {
 
 const model = await getSiteModel();
 const { accommodation } = Astro.props;
+const galleryImages = normalizeList(accommodation.gallery).length ? normalizeList(accommodation.gallery) : [accommodation.hero_image_url];
 const sidebar = relatedSidebar(model, accommodation, 'accommodation');
 ---
 <SiteLayout model={model} title={accommodation.name} description={accommodation.listing_summary || accommodation.detail_intro}>
@@ -31,7 +32,7 @@ const sidebar = relatedSidebar(model, accommodation, 'accommodation');
         <h1>{accommodation.name}</h1>
         
       </div>
-      <Gallery images={normalizeList(accommodation.gallery).length ? normalizeList(accommodation.gallery) : [accommodation.hero_image_url]} alt={accommodation.name} caption={photoContext(accommodation.hero_image_url)} />
+      <Gallery images={galleryImages} alt={accommodation.name} caption={photoContext(galleryImages[0])} />
       
     </div>
   </section>
