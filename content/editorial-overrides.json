@@ -491,7 +491,7 @@
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-10-11",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "SafariBookings reviews dated August–September 2026 repeatedly mention elephants. Jasmine Tsai's 2 September review valued a clear Kilimanjaro view, while Bettie's 7 August review records disappointment that cloud hid the mountain. The useful planning lesson is to choose Amboseli for its wildlife as well as its backdrop; these individual accounts do not predict the weather for another visit.",
       "nearby_stay_options": [
         {
@@ -509,7 +509,8 @@
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Elephant_-_Amboseli_National_Park%2C_Kenya_%2854187030338%29.jpg/1280px-Elephant_-_Amboseli_National_Park%2C_Kenya_%2854187030338%29.jpg",
         "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Sunrise%2C_Amboseli_National_Park%2C_Kenya.jpg/1280px-Sunrise%2C_Amboseli_National_Park%2C_Kenya.jpg",
         "https://upload.wikimedia.org/wikipedia/commons/b/bc/Amboseli_National_Park_scenery.JPG"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Park-entry estimate (USD; Kenya Wildlife Service checked 27 December 2026).</strong> KWS lists US$50 per non-resident adult for entry to Amboseli; the published category table also gives US$25 for a non-resident child. Treat this as the admission charge for the stated visitor category, not a safari package. It does not include transport to the park, a vehicle or guide, accommodation, meals, camping or other activities. Kenya resident and East African citizen prices differ, and proof of category may be required. Confirm the current ticket and its validity period for your travel date through KWS before payment. <a href=\"https://kws.go.ke/park/amboseli-national-park/\">Kenya Wildlife Service: Amboseli rates and visitor information</a>.</p>"
     },
     {
       "slug": "murchison-falls-national-park",
@@ -2605,15 +2606,21 @@
         {
           "label": "Expedia: Mfuwe hotels guide — Mfuwe Lodge not among listed OTA properties (checked 2026-11-11)",
           "url": "https://www.expedia.com/Mfuwe-Hotels.d2276.Travel-Guide-Hotels"
+        },
+        {
+          "label": "Official cost and rate information, checked 27 December 2026",
+          "url": "https://bushcampcompany.com/products/mfuwe-lodge/",
+          "checked_at": "2026-12-27"
         }
       ],
-      "last_researched": "2026-11-11",
+      "last_researched": "2026-12-27",
       "hero_image_url": "/images/stock/starter/mfuwe-lodge.jpg",
       "hero_image_alt": "Thatched dining area and terrace at Mfuwe Lodge, Zambia",
       "gallery": [
         "/images/stock/starter/mfuwe-lodge.jpg"
       ],
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>2027 nightly estimate (USD; operator tariff checked 27 December 2026).</strong> Mfuwe Lodge lists seasonal rates of US$580–835 per person sharing per night. Its 2027 rate page lists international-adult park fees and levies separately at US$95 per person per night, so the indicative combined base is US$675–930 per person sharing before other incidentals. The lodge rate includes accommodation, most meals, house drinks, daily laundry, scheduled game drives and walking safaris, VAT and government service charge. Confirm the exact season band, room basis, transfers and any premium drinks, spa services or gratuities in the written quote. The US$95 government charge can change. Sources: <a href=\"https://bushcampcompany.com/products/mfuwe-lodge/\">Mfuwe Lodge official rates</a> and <a href=\"https://bushcampcompany.com/pages/plan-now/\">Bushcamp Company planning and inclusions</a>."
     },
     {
       "region_id": 16,
@@ -5133,13 +5140,14 @@
           "checked_at": "2026-10-24"
         }
       ],
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "highlights": [
         "Explore Amboseli’s wetland and dry habitats with a guide",
         "Understand the long Nairobi day-trip trade-off",
         "Discuss optional community participation before booking"
       ],
-      "meta_description": "A long Nairobi-to-Amboseli day tour pairs a guided park drive with Maasai cultural content; confirm drive time, entry fees, pickup and optional village visit"
+      "meta_description": "A long Nairobi-to-Amboseli day tour pairs a guided park drive with Maasai cultural content; confirm drive time, entry fees, pickup and optional village visit",
+      "cost_estimate": "<p><strong>Admission and safari-budget estimate (USD; checked 27 December 2026).</strong> KWS lists Amboseli entry at US$50 per non-resident adult and US$25 per non-resident child. This is the park admission component only. The guided game-drive article does not establish one fixed operator price: vehicle, guide, pickup location, duration, group size and whether admission is bundled all change the quote. Ask the operator to itemize park entry, transport, vehicle and guide, meals, accommodation and any taxes so you can compare like with like. Residents and East African citizens use different KWS categories. Reconfirm the current admission ticket and package inclusions before booking. <a href=\"https://kws.go.ke/park/amboseli-national-park/\">Kenya Wildlife Service: Amboseli rates</a>.</p>"
     },
     {
       "slug": "serengeti-balloon-safari",
