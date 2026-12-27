@@ -10124,6 +10124,32 @@ export const photoLibrary = {
       "exact_subject_evidence": "Commons file is categorized Beaches of Elmina and titled Shoreline in Elmina, Ghana. Visually checked; sea, rocky shore and palms, with no identifiable people. This is contextual destination imagery only, not Lemon Beach Resort.",
       "reuse_note": "Commons lists Abby Imani as creator and CC BY-SA 4.0. The original endpoint was rate-limited; use the Commons 3840×2880 derivative unchanged. Visible attribution, source and license links are required; share-alike applies to adaptations."
     },
+    "/images/editorial/avani-victoria-falls-resort/victoria-falls-zambia-gypsy-denise-1972.jpg": {
+      "slug": "victoria-falls-zambia-gypsy-denise-1972",
+      "local_path": "/images/editorial/avani-victoria-falls-resort/victoria-falls-zambia-gypsy-denise-1972.jpg",
+      "title": "Victoria Falls Zambia.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_Zambia.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Victoria_Falls_Zambia.jpg",
+      "source_revision": "Wikimedia Commons File:Victoria Falls Zambia.jpg, checked 2026-12-28",
+      "creator": "Gypsy Denise",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "1972",
+      "sha256": "E88CCECE3F77AC4A62558B63F2A9542690AFBA8221705C4EF98B5654E07853C6",
+      "width": 3648,
+      "height": 2736,
+      "exact_subject": false,
+      "subject": "Victoria Falls seen from the Zambian side; destination context only, not Avani Victoria Falls Resort",
+      "alt": "Illustrative view of Victoria Falls from the Zambian side; not Avani Victoria Falls Resort.",
+      "caption": "Illustrative historic view of Victoria Falls from the Zambian side; not Avani Victoria Falls Resort. Photo by Gypsy Denise, CC BY-SA 4.0. Original image unchanged.",
+      "property": false,
+      "kind": "photograph",
+      "requires_attribution": true,
+      "changes": "Original Commons JPEG used unchanged; no edits.",
+      "checked_at": "2026-12-28",
+      "exact_subject_evidence": "Commons file description identifies Victoria Falls taken from the Zambian side; visually inspected original shows the Falls. It is not a view of the resort or its grounds.",
+      "reuse_note": "Commons lists Gypsy Denise as creator and CC BY-SA 4.0. Keep the visible attribution, source and license links. Share-alike applies to adaptations; this original is unchanged."
+    },
     "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg": {
       "slug": "fairway-kampala-street-life-pexels-35603022",
       "local_path": "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg",
@@ -16455,6 +16481,14 @@ export const photoLibrary = {
       }
     },
     "accommodations": {
+      "avani-victoria-falls-resort": {
+        "hero_image_url": "",
+        "hero_image_alt": "Illustrative view of Victoria Falls from the Zambian side; not Avani Victoria Falls Resort.",
+        "replaces": [],
+        "gallery": [
+          "/images/editorial/avani-victoria-falls-resort/victoria-falls-zambia-gypsy-denise-1972.jpg"
+        ]
+      },
       "chobe-safari-lodge": {
         "hero_image_url": "/images/editorial/chobe-safari-lodge/chobe-safari-lodge-block-digr-2011.jpg",
         "hero_image_alt": "Exterior guest-room block at Chobe Safari Lodge in Kasane, photographed January 2011.",
