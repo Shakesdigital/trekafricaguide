@@ -27,5 +27,5 @@ export function applyPhotoDefaults(table, row) {
 
 export function photoContext(src) {
   const photo = photoLibrary.images[src];
-  return photo && !photo.property ? `Destination setting: ${photo.subject}. This is not a photograph of the accommodation.` : '';
+  return photo?.caption || (photo && !photo.property ? `Destination setting: ${photo.subject}. This is not a photograph of the accommodation.` : '');
 }

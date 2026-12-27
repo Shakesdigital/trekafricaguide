@@ -12,7 +12,7 @@ const requiredCredits = Object.entries(photoLibrary.images).filter(([, credit]) 
     <div class="credit-grid">
       {requiredCredits.map(([src, credit]) => <figure>
         <img src={src} alt={credit.alt || credit.subject} loading="lazy" width="480" height="300" />
-        <figcaption><strong>{credit.subject}</strong><br />{credit.title || credit.alt}<br />{credit.creator} · <a href={credit.license_url}>{credit.license}</a><br />{credit.date && <>Photographed: {credit.date}<br /></>}<a href={credit.source_page}>Original photograph and licence</a></figcaption>
+        <figcaption><strong>{credit.subject}</strong><br />{credit.title || credit.alt}<br />{credit.creator} · <a href={credit.license_url}>{credit.license}</a><br />{credit.date && <>Photographed: {credit.date}<br /></>}{credit.changes && <>Changes: {credit.changes}<br /></>}<a href={credit.source_page}>Original photograph and licence</a></figcaption>
       </figure>)}
     </div>
   </div></section>

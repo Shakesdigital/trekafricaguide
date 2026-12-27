@@ -4753,6 +4753,16 @@
           "label": "NCAA official site — Information page (access: Arusha–Lodoare 160 km ~2 hours, JRO ~55 km to Arusha, 4x4 essential)",
           "url": "https://www.ngorongorocrater.org/information.html",
           "checked_at": "2026-12-04"
+        },
+        {
+          "label": "Wikimedia Commons — Harvey Barrison photo metadata and original caption stating this is sunrise viewed from a room at Ngorongoro Serena Safari Lodge, looking toward Lake Magadi; CC BY-SA 2.0",
+          "url": "https://commons.wikimedia.org/wiki/File:Ngorongoro_2012_05_30_2314_(7500937210).jpg",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Serena Hotels current official page — rooms arranged around the Crater rim with private balconies and uninterrupted views of the volcanic amphitheatre; checked 2026-12-27",
+          "url": "https://www.serenahotels.com/ngorongoro",
+          "checked_at": "2026-12-27"
         }
       ],
       "traveler_feedback": "No independently verified dated guest reviews at research time. Tripadvisor and Booking.com pages exist for this property but their reviews and live availability could not be independently checked; readers should confirm current guest experience directly on those platforms for their dates.",
@@ -4760,9 +4770,11 @@
       "status": "published",
       "rating": null,
       "review_count": 0,
-      "hero_image_url": "",
-      "hero_image_alt": "No licensed property photograph available",
-      "gallery": [],
+      "hero_image_url": "/images/editorial/ngorongoro-serena-safari-lodge/ngorongoro-room-view-harvey-barrison-2012.jpg",
+      "hero_image_alt": "Sunrise view across Ngorongoro Crater toward Lake Magadi, photographed from a lodge room in 2012.",
+      "gallery": [
+        "/images/editorial/ngorongoro-serena-safari-lodge/ngorongoro-room-view-harvey-barrison-2012.jpg"
+      ],
       "published_at": "2026-12-04",
       "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Ngorongoro Serena Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.serenahotels.com/ngorongoro\">Request or check a current rate for Ngorongoro Serena Safari Lodge</a>.</p>"
     },
