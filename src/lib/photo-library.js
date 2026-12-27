@@ -10049,31 +10049,6 @@ export const photoLibrary = {
       "exact_subject_evidence": "The Pexels page lists the subject as Kampala, Uganda with a vibrant street scene (photo 35603022, published 2026-01-10). Visual inspection confirms Kampala urban traffic, taxis, motorcycles and city commerce.",
       "reuse_note": "Pexels License permits website use without public attribution. Used as a destination-setting photo for the Fairway Boutique Hotel listing; it must not be presented as a photograph of the hotel itself."
     },
-    "/images/editorial/fairway-boutique-hotel/kampala-market-scene-josh-dago-33691593.jpeg": {
-      "slug": "fairway-kampala-market-pexels-33691593",
-      "local_path": "/images/editorial/fairway-boutique-hotel/kampala-market-scene-josh-dago-33691593.jpeg",
-      "source_page": "https://www.pexels.com/photo/busy-kampala-street-market-scene-with-traffic-33691593/",
-      "source_revision": "Pexels photo 33691593, checked 2026-12-28",
-      "title": "Busy Kampala Street Market Scene with Traffic",
-      "creator": "josh_ dago__",
-      "license": "Pexels License",
-      "license_url": "https://www.pexels.com/license/",
-      "sha256": "0C03704E38CF32A64E86B81F96AF4A56BAA149C7EB39CD1523B6011668B4DAD7",
-      "width": 4480,
-      "height": 5600,
-      "exact_subject": true,
-      "date": "2025-08-30",
-      "subject": "Busy Kampala street market with traffic and shops; city context, not hotel property",
-      "alt": "Illustrative Kampala street market scene; not the Fairway Boutique Hotel.",
-      "caption": "Illustrative view of a busy Kampala street market, not a photograph of the Fairway Boutique Hotel or its grounds.",
-      "property": false,
-      "kind": "photograph",
-      "requires_attribution": true,
-      "changes": "Original photo used without edits; creator, source and licence are credited by the publisher.",
-      "checked_at": "2026-12-28",
-      "exact_subject_evidence": "The Pexels source page identifies the photograph as a Kampala, Uganda street market scene; visual inspection confirms the busy market street and traffic. It does not depict the hotel.",
-      "reuse_note": "Pexels License permits website reuse. The image is contextual city scenery and must not be presented as the hotel or its grounds."
-    },
     "/images/editorial/mfuwe-lodge/mfuwe-chalet-exterior-2011.jpg": {
       "slug": "mfuwe-chalet-exterior-2011",
       "local_path": "/images/editorial/mfuwe-lodge/mfuwe-chalet-exterior-2011.jpg",
@@ -16733,10 +16708,7 @@ export const photoLibrary = {
         "hero_image_url": "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg",
         "hero_image_alt": "Everyday traffic and commerce on a busy Kampala street, the city setting around the Fairway Boutique Hotel",
         "replaces": [],
-        "gallery": [
-          "/images/editorial/fairway-boutique-hotel/kampala-market-scene-josh-dago-33691593.jpeg",
-          "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg"
-        ]
+        "gallery": []
       }
     },
     "local_destinations": {
