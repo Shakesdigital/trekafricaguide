@@ -3897,7 +3897,7 @@
           "url": "https://trekafricaguide.com/attractions/elmina-castle/"
         }
       ],
-      "last_researched": "2026-11-11",
+      "last_researched": "2026-12-27",
       "rating": null,
       "review_count": 0,
       "status": "published",
@@ -3905,7 +3905,8 @@
       "hero_image_url": "",
       "hero_image_alt": "No licensed property photograph available",
       "gallery": [],
-      "traveler_feedback": "Booking.com: 9.2/10 (Wonderful) from 196 reviews (categories: Cleanliness 9.4, Comfort 9.4, Facilities 9.1, Location 8.8, Staff 9.6, Value 8.8, Free WiFi 9.0) — checked 11 November 2026; Expedia 9.4/10, Google 4.6/5, TripAdvisor 4.8/5 (2,068+ verified reviews) per official site. Awards: TripAdvisor Travellers' Choice 2023, Hotels.com Superb 2022, Booking.com Traveller Review Awards 2023. Individual reviews cited (2025): Ashley (US, Apr 2025) — 'great vibes, new menu, entertainment, upgrades'; Ahmad (US) — 'nicest property on the coast, European owned/operated'; Serenity (Ghana) — 'beautiful, well maintained, perfect for exploring Cape Coast and Elmina'. Published reviews are subjective accounts, not a service guarantee."
+      "traveler_feedback": "Booking.com: 9.2/10 (Wonderful) from 196 reviews (categories: Cleanliness 9.4, Comfort 9.4, Facilities 9.1, Location 8.8, Staff 9.6, Value 8.8, Free WiFi 9.0) — checked 11 November 2026; Expedia 9.4/10, Google 4.6/5, TripAdvisor 4.8/5 (2,068+ verified reviews) per official site. Awards: TripAdvisor Travellers' Choice 2023, Hotels.com Superb 2022, Booking.com Traveller Review Awards 2023. Individual reviews cited (2025): Ashley (US, Apr 2025) — 'great vibes, new menu, entertainment, upgrades'; Ahmad (US) — 'nicest property on the coast, European owned/operated'; Serenity (Ghana) — 'beautiful, well maintained, perfect for exploring Cape Coast and Elmina'. Published reviews are subjective accounts, not a service guarantee.",
+      "cost_estimate": "<p><strong>Published nightly room estimates (USD; property rates checked 27 December 2026).</strong> Lemon Beach Resort currently displays room rates from US$139 per night for its African Chalet (up to two guests) to US$344 for its family African Villa (up to four guests). The page also lists continental double/twin options at US$173–189 and a two-person African Villa at US$205. Breakfast is shown among the room amenities. The page does not clearly state a rate-validity period or whether every tax and fee is included; check the exact dates, occupancy, cancellation terms and final total in the resort’s booking flow. Excursions, transfers, meals beyond any included breakfast and other extras should be confirmed separately. <a href=\"https://www.lemonbeachresort.com/\">Lemon Beach Resort official rooms and rates</a>.</p>"
     },
     {
       "region_id": 16,
@@ -4226,10 +4227,15 @@
         {
           "label": "Booking.com — Freetown city listing page (13 November 2026)",
           "url": "https://www.booking.com/city/sl/freetown.html"
+        },
+        {
+          "label": "Official room rates checked 27 December 2026",
+          "url": "https://hotelbarmoi.com/rooms/",
+          "checked_at": "2026-12-27"
         }
       ],
       "traveler_feedback": "Booking.com showed a guest score of 8.4 \"Very good\" from 118 reviews when checked 13 November 2026, with sub-scores Staff 9.2, Free WiFi 9.0, Comfort 8.8, Cleanliness 8.6, Location 8.5, Facilities 8.2. Individual review excerpts on the same page praised the staff, breakfast, quiet location and ocean position. These are provider-collected opinions at one moment in time, not a survey by this site, and scores change; no rating is assigned here.",
-      "last_researched": "2026-11-13",
+      "last_researched": "2026-12-27",
       "status": "published",
       "published_at": "2026-11-13T12:00:00Z",
       "hero_image_url": "/images/editorial/hotel-barmoi-freetown/lumley-beach-kefel.jpg",
@@ -4241,7 +4247,8 @@
         "/images/editorial/hotel-barmoi-freetown/cotton-tree-freetown-trede.jpg",
         "/images/editorial/hotel-barmoi-freetown/freetown-aerial-hond.jpg",
         "/images/editorial/hotel-barmoi-freetown/central-freetown-night-bangura.jpg"
-      ]
+      ],
+      "cost_estimate": "<p><strong>Published nightly room estimates (USD; property rates checked 27 December 2026).</strong> Hotel Barmoi displays standard room and standard twin rates from US$95 per room per night, a luxury suite from US$180 and the penthouse from US$300. Its page says 15% GST and a 2% tourism levy are included. Complimentary breakfast is listed for the standard room, standard twin and penthouse; confirm whether the luxury suite rate includes breakfast and verify the exact dates, room availability and occupancy in the booking quote. These are property-published starting rates, not a guaranteed price for every date. The page does not define other possible extras, so confirm airport transfer, meals beyond breakfast, laundry and any service charges separately. <a href=\"https://hotelbarmoi.com/rooms/\">Hotel Barmoi official rooms and rates</a>.</p>"
     },
     {
       "region_id": 16,
