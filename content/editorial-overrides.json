@@ -589,18 +589,24 @@
           "label": "Ngorongoro Conservation Area Authority: overview of the area's conservation, residents and tourism remit; checked 16 December 2026. No visitor schedules, access rules, fees or animal counts used.",
           "url": "https://www.ngorongorocrater.org/welcome.html",
           "checked_at": "2026-12-16"
+        },
+        {
+          "label": "NCAA official visitor tariff checked 27 December 2026",
+          "url": "https://safariportal2.ncaa.go.tz/price-tariff",
+          "checked_at": "2026-12-27"
         }
       ],
       "rating": null,
       "review_count": 0,
-      "last_researched": "2026-12-16",
+      "last_researched": "2026-12-27",
       "hero_image_url": "https://unsplash.com/photos/rkOWXsNJcoo/download?force=true",
       "hero_image_alt": "Grassland beside a lake in Ngorongoro Crater.",
       "gallery": [
         "https://unsplash.com/photos/rkOWXsNJcoo/download?force=true"
       ],
       "status": "published",
-      "published_at": "2026-12-04"
+      "published_at": "2026-12-04",
+      "cost_estimate": "<p><strong>Admission estimate (USD; NCAA tariff checked 27 December 2026).</strong> The Ngorongoro Conservation Area Authority tariff lists US$60 for a non-East-African adult and US$20 for a child aged 5–15; children under five are listed at no charge. This is area entry, not a complete crater visit budget. It excludes vehicle/crater service charges, transport, guide, accommodation, meals and optional activities. The tariff has separate prices for expatriates, East African citizens and Tanzanian citizens, so check your category and the total vehicle bill with your operator before payment. <a href=\"https://safariportal2.ncaa.go.tz/price-tariff\">NCAA official price tariff</a>.</p>"
     },
     {
       "slug": "maasai-mara",
@@ -6698,7 +6704,7 @@
       "status": "published",
       "featured": false,
       "sort_order": 106,
-      "last_researched": "2026-12-04",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "<p>GetYourGuide reviews for Jaynevy Tours product 958851 (4.1/5 from 10 reviews, checked 3 Dec 2026): positive — Demetris (Cyprus, Sep 2026) 5/5: amazing tour, saw many animals, professional resolution of hotel miscommunication; Maria (US, Sep 2026) 5/5: saw all Big Five including white rhino; Melek (Switzerland, Sep 2026) 5/5: great guide, highly recommend. Critical — Christopher (US, Sep 2025) 3/5: disorganized pickup (4:30 am promised, 5:30 am actual), long transfers, confusion on return; Ata (Israel, Sep 2025) 2/5: driver distracted/rushed, Maasai culture not delivered; Chile traveler (Sep 2025) 2/5: rude/aggressive driver, Maasai culture missing. These are individual experiences, not guarantees. Confirm current driver quality and pickup reliability with the operator before booking.</p>",
       "research_sources": [
         {
@@ -6745,10 +6751,16 @@
           "label": "Trek Africa Guide live attraction page (draft) and Karatu destination (draft); checked 3 Dec 2026",
           "url": "https://trekafricaguide.com/attractions/ngorongoro-conservation-area/",
           "checked_at": "2026-12-03"
+        },
+        {
+          "label": "NCAA official visitor tariff checked 27 December 2026",
+          "url": "https://safariportal2.ncaa.go.tz/price-tariff",
+          "checked_at": "2026-12-27"
         }
       ],
       "meta_description": "A full-day game drive into the Ngorongoro Crater from Arusha, Karatu or Mto Wa Mbu. 25,000+ resident animals, black rhino, dense lions. NCAA fees, gate hours, mandatory guide and vehicle requirements — confirm with operator before booking.",
-      "published_at": "2026-12-04"
+      "published_at": "2026-12-04",
+      "cost_estimate": "<p><strong>Permit component and total-trip estimate (USD; NCAA tariff checked 27 December 2026).</strong> The current NCAA tariff lists area entry at US$60 per non-East-African adult and US$20 per child aged 5–15 (under five free). That does not cover the vehicle/crater service charge, driver-guide, transfer, meals or accommodation; these are commonly quoted together and vary by starting point and operator. Ask for an itemized quote showing the entry fee, crater/vehicle charges, transport and guide, then verify that the permit category matches each traveller. Do not treat the US$60 admission alone as the cost of a full-day crater game drive. <a href=\"https://safariportal2.ncaa.go.tz/price-tariff\">Ngorongoro Conservation Area Authority official tariff</a>.</p>"
     },
     {
       "attraction_id": "repo:attractions:akagera-national-park",
