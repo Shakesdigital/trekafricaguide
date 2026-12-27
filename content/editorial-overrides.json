@@ -4345,9 +4345,13 @@
       "traveler_feedback": "Booking.com 9.3/10 from 11,062 reviews (checked 18 Nov 2026). Representative comments cite 'great location, friendly staff, wonderful breakfast', 'well situated, good food, friendly staff', 'location particularly good for visiting downtown areas and walking to the old Egyptian museum', 'well located hotel right in downtown Cairo', 'top notch security'. These are subjective individual accounts, not an overall rating or a service guarantee.",
       "last_researched": "2026-11-18",
       "status": "published",
-      "hero_image_url": "",
-      "hero_image_alt": "No licensed property photograph available",
-      "gallery": []
+      "hero_image_url": "/images/editorial/steigenberger-hotel-el-tahrir-cairo/tahrir-square-cairo-the-egy-king.jpg",
+      "hero_image_alt": "Context image of Tahrir Square and the Egyptian Museum area in Cairo; it does not depict Steigenberger Hotel El Tahrir.",
+      "gallery": [
+        "/images/editorial/steigenberger-hotel-el-tahrir-cairo/steigenberger-hotel-el-tahrir-cairo-roland-unger.jpg",
+        "/images/editorial/steigenberger-hotel-el-tahrir-cairo/tahrir-square-cairo-the-egy-king.jpg",
+        "/images/editorial/steigenberger-hotel-el-tahrir-cairo/tahrir-square-cairo-radoslaw-botev.jpg"
+      ]
     },
     {
       "region_id": 15,
