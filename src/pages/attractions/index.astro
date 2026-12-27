@@ -6,7 +6,7 @@ import ListingCard from '../../components/ListingCard.astro';
 import { getSiteModel } from '../../lib/site-model.mjs';
 const model = await getSiteModel();
 ---
-<SiteLayout model={model} title="Attractions">
+<SiteLayout model={model} title="Attractions" description="Plan visits to African national parks, heritage sites, and landmarks with practical access notes, route context, and nearby trip ideas.">
   <PageHero eyebrow="Attractions" title="Attractions that shape the trip." text="Compare places by location, route fit, access, and nearby stays before opening the full guide." image="image-slot:attractions-index-hero" />
   <section class="section">
     <div class="container" data-directory="attractions">

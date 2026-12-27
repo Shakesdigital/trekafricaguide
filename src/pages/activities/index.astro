@@ -7,7 +7,7 @@ import { plainText } from '../../lib/content-html.mjs';
 const model = await getSiteModel();
 const hero = model.pageSections.find((section) => section.page_key === 'activities' && section.section_key === 'hero');
 ---
-<SiteLayout model={model} title="Activities">
+<SiteLayout model={model} title="Activities" description="Explore African tours and outdoor experiences, with route context, useful planning notes, and details to confirm with operators before booking.">
   <PageHero eyebrow={hero?.eyebrow || 'Activities'} title={hero?.title || 'Choose the experiences that make the journey.'} text={plainText(hero?.body) || 'Explore activities connected to the attractions in our destination guides, with practical notes and booking links.'} image={hero?.image_url || 'image-slot:attractions-index-hero'} />
   <section class="section"><div class="container" data-listing-archive>
     <form class="filter-form"><label>Country <select data-country-filter name="country"><option value="">All countries</option>{model.countries.filter((country) => model.activities.some((activity) => activity.country.id === country.id)).map((country) => <option value={country.slug}>{country.name}</option>)}</select></label></form>

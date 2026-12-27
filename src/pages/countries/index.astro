@@ -10,7 +10,7 @@ import { getSiteModel } from '../../lib/site-model.mjs';
 import { pickHero } from '../../lib/images.mjs';
 const model = await getSiteModel();
 ---
-<SiteLayout model={model} title="Destinations">
+<SiteLayout model={model} title="Destinations" description="Compare African countries by route options, timing, access, and standout places before choosing where to build your trip.">
   <PageHero eyebrow="Destinations" title="Country guides for choosing the right route." text="Start with fit, access, timing, and the attractions each country does best." image="image-slot:destinations-index-hero" />
   <DestinationTabs items={model.countries} label="Explore countries" minimal autoplay />
   <section class="section">

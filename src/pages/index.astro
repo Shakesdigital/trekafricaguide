@@ -13,7 +13,7 @@ const featuredAttractions = [...model.attractions].sort((a, b) => Number(Boolean
 const featuredInsights = [...model.travelArticles].sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))).slice(0, 8);
 const featuredStays = [...model.accommodations].filter((item) => item.hero_image_url).sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))).slice(0, 8);
 ---
-<SiteLayout model={model} title="Africa travel guide">
+<SiteLayout model={model} title="Africa travel guide" description="Explore Africa with country and destination guides, safari and activity planning, and practical ideas for choosing where to go.">
   <section class="hero">
     <div class="hero-carousel" data-hero-carousel>
       {(hero?.meta?.slides || [{ image_slot: 'home-hero-east-africa' }]).map((slide, index) => (

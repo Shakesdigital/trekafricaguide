@@ -16,7 +16,13 @@ const brand = {
   accent: settings['branding.accent_color'] || DEFAULT_BRAND.accent,
   logo: settings['branding.logo_path'] || DEFAULT_BRAND.logo,
 };
-const title = Astro.props.title ? `${Astro.props.title} | ${brand.name}` : brand.name;
+const providedTitle = Astro.props.title?.trim();
+const titleSuffix = ` | ${brand.name}`;
+const title = !providedTitle || providedTitle === brand.name
+  ? brand.name
+  : providedTitle.endsWith(titleSuffix)
+    ? providedTitle
+    : `${providedTitle}${titleSuffix}`;
 const description = Astro.props.description || settings['seo.default_meta_description'] || DEFAULT_BRAND.tagline;
 // The live site serves the trailing-slash form as 200 and 301-redirects the
 // non-slash form to it (verified 25 Nov 2026). Canonical, sitemap and RSS must
