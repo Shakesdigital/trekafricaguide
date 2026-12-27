@@ -4920,16 +4920,27 @@
       "source_url": "https://www.getyourguide.com/en-gb/argana-l191087/marrakech-street-food-tour-with-a-local-guide-t490970/",
       "status": "published",
       "published_at": "2026-10-17T07:30:00Z",
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "traveler_feedback": "GetYourGuide displayed 4.8/5 from 4,104 reviews on 2026-10-17. Verified September 2026 reviews praised guides, food variety and local context; others noted brisk pace, substantial walking, heat and a value concern. Individual reports are not guarantees.",
       "research_sources": [
         {
           "label": "Exact Marrakech food walk, menu examples and dated reviews",
           "url": "https://www.getyourguide.com/en-gb/argana-l191087/marrakech-street-food-tour-with-a-local-guide-t490970/",
           "checked_at": "2026-10-24"
+        },
+        {
+          "label": "GetYourGuide listing and displayed starting price, checked 27 December 2026",
+          "url": "https://traveler-web.gygservice.com/de-AT/argana-l191087/marrakech-street-food-tour-mit-einem-ortskundigen-guide-t490970",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "European Central Bank exchange rates, 24 December 2026",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "checked_at": "2026-12-27"
         }
       ],
-      "meta_description": "Explore Marrakech through small tastings and a local guide’s explanations. Arrive hungry, clarify dietary needs beforehand and leave time to enjoy the medina"
+      "meta_description": "Explore Marrakech through small tastings and a local guide’s explanations. Arrive hungry, clarify dietary needs beforehand and leave time to enjoy the medina",
+      "cost_estimate": "<p><strong>Starting-price estimate (USD equivalent; listing checked 27 December 2026).</strong> The linked GetYourGuide listing showed a starting price of about €75 per adult. At the European Central Bank’s 24 December 2026 reference rate (€1 = US$1.0695), that is approximately US$80 per person before any card or currency-conversion fee. This is a starting listing price, not a guaranteed date-specific total. The listing describes a walking street-food tour, but the exact current package inclusions, tastings, drinks, pickup and cancellation conditions should be checked for the selected date; budget transport to the meeting point and any personal purchases separately. <a href=\"https://traveler-web.gygservice.com/de-AT/argana-l191087/marrakech-street-food-tour-mit-einem-ortskundigen-guide-t490970\">GetYourGuide: Marrakech street-food tour listing</a>; <a href=\"https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html\">ECB exchange rates, 24 December 2026</a>.</p>"
     },
     {
       "slug": "victoria-falls-zambezi-white-water-rafting",
