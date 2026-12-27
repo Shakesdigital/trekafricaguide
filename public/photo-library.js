@@ -5343,6 +5343,26 @@ export const photoLibrary = {
       "exact_subject_evidence": "Source photograph titled Paraa Safari Lodge-Murchison Falls NP; visually inspected guest room. Flickr JSON-LD license CC BY 2.0 confirmed.",
       "changes": "Downloaded unchanged; may be cropped by page layout."
     },
+    "/images/editorial/paraa-safari-lodge/murchison-falls-7.jpg": {
+      "src": "/images/editorial/paraa-safari-lodge/murchison-falls-7.jpg",
+      "title": "Murchison-falls-7.jpg",
+      "subject": "Illustrative view of Murchison Falls on the Victoria Nile in Murchison Falls National Park; not Paraa Safari Lodge.",
+      "alt": "Illustrative view of Murchison Falls on the Victoria Nile; not Paraa Safari Lodge.",
+      "caption": "Illustrative view of Murchison Falls on the Victoria Nile in Murchison Falls National Park; not Paraa Safari Lodge.",
+      "creator": "Steady Safaris Limited",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Murchison-falls-7.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Murchison-falls-7.jpg",
+      "date": "2019-12-22",
+      "checked_date": "2026-12-28",
+      "property": false,
+      "exact_subject": true,
+      "changes": "Original file used without edits; CC BY-SA 4.0 applies to this photograph.",
+      "width": 1475,
+      "height": 860,
+      "sha256": "ffdf01007d348c8cf7e57a180914867104fe9f54b89b6cdacc874f7d6a6fcad9"
+    },
     "/images/editorial/emerson-spice/property-1.jpg": {
       "source_page": "https://www.flickr.com/photos/14146962@N07/8462493250",
       "license": "CC BY-SA 2.0",
@@ -16561,7 +16581,8 @@ export const photoLibrary = {
           "/images/stock/destinations/murchison-falls-national-park.jpg"
         ],
         "gallery": [
-          "/images/editorial/paraa-safari-lodge/guest-room.jpg"
+          "/images/editorial/paraa-safari-lodge/guest-room.jpg",
+          "/images/editorial/paraa-safari-lodge/murchison-falls-7.jpg"
         ]
       },
       "riad-rosemary": {
