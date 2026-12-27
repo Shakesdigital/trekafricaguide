@@ -2010,7 +2010,8 @@
       "booking_url": null,
       "featured": false,
       "status": "published",
-      "published_at": "2026-12-23"
+      "published_at": "2026-12-23",
+      "cost_estimate": "<p><strong>2026?2027 entry estimate (USD per person; official Akagera Management Company tariff).</strong> For an international visitor, entry/self-drive permission is $100 for one day/night, $150 for two nights or $200 for three nights. Foreign residents of Rwanda/EAC are listed at $50/$75/$100; Pan-African visitors outside EAC at $50/$75/$100; Pan-African visitors resident in EAC at $25/$38/$50; Rwandan/EAC citizens pay RWF 15,000/22,500/30,000. Children aged 6?12 have separate lower categories, and children aged five or younger enter free. Add the separate $10 vehicle/minibus fee or $20 bus/overlander fee. Entry fees are not charged beyond three nights for stays up to one week. These figures cover park entry/self-drive permission, not accommodation, guided drives, boat trips or meals; confirm residency documents and the invoiced total. <a href=\"https://visitakagera.org/sites/default/files/akagera/documents/Akagera-NP-Pricing-List-2026-2027-1.pdf\">Akagera National Park 2026?2027 pricing list</a>.</p>"
     }
   ],
   "accommodations": [
@@ -6794,7 +6795,8 @@
       "status": "published",
       "published_at": "2026-12-23",
       "meta_title": "Akagera Full-Day Safari from Kigali | Trek Africa Guide",
-      "meta_description": "Plan a guided full-day Akagera safari from Kigali, compare the Lake Ihema boat option and confirm current inclusions, pickup and availability."
+      "meta_description": "Plan a guided full-day Akagera safari from Kigali, compare the Lake Ihema boat option and confirm current inclusions, pickup and availability.",
+      "cost_estimate": "<p><strong>Guided full-day drive estimate (USD per vehicle; official Akagera Management Company tariff, 2026?2027).</strong> The park lists its full-day AMC-operated game drive at $350 for a vehicle, driver and guide, with a maximum of seven passengers. The stated schedule runs 6:30 a.m.?5:00 p.m.; AMC-operated pick-up and drop-off are available only in the park?s southern area. Park entry/self-drive permits and the separate vehicle fee are additional, as are accommodation, meals and travel to the park. Ask the operator to confirm the correct passenger count, date, pick-up area and the complete invoice before booking. <a href=\"https://visitakagera.org/sites/default/files/akagera/documents/Akagera-NP-Pricing-List-2026-2027-1.pdf\">Akagera National Park 2026?2027 pricing list</a>.</p>"
     }
   ],
   "travel_articles": [
