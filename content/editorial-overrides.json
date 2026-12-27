@@ -1907,11 +1907,12 @@
         }
       ],
       "traveler_feedback": "",
-      "last_researched": "2026-12-05",
+      "last_researched": "2026-12-27",
       "featured": false,
       "sort_order": 33,
       "published_at": "2026-12-04",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Park-entry component (USD; Kenya Wildlife Service checked 27 December 2026).</strong> KWS’s Mount Kenya National Park rate display lists US$70 for a non-resident adult and US$30 for a non-resident child. This is park admission, not a summit trek package. It excludes a guide, porters, rescue/insurance arrangements, camping or hut charges, equipment, transport, meals and accommodation outside the entry fee. Residents and East African citizens have different rates. Confirm visitor category, entry period and every trek-related charge with KWS and your licensed operator before booking. <a href=\"https://kws.go.ke/park/mt-kenya-national-park/\">Kenya Wildlife Service: Mount Kenya rates and visitor information</a>.</p>"
     },
     {
       "region_id": 16,
@@ -6606,7 +6607,7 @@
       "published_at": "2026-11-29",
       "featured": false,
       "sort_order": 102,
-      "last_researched": "2026-12-05",
+      "last_researched": "2026-12-27",
       "research_sources": [
         {
           "label": "Kenya Wildlife Service: Mt. Kenya National Park ? summits, official gates, gate hours, plastic-free rule and access; checked 4 December 2026",
@@ -6646,7 +6647,8 @@
       ],
       "meta_title": "Mount Kenya Point Lenana Trek: Routes, Guides and Planning | Trek Africa Guide",
       "meta_description": "Plan a Mount Kenya Point Lenana trek: routes, the linked 4?6-day GetYourGuide listing, guide requirements, park fees and what to confirm before booking.",
-      "traveler_feedback": "No traveller review is available for a specific bookable Mount Kenya Point Lenana trek product on major OTA platforms at the time of writing. Individual trek reports on travel forums describe the Sirimon and Chogoria routes as the most scenic, the Afro-alpine flora (giant groundsels and lobelias) as a highlight, and the pre-dawn summit push to Point Lenana as cold and steep. Confirm current guide team, hut conditions and evacuation arrangements directly with your operator."
+      "traveler_feedback": "No traveller review is available for a specific bookable Mount Kenya Point Lenana trek product on major OTA platforms at the time of writing. Individual trek reports on travel forums describe the Sirimon and Chogoria routes as the most scenic, the Afro-alpine flora (giant groundsels and lobelias) as a highlight, and the pre-dawn summit push to Point Lenana as cold and steep. Confirm current guide team, hut conditions and evacuation arrangements directly with your operator.",
+      "cost_estimate": "<p><strong>Park-entry component and guided-trek quote (USD; KWS rates checked 27 December 2026).</strong> KWS lists Mount Kenya entry at US$70 per non-resident adult and US$30 per non-resident child. This is only the park-entry component; it is not the cost of a multi-day Point Lenana climb. Ask the trek operator to itemize guide and porter charges, park entry, hut/camping fees, rescue or evacuation cover, transfers, meals, equipment and taxes, and confirm which are included. Resident and East African citizen rates differ. <a href=\"https://kws.go.ke/park/mt-kenya-national-park/\">Kenya Wildlife Service: Mount Kenya rates</a>.</p>"
     },
     {
       "slug": "kazinga-channel-launch-cruise",
