@@ -25,4 +25,6 @@
 
 - Local production build completed successfully on 28 December 2026 after loading the public Supabase URL, public publishable key, and Stay22 affiliate ID from the existing Cloudflare production configuration.
 - Rendered build contains Lemon's one-image gallery and Sabyinyo's two-image gallery, with the intended alt text; photo credits include both creators and CC BY-SA links.
-- Production deployment and live verification: pending.
+- Published to GitHub `main` at `dfeba9411df2777466065391992f00fe0073cb06`; Cloudflare Pages production deployment `80000ecd-0e8a-410d-b8c4-e977c90b1f72` completed successfully at `2026-12-27T23:17:21Z` (Africa/Kampala 02:17 on 28 Dec).
+- Supabase guarded sync advanced both existing CMS rows from revision 4 to revision 5 and set the source commit to `dfeba9411df2777466065391992f00fe0073cb06`; the existing galleries were preserved and the intended images appended.
+- Fresh live-page checks: Lemon displays “See all 1 image” with Abby Imani, CC BY-SA 4.0 and unchanged-derivative credit; Sabyinyo displays “See all 2 images” with the Maxime Ishmax contextual caption and credit after its existing sign image. The public Photography credits page contains both creators, property labels, Commons-source links, and license links.
