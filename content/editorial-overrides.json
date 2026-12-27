@@ -1943,14 +1943,25 @@
           "label": "Trek Africa Guide live activity and insight pages; internal routes checked 14 December 2026",
           "url": "https://trekafricaguide.com/activities/table-mountain-guided-hike/",
           "checked_at": "2026-12-14"
+        },
+        {
+          "label": "Official admission and exchange-rate source, checked 27 December 2026",
+          "url": "https://www.tablemountain.net/plan-your-visit/ticket-prices/",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Official admission and exchange-rate source, checked 27 December 2026",
+          "url": "https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/selected-historical-rates",
+          "checked_at": "2026-12-27"
         }
       ],
       "traveler_feedback": "",
-      "last_researched": "2026-12-14",
+      "last_researched": "2026-12-27",
       "featured": false,
       "sort_order": 34,
       "published_at": "2026-12-14",
-      "status": "published"
+      "status": "published",
+      "cost_estimate": "<p><strong>Adult return cableway estimate (USD equivalent; operator rate checked 27 December 2026).</strong> Table Mountain Aerial Cableway lists an adult return ticket at R530. Using the South African Reserve Bank’s 24 December 2026 reference rate of R17.75 per US dollar, that is approximately US$30. The ticket covers the cableway return journey only; transport to the lower station, food, guided activities and other Cape Town costs are separate. The cableway can change prices and operations, and weather may affect service, so confirm the date-specific ticket and opening status before travel. <a href=\"https://www.tablemountain.net/plan-your-visit/ticket-prices/\">Official Cableway ticket prices</a>; <a href=\"https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/selected-historical-rates\">South African Reserve Bank historical exchange rates</a>.</p>"
     },
     {
       "region_id": 16,
@@ -4937,12 +4948,23 @@
           "url": "https://www.getyourguide.com/cairo-l92/cairo-grand-egyptian-museum-pyramids-sphinx-tour-lunch-t851104/",
           "checked_at": "2026-10-24",
           "retrieval_note": "Only generic page shell retrieved 24 October; exact identity retained from 23 October ledger. CTA held pending reconfirmation."
+        },
+        {
+          "label": "Official admission and exchange-rate source, checked 27 December 2026",
+          "url": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+          "checked_at": "2026-12-27"
+        },
+        {
+          "label": "Official admission and exchange-rate source, checked 27 December 2026",
+          "url": "https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates",
+          "checked_at": "2026-12-27"
         }
       ],
       "traveler_feedback": "<p>One GetYourGuide review dated 22 September 2025 praised the guide’s explanations and patience. This individual account is older than the current visit information and does not establish service quality or drawbacks for a future date. Check recent feedback for the exact product and option before booking.</p>",
-      "last_researched": "2026-10-24",
+      "last_researched": "2026-12-27",
       "status": "published",
-      "meta_description": "Combine time on the Giza plateau with a carefully paced museum visit, or give the pyramids a day of their own. Separate outdoor guiding, pyramid interiors, m"
+      "meta_description": "Combine time on the Giza plateau with a carefully paced museum visit, or give the pyramids a day of their own. Separate outdoor guiding, pyramid interiors, m",
+      "cost_estimate": "<p><strong>Admission component and tour-price guidance (USD; Egyptian Ministry tariff checked 27 December 2026).</strong> The Giza Plateau area ticket for a foreign adult is EGP 700 (about US$13 at the Central Bank of Egypt’s 24 December 2026 rate of EGP 53.8283 per US dollar); the student ticket is EGP 350 (about US$6.50). The area ticket does not include entry to the Great Pyramid, Khafre or Menkaure pyramids, Meresankh III’s tomb or the Workers’ Cemetery. It also does not price a private guide, hotel pickup, transport, meals or other tour services. Guided-tour prices are date- and group-specific; ask the operator whether the area ticket and any interior tickets are included before comparing quotes. <a href=\"https://egymonuments.gov.eg/archaeological-sites/giza-plateau/\">Egyptian Ministry of Tourism and Antiquities: Giza Plateau tickets</a>; <a href=\"https://www.cbe.org.eg/en/economic-research/statistics/exchange-rates\">Central Bank of Egypt exchange rates</a>.</p>"
     },
     {
       "slug": "bwindi-gorilla-trekking",
