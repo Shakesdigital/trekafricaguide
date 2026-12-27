@@ -3278,6 +3278,30 @@ export const photoLibrary = {
       "checked_at": "2026-10-13",
       "description": ""
     },
+    "/images/editorial/casa-del-papa/ouidah-beach-omonyi-david.jpg": {
+      "subject": "Ouidah beach at sunset, Benin",
+      "alt": "A person runs along the beach at sunset in Ouidah, Benin; illustrative destination photo, not Casa del Papa Resort.",
+      "title": "A person running on the beach with their arms in the air",
+      "creator": "Omoniyi David (@mocream_coffee)",
+      "license": "Unsplash License",
+      "license_url": "https://unsplash.com/license",
+      "source_page": "https://unsplash.com/photos/a-person-running-on-the-beach-with-their-arms-in-the-air-QoDkVn6EJig",
+      "src": "https://images.unsplash.com/photo-1721399154252-6772a4c76bbf?fm=jpg&q=90",
+      "local_path": "/images/editorial/casa-del-papa/ouidah-beach-omonyi-david.jpg",
+      "sha256": "5ED9FA11393EED9CC7636B8058B96E6A7C23FBBFAE7AD18C5003F606712C6067",
+      "width": 5539,
+      "height": 3693,
+      "categories": "Ouidah; Benin; Atlantic beach; sunset",
+      "restrictions": "Unsplash License permits website use; attribution is not required, but creator credit is provided.",
+      "checked_date": "2026-12-28",
+      "kind": "photograph",
+      "property": false,
+      "exact_subject": false,
+      "requires_attribution": false,
+      "changes": "Unsplash CDN JPEG downloaded at full source dimensions without edits.",
+      "caption": "Ouidah beach at sunset; illustrative destination photo, not Casa del Papa Resort. Photo by Omoniyi David via Unsplash.",
+      "description": "The Unsplash source page identifies the location as Ouidah, Benin. This image does not depict Casa del Papa Resort."
+    },
     "/images/stock/starter/kruger-shalati.jpg": {
       "subject": "Kruger Shalati â€” The Train on the Bridge",
       "alt": "Kruger Shalati hotel train on the bridge at Skukuza, South Africa",
@@ -16403,7 +16427,8 @@ export const photoLibrary = {
           "/images/stock/starter/casa-del-papa.jpg"
         ],
         "gallery": [
-          "/images/stock/starter/casa-del-papa.jpg"
+          "/images/stock/starter/casa-del-papa.jpg",
+          "/images/editorial/casa-del-papa/ouidah-beach-omonyi-david.jpg"
         ]
       },
       "dar-said": {
