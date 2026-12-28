@@ -46,4 +46,6 @@
 
 - The contextual Erg Chebbi landscape credited to Elena Tatiana Chis was withdrawn after the image-research owner re-evaluated the listing fit and requested that it not remain published. The prior publication entry above is retained as history; this withdrawal supersedes it.
 - Removed from the public accommodation gallery and photo credits. The original Pexels image remains. Do not reuse this candidate for Desert Luxury Camp without a location-specific match or explicit operator permission.
-- Production withdrawal is being pushed and deployed; CMS gallery and published media status will be reconciled with guarded revision/source checks, then the live route and credits page will be rechecked.
+- Guarded CMS reconciliation matched revision 6, source commit `4b7e325880c9b599650b3c99a7515d918790ebdb`, and the exact two-image gallery/baseline. Result: revision 7, one-image gallery/baseline, source commit `80c86416d6348c5bac481054e7568743c13b2ba4`, no conflicts. The associated media record is now `draft`, so it is no longer published.
+- Withdrawal commit `80c86416d6348c5bac481054e7568743c13b2ba4` was deployed to Cloudflare Pages production as deployment `5d31f175-af3c-4727-afc3-6697cceea981` (success, 2026-12-28 00:32:58 UTC).
+- Fresh production checks confirm Desert Luxury Camp displays one image and the Photography credits page no longer lists Elena Tatiana Chis or this Erg Chebbi photograph. The earlier entry above remains as publication history and is superseded by this withdrawal.
