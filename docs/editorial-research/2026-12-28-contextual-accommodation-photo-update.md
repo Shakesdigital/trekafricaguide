@@ -41,3 +41,9 @@
 - Main commit: `1aecaafb577ae2091980b93f2ec917de68177b4e`. Cloudflare Pages production deployment `4a85ffdb-dbe4-4002-95ca-1ee58df2f036` succeeded at `2026-12-28T00:24:40Z`; deployment source was this commit on `main`.
 - Live verification: the accommodation page now displays `See all 2 images`; image 2 has the contextual caption above. The Photography credits page lists Elena Tatiana Chis, the Commons file/source link, CC BY-SA 4.0 license link, 2015-11-03 date, and no-edits/share-alike credit.
 - CMS after baseline reconciliation: revision 6, source commit `1aecaafb577ae2091980b93f2ec917de68177b4e`; two-image gallery matches its automation baseline and conflicts remain empty.
+
+## Desert Luxury Camp image withdrawal, 28 December 2026
+
+- The contextual Erg Chebbi landscape credited to Elena Tatiana Chis was withdrawn after the image-research owner re-evaluated the listing fit and requested that it not remain published. The prior publication entry above is retained as history; this withdrawal supersedes it.
+- Removed from the public accommodation gallery and photo credits. The original Pexels image remains. Do not reuse this candidate for Desert Luxury Camp without a location-specific match or explicit operator permission.
+- Production withdrawal is being pushed and deployed; CMS gallery and published media status will be reconciled with guarded revision/source checks, then the live route and credits page will be rechecked.
