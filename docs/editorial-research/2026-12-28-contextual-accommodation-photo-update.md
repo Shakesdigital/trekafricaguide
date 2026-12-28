@@ -38,4 +38,6 @@
 - Alt and caption: "Illustrative Erg Chebbi dunes at sunrise in Morocco; not Desert Luxury Camp or its tents."
 - Guarded CMS update: `editorial_documents` / `accommodations` / `desert-luxury-camp`, matched revision 4, source commit `ac677f7c6e0df4210c82fdda11f5256ea9c65e7b`, and the exact existing one-image gallery before appending. Result revision 5, two images; the existing Pexels image and all other content fields were preserved. A published `media_assets` gallery record was added with creator/source/license/dimensions/alt/caption details.
 - Local production build completed successfully; the generated accommodation page contains the second image and contextual wording, and `/photo-credits/` contains the creator, source, CC BY-SA 4.0 link, date, and unchanged-original note.
-- Commit, production deployment, and fresh live-page verification: pending.
+- Main commit: `1aecaafb577ae2091980b93f2ec917de68177b4e`. Cloudflare Pages production deployment `4a85ffdb-dbe4-4002-95ca-1ee58df2f036` succeeded at `2026-12-28T00:24:40Z`; deployment source was this commit on `main`.
+- Live verification: the accommodation page now displays `See all 2 images`; image 2 has the contextual caption above. The Photography credits page lists Elena Tatiana Chis, the Commons file/source link, CC BY-SA 4.0 license link, 2015-11-03 date, and no-edits/share-alike credit.
+- CMS after baseline reconciliation: revision 6, source commit `1aecaafb577ae2091980b93f2ec917de68177b4e`; two-image gallery matches its automation baseline and conflicts remain empty.
