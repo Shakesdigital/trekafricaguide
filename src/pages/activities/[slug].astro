@@ -21,12 +21,19 @@ const relatedActivities = model.activities
   .sort((a, b) => Number(b.attraction_id === activity.attraction_id) - Number(a.attraction_id === activity.attraction_id));
 const activityText = (value) => linkAttractionMentions(value, model.attractions);
 const sidebar = relatedSidebar(model, activity, 'activity');
+const galleryCredits = activity.slug === 'tokeh-river-no2-coastal-excursion' ? [{
+  title: 'The Number 2, Sierra Leone',
+  creator: 'Hussein Kefel',
+  source_url: 'https://commons.wikimedia.org/wiki/File:The_Number_2_,_Sierra_Leone.jpg',
+  license: 'CC BY-SA 3.0',
+  license_url: 'https://creativecommons.org/licenses/by-sa/3.0/'
+}] : [];
 ---
 <SiteLayout model={model} title={activity.meta_title || activity.name} description={activity.meta_description || activity.listing_summary} image={activity.meta_image_url || activity.hero_image_url}>
   <section class="detail-hero"><div class="container">
     <Breadcrumbs items={[{ label: activity.country.name, href: `/countries/${activity.country.slug}` }, { label: activity.attraction.name, href: activity.attraction.internalUrl }, { label: activity.name }]} />
     <div class="listing-head"><p class="eyebrow">{activity.attraction.name} · {activity.country.name}</p><h1>{activity.name}</h1></div>
-    <Gallery images={normalizeList(activity.gallery).length ? normalizeList(activity.gallery) : [activity.hero_image_url]} alt={activity.name} />
+    <Gallery images={normalizeList(activity.gallery).length ? normalizeList(activity.gallery) : [activity.hero_image_url]} alt={activity.name} credits={galleryCredits} />
       
   </div></section>
   <section class="section"><div class="container detail-grid"><div class="detail-main">

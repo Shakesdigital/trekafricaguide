@@ -2,7 +2,7 @@
 import ImageSlot from './ImageSlot.astro';
 import { photoLibrary } from '../lib/photo-library.js';
 import { normalizeList, resolveImage } from '../lib/images.mjs';
-const { images = [], alt = 'Travel gallery', caption = '' } = Astro.props;
+const { images = [], alt = 'Travel gallery', caption = '', credits = [] } = Astro.props;
 const gallery = [...new Set(normalizeList(images).map(resolveImage).filter(Boolean))];
 const imageAlt = (src, index) => photoLibrary.images[src]?.alt || `${alt} — photo ${index + 1}`;
 ---
@@ -26,6 +26,9 @@ const imageAlt = (src, index) => photoLibrary.images[src]?.alt || `${alt} — ph
   </> : <ImageSlot alt={alt} class="detail-photo-gallery__empty" />}
 </detail-photo-gallery>
 {caption && <p class="photo-context">{caption}</p>}
+{credits.length > 0 && <p class="photo-context photo-credit">Photo credit: {credits.map((credit, index) => <>
+  {index > 0 && ' · '}{credit.title && <><em>{credit.title}</em> by </>}{credit.creator} · <a href={credit.source_url}>source</a> · <a href={credit.license_url}>{credit.license}</a>
+</>)}</p>}
 
 <style>
   .detail-photo-gallery { display: block; position: relative; margin-block: 1.25rem 1.5rem; }
