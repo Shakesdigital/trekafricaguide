@@ -28,3 +28,14 @@
 - Published to GitHub `main` at `dfeba9411df2777466065391992f00fe0073cb06`; Cloudflare Pages production deployment `80000ecd-0e8a-410d-b8c4-e977c90b1f72` completed successfully at `2026-12-27T23:17:21Z` (Africa/Kampala 02:17 on 28 Dec).
 - Supabase guarded sync advanced both existing CMS rows from revision 4 to revision 5 and set the source commit to `dfeba9411df2777466065391992f00fe0073cb06`; the existing galleries were preserved and the intended images appended.
 - Fresh live-page checks: Lemon displays “See all 1 image” with Abby Imani, CC BY-SA 4.0 and unchanged-derivative credit; Sabyinyo displays “See all 2 images” with the Maxime Ishmax contextual caption and credit after its existing sign image. The public Photography credits page contains both creators, property labels, Commons-source links, and license links.
+
+## Desert Luxury Camp, Morocco
+
+- Live page: https://trekafricaguide.com/accommodations/desert-luxury-camp/; gallery had 1 image before the update.
+- Added contextual landscape by Elena Tatiana Chis, "Merzouga desert Erg Chebbi.jpg", photographed 2015-11-03. Commons: https://commons.wikimedia.org/wiki/File:Merzouga_desert_Erg_Chebbi.jpg
+- Direct original: https://upload.wikimedia.org/wikipedia/commons/5/53/Merzouga_desert_Erg_Chebbi.jpg. License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/.
+- Original JPEG is 3216 by 2136; SHA-256 `D7000274F39CE9E1DD42A2159047ECAB96CCC9FD8543FC2A3EAB0E69428F0979`. Public asset: `public/images/editorial/desert-luxury-camp/merzouga-erg-chebbi-elena-tatiana-chis-2015.jpg`; used without edits.
+- Alt and caption: "Illustrative Erg Chebbi dunes at sunrise in Morocco; not Desert Luxury Camp or its tents."
+- Guarded CMS update: `editorial_documents` / `accommodations` / `desert-luxury-camp`, matched revision 4, source commit `ac677f7c6e0df4210c82fdda11f5256ea9c65e7b`, and the exact existing one-image gallery before appending. Result revision 5, two images; the existing Pexels image and all other content fields were preserved. A published `media_assets` gallery record was added with creator/source/license/dimensions/alt/caption details.
+- Local production build completed successfully; the generated accommodation page contains the second image and contextual wording, and `/photo-credits/` contains the creator, source, CC BY-SA 4.0 link, date, and unchanged-original note.
+- Commit, production deployment, and fresh live-page verification: pending.
