@@ -8,7 +8,7 @@ const requiredCredits = Object.entries(photoLibrary.images).filter(([, credit]) 
   <section class="section"><div class="container">
     <p class="eyebrow">The places behind the photographs</p>
     <h1>Photography credits</h1>
-    <p>The images below have licence terms that require visible attribution. Creator, source and licence details are listed for each. Images may be resized and cropped for display; share-alike licences continue to apply to the photographs.</p>
+    <p>Creator, source and licence details are listed for each image below. Some licences require attribution; we also credit images whose licences make it optional. Images may be resized and cropped for display; share-alike licences continue to apply to the photographs.</p>
     <div class="credit-grid">
       {requiredCredits.map(([src, credit]) => <figure>
         <img src={src} alt={credit.alt || credit.subject} loading="lazy" width="480" height="300" />
