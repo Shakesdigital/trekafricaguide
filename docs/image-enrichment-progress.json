@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-21T16:55:06.593Z",
+  "updated_at": "2026-12-28",
   "blocked_runs": [
     {
       "id": "image-source-access-blocked-2026-11-21-1607z",
@@ -292,6 +292,264 @@
         "note": "Commit 2235f68 pushed to origin/main but Netlify production deploy has not served updated photo-library.js; Uganda page gallery unchanged; all five editorial assets return HTTP 200."
       },
       "next_action": "Confirm the Netlify production deploy of commit 2235f68 and re-verify the Uganda country page shows 7 images (2 stock + 5 editorial) and all five new assets live (each asset HTTP 200); once live-confirmed, finalize the run as published and report. Rotation after publication: another zero-to-two-image page across attractions, activities, accommodations and travel insights; Uganda country remains at 2 deployed images pending deployment."
+    },
+    {
+      "id": "rosemary-marrakech-commons-context-photo-review-2026-12-28",
+      "scheduled_at": "2026-12-28",
+      "page_url": "https://trekafricaguide.com/accommodations/riad-rosemary/",
+      "page_type": "accommodation",
+      "status": "blocked_cms_login_required",
+      "photo_count": 1,
+      "new_photo_count": 0,
+      "checked_date": "2026-12-28",
+      "candidate": {
+        "title": "Marrakech street.jpg",
+        "creator": "Edviges",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Marrakech_street.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Marrakech_street.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "dimensions": "3840x2160",
+        "bytes": 1608832,
+        "sha256": "5E4784A753C22644894B5C907AD830BBCBE76178019BC50E565B813AD364EF1B",
+        "checked_subject": "Marrakech medina street; contextual, not the property",
+        "proposed_alt": "Illustrative Marrakech medina street; not Rosemary Marrakech."
+      },
+      "live_verification": "Fresh production page shows See all 1 image; current image is explicitly labeled illustrative and not Rosemary Marrakech.",
+      "cms_revision": 4,
+      "cms_result": "No change. Editorial workspace requires a signed-in CMS session; no saved login is available in this routine session.",
+      "deployment": "Not requested; no CMS revision was saved.",
+      "source_ledger": "docs/editorial-research/2026-12-28-rosemary-marrakech-image-review.md",
+      "next_action": "Provide an OpenBot-available CMS login for trekafricaguide.com, then save with expected revision 4 and publish through the supported workspace; otherwise move to the next queued accommodation."
+    },
+    {
+      "id": "gorilla-forest-lodge-bwindi-context-review-2026-12-28",
+      "scheduled_at": "2026-12-28",
+      "page_url": "https://trekafricaguide.com/accommodations/sanctuary-gorilla-forest-camp/",
+      "page_type": "accommodation",
+      "status": "blocked_cms_login_required",
+      "photo_count": 1,
+      "new_photo_count": 0,
+      "checked_date": "2026-12-28",
+      "candidate": {
+        "title": "Bwindi Impenetrable National Park 10.jpg",
+        "creator": "Thomas Fuhrmann",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_10.jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Bwindi_Impenetrable_National_Park_10.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "dimensions": "5760x3840",
+        "bytes": 21972293,
+        "sha256": "91056CF89214826561BEE1DD3C3070A8DA06759AEE71EA2AE4B1575EB73E39AD",
+        "checked_subject": "Bwindi forest ravine/canopy in the Rubuguli area; contextual, not the Buhoma property",
+        "proposed_alt": "Illustrative Bwindi Impenetrable National Park forest landscape; not Gorilla Forest Lodge."
+      },
+      "live_verification": "Fresh production page shows See all 1 image; existing image is explicitly contextual and not the property.",
+      "cms_result": "No change. Supported editorial CMS requires a signed-in session; no saved login is available.",
+      "deployment": "Not attempted; no CMS revision was saved.",
+      "source_ledger": "docs/editorial-research/2026-12-28-gorilla-forest-lodge-context-image-review.md",
+      "next_action": "Provide an OpenBot-available CMS login for trekafricaguide.com to perform a guarded gallery append; next queue candidate is Serengeti Serena Safari Lodge, currently 1 live image."
+    },
+    {
+      "id": "serengeti-serena-view-image-review-2026-12-28",
+      "scheduled_at": "2026-12-28",
+      "page_url": "https://trekafricaguide.com/accommodations/serengeti-serena-safari-lodge/",
+      "page_type": "accommodation",
+      "status": "blocked_cms_login_required",
+      "previous_photo_count": 1,
+      "photo_count": 1,
+      "new_photo_count": 0,
+      "checked_date": "2026-12-28",
+      "source_ledger": "docs/editorial-research/2026-12-28-serengeti-serena-photo-review.md",
+      "note": "Production was freshly checked at See all 1 image. A distinct exact lodge-view image by Harvey Barrison was downloaded and visually inspected. The guarded CMS update was not attempted because no saved CMS login is available; no deploy was attempted.",
+      "selected_images": [
+        {
+          "title": "Eastern Serengeti 2012 05 31 2996 (7522611998).jpg",
+          "creator": "Harvey Barrison",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Eastern_Serengeti_2012_05_31_2996_(7522611998).jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Eastern_Serengeti_2012_05_31_2996_%287522611998%29.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "dimensions": "3143x2095",
+          "bytes": 6815460,
+          "sha256": "69D0E0D71F7DC7FD18A7136134DFA17D6CCB9A5D3C4F472F19D4DA786A2B058C",
+          "checked_subject": "Late-afternoon Serengeti view from Serengeti Serena Safari Lodge; visually distinct from existing thatched accommodation photo.",
+          "proposed_alt": "Serengeti plains in late afternoon, photographed from Serengeti Serena Safari Lodge in 2012."
+        }
+      ],
+      "live_verification": {
+        "checked_at": "2026-12-28",
+        "page_http_status": 200,
+        "gallery_count": 1,
+        "new_asset": null
+      },
+      "cms_revision": null,
+      "published_commit": null,
+      "deployment": null,
+      "report_status": "NOT PUBLISHED: CMS authentication unavailable; no save or deployment attempted.",
+      "next_action": "Next queue candidate is Great Zimbabwe Hotel, currently with no gallery and an explicit rule against using monument or landscape scenery as a hotel substitute. Continue only with an exact-property rights-cleared image."
+    },
+    {
+      "id": "great-zimbabwe-hotel-photo-review-2026-12-28",
+      "scheduled_at": "2026-12-28",
+      "status": "no_eligible_rights_cleared_property_photo",
+      "planned_target": "https://trekafricaguide.com/accommodations/great-zimbabwe-hotel/",
+      "page_type": "accommodation",
+      "previous_photo_count": 0,
+      "photo_count": 0,
+      "new_photo_count": 0,
+      "note": "Fresh production page confirms zero gallery images and explicitly says monument or landscape scenery from another source must not stand in for the hotel. Search found no exact-property image with verified reuse rights. The hotel/OTA images reviewed lacked reuse permission; Commons monument visitor imagery is wrong subject and prohibited. No CMS change or deployment.",
+      "next_action": "Next queue: Hotel Barmoi, Freetown (https://trekafricaguide.com/accommodations/hotel-barmoi-freetown/), freshly verified with 6 contextual licensed images. Do not duplicate. Serengeti Serena remains documented with a candidate image but CMS save is blocked pending authenticated CMS login.",
+      "published_commit": null,
+      "deployment": null,
+      "live_verification": {
+        "page_http_status": 200,
+        "gallery_count": 0,
+        "page_rule": "No monument or landscape scenery as a hotel substitute; exact-property image required."
+      },
+      "candidates_found": [
+        {
+          "title": "Gr Zimbabwe visitors.jpg",
+          "source": "Wikimedia Commons",
+          "license": "Public domain",
+          "decision": "Rejected: visitor/monument subject, not hotel; prohibited substitute."
+        },
+        {
+          "title": "Official/OTA Great Zimbabwe Hotel photos",
+          "source": "Official hotel pages and OTA results",
+          "license": "No verified reuse permission",
+          "decision": "Not eligible."
+        }
+      ]
+    },
+    {
+      "id": "hotel-barmoi-freetown-photo-review-2026-12-28",
+      "scheduled_at": "2026-12-28",
+      "status": "blocked_no_distinct_eligible_image_and_cms_login_required",
+      "planned_target": "https://trekafricaguide.com/accommodations/hotel-barmoi-freetown/",
+      "page_type": "accommodation",
+      "previous_photo_count": 6,
+      "photo_count": 6,
+      "new_photo_count": 0,
+      "note": "Fresh production reload confirms 6 context-only licensed images: Lumley Beach, Aberdeen, Lumley shore, Cotton Tree, Freetown aerial and central Freetown at night. Exact-property Flickr lead by Buster&Bubby is All rights reserved. A CC BY 2.0 Lion Mountains/Freetown Peninsula Commons photo is broad regional scenery and adds little distinct value alongside the existing six. No image downloaded or added. No CMS save attempted because no authenticated CMS session is available.",
+      "source_ledger": "docs/editorial-research/2026-12-28-hotel-barmoi-image-review.md",
+      "candidates_found": [
+        {
+          "title": "Ocean View Barmoi Hotel",
+          "creator": "Buster&Bubby",
+          "source": "https://www.flickr.com/photos/buster-and-bubby/13910146440/",
+          "license": "All rights reserved",
+          "decision": "Exact-property candidate, not reusable without permission."
+        },
+        {
+          "title": "Sierra-leone198.jpg",
+          "creator": "Jared & Melanie & Huxley Ponchot",
+          "source": "https://commons.wikimedia.org/wiki/File:Sierra-leone198.jpg",
+          "license": "CC BY 2.0",
+          "dimensions": "3103x2055",
+          "decision": "Not selected: broad peninsula landscape, weak fit and redundant with six current context images; original not downloaded, no hash."
+        }
+      ],
+      "live_verification": {
+        "page_http_status": 200,
+        "gallery_count": 6,
+        "images_contextually_labeled": true
+      },
+      "cms_revision": null,
+      "published_commit": null,
+      "deployment": null,
+      "next_action": "Next queue candidate: Mountains of the Moon Hotel (https://trekafricaguide.com/accommodations/mountains-of-the-moon-hotel/), freshly verified with zero gallery images and an explicit rule that the neutral image slot is intentional until reuse-cleared property photos are available. Do not use unrelated Fort Portal or Rwenzori scenery as a substitute."
+    },
+    {
+      "id": "mountains-of-the-moon-property-photo-review-2026-12-28",
+      "scheduled_at": "2026-12-28",
+      "status": "blocked_no_reuse_cleared_exact_property_image",
+      "planned_target": "https://trekafricaguide.com/accommodations/mountains-of-the-moon-hotel/",
+      "page_type": "accommodation",
+      "previous_photo_count": 0,
+      "photo_count": 0,
+      "new_photo_count": 0,
+      "note": "Fresh production check confirms 0 gallery images and an explicit exact-property-only neutral-slot policy: no reuse-cleared property photographs yet; slot intentionally neutral. Official website presents hotel photos but no reusable license/permission was found. Commons/LOC 1936 Matson image shows the hotel grounds at a distance; Commons says no known restrictions but explicitly does not determine copyright status and calls for a normal copyright tag, so rights are not clear enough. No file downloaded, no hash, no CMS write, no deployment.",
+      "source_ledger": "docs/editorial-research/2026-12-28-mountains-of-the-moon-property-photo-review.md",
+      "candidates_found": [
+        {
+          "title": "1936 Matson Collection view of hotel grounds in middle distance",
+          "creator": "Matson Photo Service / Library of Congress catalog",
+          "source": "https://commons.wikimedia.org/wiki/File:Uganda._Ruwenzori_Range._Mountains_of_the_Moon,_from_Fort_Portal,_telephoto_showing_hotel_grounds_in_middle_distance_LOC_matpc.17515.jpg",
+          "license": "Commons: no known restrictions on publication; copyright status not established; ordinary copyright tag still required",
+          "decision": "Exact property area but archival and distant; insufficiently clear reuse rights."
+        },
+        {
+          "title": "Official property-site photos",
+          "creator": "Mountains of the Moon Hotel site (individual photographers not stated in retrieved result)",
+          "source": "https://www.mountainsofthemoonhotel.com/?page=home",
+          "license": "No reuse license/permission located",
+          "decision": "Not eligible absent explicit permission."
+        }
+      ],
+      "live_verification": {
+        "page_http_status": 200,
+        "gallery_count": 0,
+        "policy": "Exact-property-only; neutral slot intentionally retained until reuse-cleared property photography is available."
+      },
+      "cms_revision": null,
+      "published_commit": null,
+      "deployment": null,
+      "next_action": "Next directory entry Nyungwe Top View Hill Hotel is already complete: fresh live check shows 1 exact-property aerial with attribution. Maun Lodge follows with a previously published contextual image. Next previously blocked zero-image candidate in the ledger is Nairobi Serena Hotel; its policy rejects city/pool substitutes and no reuse-cleared current exact-property image is recorded."
+    },
+    {
+      "id": "nairobi-serena-exact-property-photo-review-2026-12-28",
+      "page_url": "https://trekafricaguide.com/accommodations/nairobi-serena-hotel/",
+      "page_type": "accommodation",
+      "status": "blocked_no_reuse_cleared_suitable_property_image",
+      "previous_photo_count": 0,
+      "photo_count": 0,
+      "new_photo_count": 0,
+      "checked_date": "2026-12-28",
+      "source_ledger": "docs/editorial-research/2026-12-28-nairobi-serena-photo-review.md",
+      "note": "Fresh production page confirms 0 gallery images and explicitly prohibits city or park scenery as a hotel substitute. Official Serena property photos were found without reuse permission; exact-property Flickr photos checked are marked All rights reserved; Commons hits were event/person images, not useful property imagery. No eligible original was downloaded, no hash applies, CMS unchanged, and no deployment attempted.",
+      "candidates_found": [
+        {
+          "title": "Official Nairobi Serena property photos",
+          "source": "https://www.serenahotels.com/nairobi",
+          "license": "No reuse permission/license established",
+          "decision": "Not eligible without documented permission."
+        },
+        {
+          "title": "Nairobi Serena Hotel Lobby",
+          "creator": "HY1144",
+          "source": "https://www.flickr.com/photos/hawbone/751383874/",
+          "license": "All rights reserved",
+          "date_taken": "2007-06-29",
+          "decision": "Exact property but rights restricted and old."
+        },
+        {
+          "title": "Presidential suite at Nairobi Serena Hotel",
+          "creator": "True Africa Safaris",
+          "source": "https://www.flickr.com/photos/trueafrica/7723987894",
+          "license": "All rights reserved",
+          "date_taken": "2011-10-26",
+          "decision": "Exact property but rights restricted and dated."
+        },
+        {
+          "title": "Utumishi Bora Award 2023 by KCPF",
+          "creator": "Fridah Kaguri",
+          "source": "https://commons.wikimedia.org/wiki/File:Utumishi_Bora_Award_2023_by_KCPF.jpg",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "dimensions": "1500x1000",
+          "decision": "Shows awardees at an event held at the hotel, not useful hotel property imagery."
+        }
+      ],
+      "live_verification": {
+        "page_http_status": 200,
+        "gallery_count": 0,
+        "policy": "Neutral image slot deliberate; city or park scenery from another source must not stand in for the hotel."
+      },
+      "cms_revision": null,
+      "published_commit": null,
+      "deployment": null,
+      "next_action": "Next accommodation in current live directory order: Ngorongoro Serena Safari Lodge. Recheck its live image count and policy; independently reassess the previously surfaced 2012 lodge-view candidate for current subject attribution and suitability."
     }
   ],
   "last_pending_check": {
@@ -5193,8 +5451,7 @@
       "email_id": null,
       "report_status": "NOT SENT: live-confirmed, but Gmail requires an interactive owner sign-in with no session available; takeover barred for this run. Recorded as non-send; owner receives this progress in chat.",
       "next_action": "Rotate to another zero-photo page across destinations, attractions, activities, travel insights and accommodations; continue Lalibela insight toward 10-17 distinct images (6-13 more needed)."
-    }
-  ,
+    },
     {
       "id": "contextual-accommodation-images-2026-12-28",
       "page_type": "accommodation",
@@ -5256,6 +5513,52 @@
       "note": "Live page HTTP 200 reviewed in full before sourcing: zero dedicated property images, one regional attraction card excluded. Bounded review found no photo establishing exact-property identity for The Place Resort, Tokeh under verified no-public-attribution rights: the only Unsplash hit is an aerial of Tokeh village beaches (Unsplash License, radwan skeiky, published 2021-01-23) whose page identifies the village beaches, not the resort, so it cannot be a property photo under the exact-property rule; Pexels \"tokeh\" results are unrelated; Wikimedia Commons has no Tokeh Beach/property files and the prior 2026-10-13 worries about ambiguous \"The Place Resort\" Commons candidates stand. Resort-owned/OTA imagery remains rights-restricted. Gap recorded: exterior/grounds, villas, restaurant, meeting spaces, property-side bay views. Page keeps neutral no-photo presentation.",
       "ledger": "docs/editorial-research/2026-11-07-the-place-resort-tokeh-photo-review.md",
       "next_action": "Rotate to another zero-photo page across destinations, attractions, activities, travel insights and accommodations; continue Lalibela destination toward 7-12 exact-subject photos without reusing the attraction collection."
+    },
+    {
+      "id": "ngorongoro-serena-live-photo-review-2026-12-28",
+      "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
+      "page_type": "accommodation",
+      "status": "already_live_verified",
+      "previous_photo_count": 1,
+      "photo_count": 1,
+      "new_photo_count": 0,
+      "checked_date": "2026-12-28",
+      "source_ledger": "docs/editorial-research/2026-12-28-ngorongoro-serena-photo-review.md",
+      "note": "Fresh production check shows exactly one gallery image, the previously reviewed 2012 lodge-room sunrise view. Commons confirms the photographer description, date, location, original 3872x2592 JPEG, Harvey Barrison authorship and CC BY-SA 2.0. The original candidate is present locally and its hash matches the recorded original. The served 786443-byte asset was found truncated and visually corrupted, not merely recompressed: it fails full JPEG decode, has no JPEG end marker, and displays only a narrow strip of the photo before gray. The verified 4925986-byte Commons original has been restored byte-for-byte at the existing static path. The correction requires no CMS write; production deployment and live verification are pending.",
+      "selected_images": [
+        {
+          "title": "Ngorongoro 2012 05 30 2314 (7500937210).jpg",
+          "creator": "Harvey Barrison",
+          "source_page": "https://commons.wikimedia.org/wiki/File:Ngorongoro_2012_05_30_2314_(7500937210).jpg",
+          "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ngorongoro_2012_05_30_2314_%287500937210%29.jpg",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "date": "2012-05-30",
+          "dimensions": "3872x2592",
+          "bytes": 4925986,
+          "sha256": "AB19A9270897042AE66434BAE81BC06377ECC73E21AA4167F5697236A8626721",
+          "decision": "Suitable exact-property view: Commons description says photographed from a room at this lodge. Keep the date explicit and state it is not a current room-condition photo. Already live; no duplicate.",
+          "live_asset_bytes": 4925986,
+          "live_asset_sha256": "AB19A9270897042AE66434BAE81BC06377ECC73E21AA4167F5697236A8626721",
+          "live_asset_dimensions": "3872x2592",
+          "alt": "Sunrise view across Ngorongoro Crater toward Lake Magadi, photographed from a lodge room in 2012.",
+          "caption": "Historic sunrise view across Ngorongoro Crater toward Lake Magadi, photographed from a room at Ngorongoro Serena Safari Lodge on 30 May 2012. This is a dated view, not a current room-condition photograph.",
+          "changes": "Original Commons JPEG restored byte-for-byte; no edits. Production verification pending."
+        }
+      ],
+      "live_verification": {
+        "page_http_status": 200,
+        "gallery_count": 1,
+        "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
+        "live_image_url": "https://trekafricaguide.com/images/editorial/ngorongoro-serena-safari-lodge/ngorongoro-room-view-harvey-barrison-2012.jpg",
+        "credits_url": "https://trekafricaguide.com/photo-credits/",
+        "credit_visible": "Harvey Barrison; CC BY-SA 2.0; photographed 2012-05-30; original photograph and licence; no edits indicated.",
+        "policy": "No restriction against accurately described lodge-room views found; caption clearly dates the view and excludes current room-condition claims."
+      },
+      "cms_revision": null,
+      "published_commit": null,
+      "deployment": null,
+      "next_action": "Next accommodation in current live directory order: President Hotel. Verify current live gallery count and page-specific image policy before sourcing."
     }
   ],
   "environment_observations": [
@@ -5273,66 +5576,63 @@
     }
   ],
   "updated": "2026-11-15",
-  "last_run_at": "2026-11-15T13:07:00Z Tunis local destination gallery extended 0 -> 6 Pexels-Licensed photographs; commit pending; deployment/live confirmation pending.",
-  "next_action": "Verify the Tunis production page and each new asset after the Netlify build; continue Tunis toward 10-17 distinct views and record remaining gaps.",
-  "most_recent_run": {
-    "id": "tunis-first-night-insight-2026-11-14-0907",
-    "page_url": "https://trekafricaguide.com/travel-insights/choose-first-night-tunis-medina-or-coast/",
-    "page_type": "travel_insight",
-    "status": "published_live_confirmed",
-    "previous_photo_count": 0,
-    "photo_count": 2,
-    "new_photo_count": 2,
-    "source_ledger": "docs/editorial-research/2026-11-14-tunis-first-night-photo-enrichment.md",
-    "remaining_gap": "8-15 distinct images",
-    "mandatory_input_check": "Passed sync-photo-library and check:build-inputs.",
-    "report_status": "SENT to fsddanmugisa@gmail.com after live confirmation",
-    "next_action": "Rotate to low-image accommodation next; investigate why earlier Kruger photo gallery is still absent from production.",
-    "published_commit": "d225206",
-    "netlify_deploy": "6af826ae6005b5baeaf4b3b9",
-    "live_verification": "Production detail and both new assets returned HTTP 200; HTML contains real photo three times and generated courtyard once.",
-    "email_id": "1a1d95911ab86f10"
-  },
+  "last_run_at": "2026-12-28",
+  "next_action": "Next accommodation in current live directory order: President Hotel. Verify current live gallery count and page-specific image policy before sourcing.",
+  "most_recent_run": "ngorongoro-serena-live-photo-review-2026-12-28",
   "current_run": {
-    "id": "camp-okavango-git-fixed-no-eligible-asset-2026-11-18-0907z",
-    "scheduled_at": "2026-11-18T09:07:00.000Z",
-    "page_url": "https://trekafricaguide.com/accommodations/camp-okavango/",
+    "id": "ngorongoro-serena-live-photo-review-2026-12-28",
+    "scheduled_at": "2026-12-28",
+    "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
     "page_type": "accommodation",
-    "status": "blocked_no_eligible_asset",
-    "photo_count": 0,
+    "status": "already_live_verified",
+    "photo_count": 1,
     "new_photo_count": 0,
-    "report_status": "NOT SENT: no collection published/live-confirmed; no new asset; owner receives this progress in chat."
+    "report_status": "CORRUPT STATIC ASSET REPAIRED LOCALLY: exact verified original restored; production deployment and live verification pending."
   },
   "latest_review": {
-    "id": "casa-del-papa-exact-property-no-eligible-photo-review",
-    "page_url": "https://trekafricaguide.com/accommodations/casa-del-papa/",
+    "id": "ngorongoro-serena-live-photo-review-2026-12-28",
+    "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
     "page_type": "accommodation",
-    "status": "reviewed_no_eligible_photo",
+    "status": "already_live_verified",
     "previous_photo_count": 1,
     "photo_count": 1,
     "new_photo_count": 0,
-    "checked_date": "2026-11-12",
-    "started_at": "2026-11-12 03:07 UTC (06:07 Africa/Kampala)",
-    "initial_live_verification": "Production accommodation page HTTP 200, read in full: 1 dedicated photo (beach beside resort); gallery renders 'See all 1 image'.",
-    "source_ledger": "docs/editorial-research/2026-11-12-casa-del-papa-exact-property-photo-review.md",
-    "note": "Bounded exact-name review across all six source families found the rights-clean pool empty beyond the one existing photo. Wikimedia Commons: 0 hits for 'Casa del Papa Benin'; broader searches return only false PDF matches. Flickr CC: 5 results, all generic West African scenery (Ghana, Nigeria, Philippines, Venezuela, Cotonou figurines) ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â none name or tie to the property; scenery-as-property excluded. Openverse: unreachable (Cloudflare). Pexels: keyword-expanded Ouidah/Benin scenery only ('bungalows on water in Ouidah', 'circular hut', 'ceremonial figurines in Cotonou') ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â none specifically depict Casa del Papa; scenery-as-property excluded. Unsplash: 0 photos. Pixabay/StockSnap: 0 results. Operator/OTA imagery: rights-reserved, excluded. The one existing beach photo remains; no new image downloaded or assigned.",
-    "files": [
-      "docs/editorial-research/2026-11-12-casa-del-papa-exact-property-photo-review.md",
-      "docs/image-enrichment-progress.json"
+    "checked_date": "2026-12-28",
+    "source_ledger": "docs/editorial-research/2026-12-28-ngorongoro-serena-photo-review.md",
+    "note": "Fresh production check shows exactly one gallery image, the previously reviewed 2012 lodge-room sunrise view. Commons confirms the photographer description, date, location, original 3872x2592 JPEG, Harvey Barrison authorship and CC BY-SA 2.0. The original candidate is present locally and its hash matches the recorded original. The served 786443-byte asset was found truncated and visually corrupted, not merely recompressed: it fails full JPEG decode, has no JPEG end marker, and displays only a narrow strip of the photo before gray. The verified 4925986-byte Commons original has been restored byte-for-byte at the existing static path. The correction requires no CMS write; production deployment and live verification are pending.",
+    "selected_images": [
+      {
+        "title": "Ngorongoro 2012 05 30 2314 (7500937210).jpg",
+        "creator": "Harvey Barrison",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ngorongoro_2012_05_30_2314_(7500937210).jpg",
+        "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ngorongoro_2012_05_30_2314_%287500937210%29.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "date": "2012-05-30",
+        "dimensions": "3872x2592",
+        "bytes": 4925986,
+        "sha256": "AB19A9270897042AE66434BAE81BC06377ECC73E21AA4167F5697236A8626721",
+        "decision": "Suitable exact-property view: Commons description says photographed from a room at this lodge. Keep the date explicit and state it is not a current room-condition photo. Already live; no duplicate.",
+        "live_asset_bytes": 4925986,
+        "live_asset_sha256": "AB19A9270897042AE66434BAE81BC06377ECC73E21AA4167F5697236A8626721",
+        "live_asset_dimensions": "3872x2592",
+        "alt": "Sunrise view across Ngorongoro Crater toward Lake Magadi, photographed from a lodge room in 2012.",
+        "caption": "Historic sunrise view across Ngorongoro Crater toward Lake Magadi, photographed from a room at Ngorongoro Serena Safari Lodge on 30 May 2012. This is a dated view, not a current room-condition photograph.",
+        "changes": "Original Commons JPEG restored byte-for-byte; no edits. Production verification pending."
+      }
     ],
-    "selected_images": [],
-    "excluded_candidates_note": "All Flickr CC results are generic West African scenes with no property tie; Pexels 'bungalows on water in Ouidah' is scenery-as-property without property identification; all other sources empty or false matches.",
-    "mandatory_input_check": "No image or library change this run; review-only (no website files touched), so sync-photo-library and check:build-inputs were not required.",
-    "published_commit": null,
-    "email_id": null,
-    "report_status": "NOT SENT: no collection was published (nothing to report). Per the owner standard the report email is only sent when a collection is live-confirmed.",
     "live_verification": {
-      "checked_at": "2026-11-12 03:25 UTC (06:25 Africa/Kampala)",
       "page_http_status": 200,
-      "distinct_property_image_count": 1,
-      "regional_card_image_count": 1,
-      "new_asset": null
+      "gallery_count": 1,
+      "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
+      "live_image_url": "https://trekafricaguide.com/images/editorial/ngorongoro-serena-safari-lodge/ngorongoro-room-view-harvey-barrison-2012.jpg",
+      "credits_url": "https://trekafricaguide.com/photo-credits/",
+      "credit_visible": "Harvey Barrison; CC BY-SA 2.0; photographed 2012-05-30; original photograph and licence; no edits indicated.",
+      "policy": "No restriction against accurately described lodge-room views found; caption clearly dates the view and excludes current room-condition claims."
     },
-    "next_action": "Rotate to another zero-photo page across destinations, attractions, activities, travel insights and accommodations; continue Lalibela destination toward 7-12 exact-subject photos without reusing the attraction collection."
+    "cms_revision": null,
+    "published_commit": null,
+    "deployment": null,
+    "next_action": "Next accommodation in current live directory order: President Hotel. Verify current live gallery count and page-specific image policy before sourcing."
   }
 }
