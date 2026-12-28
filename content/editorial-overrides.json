@@ -4236,10 +4236,7 @@
       "last_researched": "2026-12-27",
       "hero_image_url": "/images/editorial/chobe-safari-lodge/chobe-safari-lodge-block-digr-2011.jpg",
       "hero_image_alt": "Exterior guest-room block at Chobe Safari Lodge in Kasane, photographed January 2011.",
-      "gallery": [
-        "/images/editorial/chobe-safari-lodge/chobe-safari-lodge-block-digr-2011.jpg"
-      ],
-      "traveler_feedback": "No attributable dated guest reviews verified from independent platforms; operator testimonials on website note riverfront setting, boat cruises, elephant sightings, staff, food, and room comfort. Booking.com and Tripadvisor aggregates not independently verified this run — reader should confirm current ratings on the platforms.",
+      "gallery": ["/images/editorial/chobe-safari-lodge/chobe-safari-lodge-block-digr-2011.jpg"],      "traveler_feedback": "No attributable dated guest reviews verified from independent platforms; operator testimonials on website note riverfront setting, boat cruises, elephant sightings, staff, food, and room comfort. Booking.com and Tripadvisor aggregates not independently verified this run — reader should confirm current ratings on the platforms.",
       "status": "published",
       "published_at": null,
       "cost_estimate": "<p><strong>Nightly budget status (USD; checked 27 December 2026).</strong> A current, date-specific USD rate for Chobe Safari Lodge has not been verified in the sources assembled for this guide, so we are not publishing a guessed nightly amount. Room class, dates, occupancy, meal plan and exchange rate can change the total. Use the linked property or booking page to request a quote for your stay, then confirm the room rate and currency, taxes and service charges, meals, transfers, cancellation conditions, and any mandatory park or resort fees. The public information currently recorded here does not settle those inclusions and exclusions. <a href=\"https://www.booking.com/hotel/bw/chobe-safari-lodge.en-gb.html\">Request or check a current rate for Chobe Safari Lodge</a>.</p>"
@@ -6494,6 +6491,7 @@
     {
       "slug": "tokeh-river-no2-coastal-excursion",
       "attraction_id": 68,
+      "country_id": 51,
       "name": "Tokeh and River Number Two coastal excursion",
       "location_name": "Freetown Peninsula, Sierra Leone",
       "listing_summary": "A locally arranged coastal outing on the Freetown Peninsula covering the River Number Two estuary, Tokeh Beach and community settings; agree tide windows, boat equipment, guiding and return time before departure.",
@@ -6561,8 +6559,7 @@
         }
       ],
       "meta_description": "Plan a locally arranged Freetown Peninsula coastal excursion to River Number Two estuary and Tokeh Beach: agree tide windows, community guide, boat equipment and return plan before departure.",
-      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Tokeh and River Number Two coastal excursion is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://tourism.gov.sl/beaches/\">Check the cited provider or booking information for Tokeh and River Number Two coastal excursion</a>.</p>",
-      "country_id": 51
+      "cost_estimate": "<p><strong>Activity budget status (USD; checked 27 December 2026).</strong> A reliable current per-person USD price for Tokeh and River Number Two coastal excursion is not confirmed in the sources assembled for this guide, so no amount is guessed here. Request a quote for your exact date, group size and departure point. Ask the provider to itemize the activity/guide, permits or admission, transport, meals, equipment and taxes, and state which are included or extra. Confirm cancellation terms and visitor categories before paying. <a href=\"https://tourism.gov.sl/beaches/\">Check the cited provider or booking information for Tokeh and River Number Two coastal excursion</a>.</p>"
     },
     {
       "slug": "rwenzori-mountains-trekking",
