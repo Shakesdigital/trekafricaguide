@@ -5577,29 +5577,47 @@
   ],
   "updated": "2026-11-15",
   "last_run_at": "2026-12-28",
-  "next_action": "Next accommodation in current live directory order: President Hotel. Verify current live gallery count and page-specific image policy before sourcing.",
+  "next_action": "President Hotel reviewed: 6 contextual images. Exact-property imagery lacks documented reuse permission; no photo was added. Recheck the directory and ledger to choose the next queue item.",
   "most_recent_run": "ngorongoro-serena-live-photo-review-2026-12-28",
   "current_run": {
     "id": "ngorongoro-serena-live-photo-review-2026-12-28",
     "scheduled_at": "2026-12-28",
     "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
     "page_type": "accommodation",
-    "status": "already_live_verified",
+    "status": "static_asset_repaired_and_live_verified",
     "photo_count": 1,
     "new_photo_count": 0,
-    "report_status": "CORRUPT STATIC ASSET REPAIRED LOCALLY: exact verified original restored; production deployment and live verification pending."
+    "report_status": "RESTORED AND LIVE: exact verified Commons original now serves byte-for-byte; no CMS record was changed. President Hotel checked at 6 contextual gallery images; exact-property imagery has no documented reuse permission.",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "id": "5c99206c-cfff-48dc-b7ac-fe18cb730e59",
+      "url": "https://5c99206c.trekafricaguide.pages.dev",
+      "status": "success",
+      "commit": "9ec28eae738607d3326c9366e3a0b8572b7edd50"
+    },
+    "published_commit": "9ec28eae738607d3326c9366e3a0b8572b7edd50",
+    "live_asset_sha256": "AB19A9270897042AE66434BAE81BC06377ECC73E21AA4167F5697236A8626721",
+    "next_candidate_review": {
+      "page": "President Hotel",
+      "page_url": "https://trekafricaguide.com/accommodations/president-hotel-bantry-bay/",
+      "live_gallery_count": 6,
+      "policy": "Existing gallery is destination/neighborhood context; captions describe Bantry Bay, Sea Point, Green Point and nearby scenery. No current image is identified as the hotel itself.",
+      "opportunity": "An exact-property photo would add value; official hotel imagery is visible on the official site/fact sheet, but no reuse permission was found. Commons results found contextual Bantry Bay files, not a verified hotel photo.",
+      "decision": "Do not add a photo until exact-property reuse permission is established; existing contextual gallery is already substantial.",
+      "next_queue_item": "Not established in this pass; recheck the live directory and ledger before advancing."
+    }
   },
   "latest_review": {
     "id": "ngorongoro-serena-live-photo-review-2026-12-28",
     "page_url": "https://trekafricaguide.com/accommodations/ngorongoro-serena-safari-lodge/",
     "page_type": "accommodation",
-    "status": "already_live_verified",
+    "status": "static_asset_repaired_and_live_verified",
     "previous_photo_count": 1,
     "photo_count": 1,
     "new_photo_count": 0,
     "checked_date": "2026-12-28",
     "source_ledger": "docs/editorial-research/2026-12-28-ngorongoro-serena-photo-review.md",
-    "note": "Fresh production check shows exactly one gallery image, the previously reviewed 2012 lodge-room sunrise view. Commons confirms the photographer description, date, location, original 3872x2592 JPEG, Harvey Barrison authorship and CC BY-SA 2.0. The original candidate is present locally and its hash matches the recorded original. The served 786443-byte asset was found truncated and visually corrupted, not merely recompressed: it fails full JPEG decode, has no JPEG end marker, and displays only a narrow strip of the photo before gray. The verified 4925986-byte Commons original has been restored byte-for-byte at the existing static path. The correction requires no CMS write; production deployment and live verification are pending.",
+    "note": "The served 786443-byte asset was truncated and visually corrupted, not merely recompressed: full JPEG decoding fails and the image ends before the JPEG end marker. The verified 4925986-byte Commons original was restored byte-for-byte at the existing static path and is now live. No CMS write was required.",
     "selected_images": [
       {
         "title": "Ngorongoro 2012 05 30 2314 (7500937210).jpg",
@@ -5628,11 +5646,29 @@
       "live_image_url": "https://trekafricaguide.com/images/editorial/ngorongoro-serena-safari-lodge/ngorongoro-room-view-harvey-barrison-2012.jpg",
       "credits_url": "https://trekafricaguide.com/photo-credits/",
       "credit_visible": "Harvey Barrison; CC BY-SA 2.0; photographed 2012-05-30; original photograph and licence; no edits indicated.",
-      "policy": "No restriction against accurately described lodge-room views found; caption clearly dates the view and excludes current room-condition claims."
+      "policy": "No restriction against accurately described lodge-room views found; caption clearly dates the view and excludes current room-condition claims.",
+      "live_asset_bytes": 4925986,
+      "live_asset_sha256": "AB19A9270897042AE66434BAE81BC06377ECC73E21AA4167F5697236A8626721",
+      "served_asset_matches_original": true
     },
-    "cms_revision": null,
-    "published_commit": null,
-    "deployment": null,
-    "next_action": "Next accommodation in current live directory order: President Hotel. Verify current live gallery count and page-specific image policy before sourcing."
+    "cms_revision": "Not applicable; static asset correction only, no CMS record changed.",
+    "published_commit": "9ec28eae738607d3326c9366e3a0b8572b7edd50",
+    "deployment": {
+      "provider": "Cloudflare Pages",
+      "id": "5c99206c-cfff-48dc-b7ac-fe18cb730e59",
+      "url": "https://5c99206c.trekafricaguide.pages.dev",
+      "status": "success",
+      "commit": "9ec28eae738607d3326c9366e3a0b8572b7edd50"
+    },
+    "next_action": "President Hotel reviewed: 6 contextual images. Exact-property imagery lacks documented reuse permission; no photo was added. Recheck the directory and ledger to choose the next queue item.",
+    "next_candidate_review": {
+      "page": "President Hotel",
+      "page_url": "https://trekafricaguide.com/accommodations/president-hotel-bantry-bay/",
+      "live_gallery_count": 6,
+      "policy": "Existing gallery is destination/neighborhood context; captions describe Bantry Bay, Sea Point, Green Point and nearby scenery. No current image is identified as the hotel itself.",
+      "opportunity": "An exact-property photo would add value; official hotel imagery is visible on the official site/fact sheet, but no reuse permission was found. Commons results found contextual Bantry Bay files, not a verified hotel photo.",
+      "decision": "Do not add a photo until exact-property reuse permission is established; existing contextual gallery is already substantial.",
+      "next_queue_item": "Not established in this pass; recheck the live directory and ledger before advancing."
+    }
   }
 }
