@@ -2,9 +2,13 @@
 import ImageSlot from './ImageSlot.astro';
 import { photoLibrary } from '../lib/photo-library.js';
 import { normalizeList, resolveImage } from '../lib/images.mjs';
-const { images = [], alt = 'Travel gallery', caption = '', credits = [] } = Astro.props;
+const { images = [], alt = 'Travel gallery', caption = '', credits = [], contextByImage = {} } = Astro.props;
 const gallery = [...new Set(normalizeList(images).map(resolveImage).filter(Boolean))];
-const imageAlt = (src, index) => photoLibrary.images[src]?.alt || `${alt} — photo ${index + 1}`;
+const imageAlt = (src, index) => {
+  const description = photoLibrary.images[src]?.alt || `${alt} — photo ${index + 1}`;
+  const context = contextByImage[src];
+  return context ? `${description} ${context}` : description;
+};
 ---
 <detail-photo-gallery class="detail-photo-gallery">
   {gallery.length > 0 ? <>
