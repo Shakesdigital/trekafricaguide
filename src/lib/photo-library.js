@@ -10152,6 +10152,33 @@ export const photoLibrary = {
       "exact_subject_evidence": "Commons file description identifies Victoria Falls taken from the Zambian side; visually inspected original shows the Falls. It is not a view of the resort or its grounds.",
       "reuse_note": "Commons lists Gypsy Denise as creator and CC BY-SA 4.0. Keep the visible attribution, source and license links. Share-alike applies to adaptations; this original is unchanged."
     },
+    "/images/editorial/avani-victoria-falls-resort/zambezi-river-livingstone-hafsah-5-2020.jpg": {
+      "slug": "zambezi-river-livingstone-hafsah-5-2020",
+      "local_path": "/images/editorial/avani-victoria-falls-resort/zambezi-river-livingstone-hafsah-5-2020.jpg",
+      "title": "DSCN2269 zambezi river.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:DSCN2269_zambezi_river.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/DSCN2269_zambezi_river.jpg",
+      "source_revision": "Wikimedia Commons File:DSCN2269 zambezi river.jpg, checked 2026-12-28",
+      "creator": "Hafsah 5",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "captured_at": "2020-07-04",
+      "date": "2020-07-04",
+      "sha256": "9269E51A58AFF277346DD8D6D2CC112E066971505A847494ABC8D3400C226B80",
+      "width": 1440,
+      "height": 1080,
+      "exact_subject": false,
+      "subject": "Zambezi River in Livingstone, Zambia; regional context only, not Avani Victoria Falls Resort",
+      "alt": "Illustrative view of the Zambezi River in Livingstone, Zambia; not Avani Victoria Falls Resort.",
+      "caption": "Illustrative view of the Zambezi River in Livingstone, Zambia; not Avani Victoria Falls Resort. Photo by Hafsah 5, CC BY-SA 4.0. Original image unchanged.",
+      "property": false,
+      "kind": "photograph",
+      "requires_attribution": true,
+      "changes": "Original Commons JPEG used unchanged; no edits.",
+      "checked_at": "2026-12-28",
+      "exact_subject_evidence": "Commons identifies the subject as the Zambezi River in Livingstone, Zambia. Visual inspection shows a riverbank and water landscape, not the resort or its grounds.",
+      "reuse_note": "Commons lists Hafsah 5 as creator and CC BY-SA 4.0. Keep visible attribution, source and license links. Share-alike applies to adaptations; this original is unchanged."
+    },
     "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg": {
       "slug": "fairway-kampala-street-life-pexels-35603022",
       "local_path": "/images/editorial/fairway-boutique-hotel/kampala-street-life-pexels-35603022.jpeg",
@@ -16488,7 +16515,8 @@ export const photoLibrary = {
         "hero_image_alt": "Illustrative view of Victoria Falls from the Zambian side; not Avani Victoria Falls Resort.",
         "replaces": [],
         "gallery": [
-          "/images/editorial/avani-victoria-falls-resort/victoria-falls-zambia-gypsy-denise-1972.jpg"
+          "/images/editorial/avani-victoria-falls-resort/victoria-falls-zambia-gypsy-denise-1972.jpg",
+          "/images/editorial/avani-victoria-falls-resort/zambezi-river-livingstone-hafsah-5-2020.jpg"
         ]
       },
       "chobe-safari-lodge": {
