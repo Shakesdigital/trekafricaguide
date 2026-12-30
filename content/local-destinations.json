@@ -2593,5 +2593,41 @@
     "sort_order": 45,
     "status": "published",
     "published_at": "2026-12-23T00:00:00+03:00"
+  },
+  {
+    "slug": "akagera",
+    "country_slug": "rwanda",
+    "name": "Akagera",
+    "category": "National park and safari destination",
+    "hero_title": "Akagera safari base: plan a stay in Rwanda’s eastern park",
+    "meta_title": "Akagera National Park, Rwanda: safari planning guide",
+    "meta_description": "Plan an Akagera visit from Kigali with notes on the southern gate, vehicle access, Lake Ihema and park stays.",
+    "listing_summary": "Plan a vehicle-led visit to Akagera National Park, with practical notes on the southern gate, time on the road, Lake Ihema and where to stay.",
+    "overview": "Akagera is Rwanda’s eastern-border park of savannah, woodland and wetlands. Plan around a vehicle-based visit and decide whether one long day or an overnight is right for your pace. The park operator lists day access from 06:00–18:00; recheck current visitor guidance before setting out.",
+    "highlights": [
+      "The park visitor site lists game drives, Lake Ihema boat excursions and overnight options; sightings are wildlife encounters, never guaranteed.",
+      "Nearby activity guide: Akagera full-day safari.",
+      "Park guide: Akagera National Park."
+    ],
+    "access_summary": "Akagera visitor site places the park about 110 km/two hours’ drive from Kigali. Self-drive entry is through Mutumba Gate in the south; the official site also lists scheduled or charter helicopter access. A vehicle is required to explore; 4×4 is recommended in wet-season conditions. Confirm road, gate and transfer details directly before travel.",
+    "best_time": "The park’s visitor site recommends November–April. Treat this as the operator’s general recommendation, not a guarantee of dry roads or wildlife sightings; check conditions and services for your dates.",
+    "planning_tips": "A day visit suits a focused vehicle loop; an overnight gives more flexibility for early/late activities but requires checking accommodation and activity availability. Official boat excursion times shown on the site are 07:30, 09:00, 15:00, 16:30; verify the current schedule. Ruzizi Tented Lodge is listed by the park as an in-park stay overlooking Lake Ihema. Compare current park and operator arrangements. A tracked GetYourGuide option is associated with the linked Akagera full-day safari guide; product 491199 was reported verified today, but date-specific availability and price were not checked.",
+    "attraction_slugs": ["akagera-national-park"],
+    "activity_slugs": ["akagera-full-day-safari"],
+    "accommodation_slugs": ["ruzizi-tented-lodge"],
+    "travel_insight_slugs": ["akagera-from-kigali-day-trip-or-overnight"],
+    "hero_image_url": "",
+    "hero_image_alt": "",
+    "gallery": [],
+    "last_researched": "2026-12-30",
+    "research_sources": [
+      {"label": "Akagera National Park visitor information: access, gate, visitor hours, activities, boat excursion schedule, accommodation and general best-time guidance; checked 30 December 2026.", "url": "https://visitakagera.org/", "last_verified": "2026-12-30"},
+      {"label": "African Parks: Akagera management and conservation context; checked 30 December 2026.", "url": "https://www.africanparks.org/the-parks/akagera", "last_verified": "2026-12-30"},
+      {"label": "Linked Akagera activity guide’s tracked GetYourGuide route reportedly resolved to product 491199 on 30 December 2026; no date selected, so availability and price remain unverified.", "url": "https://getyourguide.tpk.lv/yPqT8iDZ", "last_verified": "2026-12-30"}
+    ],
+    "sort_order": 46,
+    "status": "published",
+    "published_at": "2026-12-30T00:00:00+03:00",
+    "draft_notes": "Zero-image treatment: Gallery renders the neutral ImageSlot when the gallery is empty. Relationships resolve to published Rwanda, Akagera attraction/activity, Ruzizi Tented Lodge and Akagera insight. No destination-page affiliate CTA is added; the linked activity retains the required disclosure. Exact tracked product t491199 and partner tracking confirmed from the redirect URL; date-specific availability and price not checked."
   }
 ]
