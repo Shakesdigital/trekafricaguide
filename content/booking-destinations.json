@@ -1064,14 +1064,14 @@
       "provider": "getyourguide",
       "title": "From Kigali: Full-Day Akagera Safari with Optional Boat Ride",
       "operator": "Vista Safaris",
-      "notes": "Exact activity product t491199 verified on 23 December 2026. Reuses the existing Travelpayouts shortlink mapped to the same exact product; its tracking sub-ID remains akagera-national-park. Date-specific availability and selected-date pricing are not asserted.",
-      "checked_at": "2026-12-23",
+      "notes": "Exact activity product t491199 and tracked Travelpayouts redirect confirmed on 30 December 2026. The redirect resolves to the same GetYourGuide product; tracking sub-ID remains akagera-national-park. Date-specific availability and selected-date pricing are not asserted.",
+      "checked_at": "2026-12-30",
       "evidence": {
         "source_url": "https://www.getyourguide.com/en-gb/kigali-l32466/from-kigali-full-day-akagera-safari-optional-boat-ride-t491199/",
-        "summary": "Live product page identifies a full-day Akagera safari from Kigali, operated by Vista Safaris, with an optional Lake Ihema boat cruise and product ID 491199. Existing Travelpayouts link redirects to this exact GetYourGuide product. No date-specific availability or price is asserted."
+        "summary": "The tracked Travelpayouts redirect resolves to the exact GetYourGuide product 491199, a full-day Akagera safari from Kigali operated by Vista Safaris with an optional Lake Ihema boat cruise. No date-specific availability or price is asserted."
       },
       "travelpayouts_link_created_at": "2026-12-23",
-      "travelpayouts_redirect_checked_at": "2026-12-23",
+      "travelpayouts_redirect_checked_at": "2026-12-30",
       "travelpayouts_sub_id": "akagera-national-park",
       "travelpayouts_url": "https://getyourguide.tpk.lv/yPqT8iDZ"
     }
