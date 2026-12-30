@@ -2603,27 +2603,46 @@
     "meta_title": "Akagera National Park, Rwanda: safari planning guide",
     "meta_description": "Plan an Akagera visit from Kigali with notes on the southern gate, vehicle access, Lake Ihema and park stays.",
     "listing_summary": "Plan a vehicle-led visit to Akagera National Park, with practical notes on the southern gate, time on the road, Lake Ihema and where to stay.",
-    "overview": "Akagera is Rwanda’s eastern-border park of savannah, woodland and wetlands. Plan around a vehicle-based visit and decide whether one long day or an overnight is right for your pace. The park operator lists day access from 06:00–18:00; recheck current visitor guidance before setting out.",
+    "overview": "Akagera sits in Rwanda’s Eastern Province along the Tanzanian border. The park’s visitor site describes a landscape of savannah and wetlands, with activities based on travelling by vehicle. A self-drive visit and a guided day from Kigali are different plans: the first needs a suitable vehicle and a realistic route inside the park; the second is a long transfer-and-safari day. Decide which suits your time and comfort before booking.",
     "highlights": [
-      "The park visitor site lists game drives, Lake Ihema boat excursions and overnight options; sightings are wildlife encounters, never guaranteed.",
-      "Nearby activity guide: Akagera full-day safari.",
-      "Park guide: Akagera National Park."
+      "The park lists vehicle game drives and boat excursions on Lake Ihema, where visitors can look for wildlife and birds from the water. The visitor site also lists guided activities and overnight stays. Wildlife is free-ranging, so sightings are never guaranteed; follow the guide and park rules.",
+      "The related guides below cover the park, guided safari, Ruzizi stay and day-trip-versus-overnight planning."
     ],
-    "access_summary": "Akagera visitor site places the park about 110 km/two hours’ drive from Kigali. Self-drive entry is through Mutumba Gate in the south; the official site also lists scheduled or charter helicopter access. A vehicle is required to explore; 4×4 is recommended in wet-season conditions. Confirm road, gate and transfer details directly before travel.",
-    "best_time": "The park’s visitor site recommends November–April. Treat this as the operator’s general recommendation, not a guarantee of dry roads or wildlife sightings; check conditions and services for your dates.",
-    "planning_tips": "A day visit suits a focused vehicle loop; an overnight gives more flexibility for early/late activities but requires checking accommodation and activity availability. Official boat excursion times shown on the site are 07:30, 09:00, 15:00, 16:30; verify the current schedule. Ruzizi Tented Lodge is listed by the park as an in-park stay overlooking Lake Ihema. Compare current park and operator arrangements. A tracked GetYourGuide option is associated with the linked Akagera full-day safari guide; product 491199 was reported verified today, but date-specific availability and price were not checked.",
-    "attraction_slugs": ["akagera-national-park"],
-    "activity_slugs": ["akagera-full-day-safari"],
-    "accommodation_slugs": ["ruzizi-tented-lodge"],
-    "travel_insight_slugs": ["akagera-from-kigali-day-trip-or-overnight"],
+    "access_summary": "Akagera’s visitor site places the park about 110 km, or roughly two hours by road, from Kigali. Treat this as the operator’s estimate, not a guaranteed journey time. The site says self-drive entry is through Mutumba Gate in the south and lists scheduled or charter helicopter access. It describes the park as self-drive, so plan a vehicle for exploring; a 4×4 is recommended in wet-season conditions. Confirm gate, road and transfer details directly before travel.",
+    "best_time": "The park operator recommends November to April. This is its general guidance, not a promise of weather, road conditions or wildlife sightings. Check current conditions and confirm that your chosen accommodation and activities are operating for your dates.",
+    "planning_tips": "Day visitors are listed from 06:00 to 18:00. A Kigali day tour adds road transfers to that park time, so check the operator’s full itinerary and pickup plan before choosing it. The park lists Lake Ihema boat departures at 07:30, 09:00, 15:00 and 16:30; schedules can change, so reconfirm the departure that fits your visit. Overnight stays give you access to activities the park lists for overnight guests, including night drives, but availability must be checked with the provider. Ruzizi Tented Lodge is listed by the park on Lake Ihema; use the linked stay guide for property details. Compare the linked tracked full-day option carefully: the selected GetYourGuide option determines inclusions, and current date-specific price and availability are not checked here.",
+    "attraction_slugs": [
+      "akagera-national-park"
+    ],
+    "activity_slugs": [
+      "akagera-full-day-safari"
+    ],
+    "accommodation_slugs": [
+      "ruzizi-tented-lodge"
+    ],
+    "travel_insight_slugs": [
+      "akagera-from-kigali-day-trip-or-overnight"
+    ],
     "hero_image_url": "",
     "hero_image_alt": "",
     "gallery": [],
     "last_researched": "2026-12-30",
     "research_sources": [
-      {"label": "Akagera National Park visitor information: access, gate, visitor hours, activities, boat excursion schedule, accommodation and general best-time guidance; checked 30 December 2026.", "url": "https://visitakagera.org/", "last_verified": "2026-12-30"},
-      {"label": "African Parks: Akagera management and conservation context; checked 30 December 2026.", "url": "https://www.africanparks.org/the-parks/akagera", "last_verified": "2026-12-30"},
-      {"label": "Linked Akagera activity guide’s tracked GetYourGuide route reportedly resolved to product 491199 on 30 December 2026; no date selected, so availability and price remain unverified.", "url": "https://getyourguide.tpk.lv/yPqT8iDZ", "last_verified": "2026-12-30"}
+      {
+        "label": "Akagera National Park visitor information: access, gate, visitor hours, activities, boat excursion schedule, accommodation and general best-time guidance; checked 30 December 2026.",
+        "url": "https://visitakagera.org/",
+        "last_verified": "2026-12-30"
+      },
+      {
+        "label": "African Parks: Akagera management and conservation context; checked 30 December 2026.",
+        "url": "https://www.africanparks.org/the-parks/akagera",
+        "last_verified": "2026-12-30"
+      },
+      {
+        "label": "Linked Akagera activity guide’s tracked GetYourGuide route reportedly resolved to product 491199 on 30 December 2026; no date selected, so availability and price remain unverified.",
+        "url": "https://getyourguide.tpk.lv/yPqT8iDZ",
+        "last_verified": "2026-12-30"
+      }
     ],
     "sort_order": 46,
     "status": "published",
