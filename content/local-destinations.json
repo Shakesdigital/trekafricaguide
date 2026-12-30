@@ -2639,7 +2639,7 @@
         "last_verified": "2026-12-30"
       },
       {
-        "label": "Linked Akagera activity guide’s tracked GetYourGuide route reportedly resolved to product 491199 on 30 December 2026; no date selected, so availability and price remain unverified.",
+        "label": "Verified from the live Akagera full-day safari CTA on 30 December 2026: this Travelpayouts shortlink resolves to GetYourGuide product t491199, From Kigali: Full-Day Akagera Safari with Optional Boat Ride, Vista Safaris; partner_id 0JJQDRO and campaign tracking are present. No date selected; date-specific availability and price remain unverified.",
         "url": "https://getyourguide.tpk.lv/yPqT8iDZ",
         "last_verified": "2026-12-30"
       }
@@ -2647,6 +2647,6 @@
     "sort_order": 46,
     "status": "published",
     "published_at": "2026-12-30T00:00:00+03:00",
-    "draft_notes": "Zero-image treatment: Gallery renders the neutral ImageSlot when the gallery is empty. Relationships resolve to published Rwanda, Akagera attraction/activity, Ruzizi Tented Lodge and Akagera insight. No destination-page affiliate CTA is added; the linked activity retains the required disclosure. Exact tracked product t491199 and partner tracking confirmed from the redirect URL; date-specific availability and price not checked."
+    "draft_notes": "Zero-image treatment: Gallery renders the neutral ImageSlot when the gallery is empty. Relationships resolve to published Rwanda, Akagera attraction/activity, Ruzizi Tented Lodge and Akagera insight. No destination-page affiliate CTA is added; the linked activity retains the required disclosure. The live activity CTA resolves to GetYourGuide product t491199 with partner_id 0JJQDRO and campaign tracking; no date-specific availability or price was checked."
   }
 ]
