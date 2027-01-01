@@ -29,3 +29,10 @@ export function photoContext(src) {
   const photo = photoLibrary.images[src];
   return photo?.caption || (photo && !photo.property ? `Destination setting: ${photo.subject}. This is not a photograph of the accommodation.` : '');
 }
+
+export function photoContextLabel(src, propertyName = 'the accommodation') {
+  const photo = photoLibrary.images[src];
+  if (!photo || photo.property) return '';
+  const subject = photo.subject || photo.alt || 'the surrounding destination';
+  return `Destination context: ${subject}. This image does not depict ${propertyName}.`;
+}

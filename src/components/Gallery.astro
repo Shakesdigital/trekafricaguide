@@ -15,6 +15,7 @@ const imageAlt = (src, index) => {
     <div class={`detail-photo-gallery__grid detail-photo-gallery__grid--${Math.min(gallery.length, 5)}`}>
       {gallery.slice(0, 5).map((src, index) => <a class="detail-photo-gallery__tile" href={src} data-photo-index={index} aria-label={`View photo ${index + 1} of ${gallery.length}: ${imageAlt(src, index)}`}>
         <img src={src} alt={imageAlt(src, index)} loading={index === 0 ? 'eager' : 'lazy'} fetchpriority={index === 0 ? 'high' : 'auto'} />
+        {contextByImage[src] && <span class="detail-photo-gallery__context-label">{contextByImage[src]}</span>}
       </a>)}
     </div>
     <button class="detail-photo-gallery__all" type="button" data-open-photos hidden>See all {gallery.length} {gallery.length === 1 ? 'image' : 'images'}</button>
@@ -23,7 +24,10 @@ const imageAlt = (src, index) => {
       <div class="detail-photo-gallery__collection">
         {gallery.map((src, index) => <figure data-full-photo={index}>
           <img src={src} alt={imageAlt(src, index)} loading="lazy" />
-          <figcaption>{index + 1} / {gallery.length}</figcaption>
+          <figcaption>
+            <span>{index + 1} / {gallery.length}</span>
+            {contextByImage[src] && <p class="detail-photo-gallery__context-copy">{contextByImage[src]}</p>}
+          </figcaption>
         </figure>)}
       </div>
     </dialog>
@@ -37,7 +41,8 @@ const imageAlt = (src, index) => {
 <style>
   .detail-photo-gallery { display: block; position: relative; margin-block: 1.25rem 1.5rem; }
   .detail-photo-gallery__grid { display: flex; gap: .5rem; height: clamp(21rem, 38vw, 32rem); border-radius: 1rem; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: #71877b #e8ece8; }
-  .detail-photo-gallery__tile { display: block; flex: 0 0 min(72%, 48rem); min-width: 0; min-height: 0; overflow: hidden; scroll-snap-align: start; background: #eef0ed; }
+  .detail-photo-gallery__tile { display: block; position: relative; flex: 0 0 min(72%, 48rem); min-width: 0; min-height: 0; overflow: hidden; scroll-snap-align: start; background: #eef0ed; }
+  .detail-photo-gallery__context-label { position: absolute; inset: auto .75rem .75rem; z-index: 1; width: fit-content; max-width: calc(100% - 1.5rem); padding: .55rem .7rem; border-radius: .5rem; background: #10251fef; color: white; font-size: .78rem; line-height: 1.45; text-wrap: pretty; }
   .detail-photo-gallery__tile img { display: block; width: 100%; height: 100%; max-height: none; object-fit: cover; border-radius: 0; transition: filter .2s ease; }
   .detail-photo-gallery__tile:hover img { filter: brightness(.9); }
   .detail-photo-gallery__tile:focus-visible { outline: 3px solid white; outline-offset: -6px; }
@@ -54,6 +59,7 @@ const imageAlt = (src, index) => {
   .detail-photo-gallery__collection figure { margin: 0 0 1.5rem; scroll-margin-top: 6rem; }
   .detail-photo-gallery__collection img { display: block; width: 100%; height: auto; max-height: 72dvh; object-fit: contain; background: #f3f5f3; border-radius: .5rem; }
   .detail-photo-gallery__collection figcaption { padding-top: .5rem; font-size: .875rem; }
+  .detail-photo-gallery__context-copy { margin: .5rem 0 0; }
   .detail-photo-gallery :global(.detail-photo-gallery__empty) { min-height: 18rem; display: grid; place-content: center; gap: 1rem; background: #eef0ed; border-radius: 1rem; text-align: center; }
   @media (max-width: 640px) {
     .detail-photo-gallery__grid { height: 21rem; gap: .4rem; }

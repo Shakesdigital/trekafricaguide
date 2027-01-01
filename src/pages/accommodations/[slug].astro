@@ -11,7 +11,7 @@ import SidebarExtras from '../../components/SidebarExtras.astro';
 import { relatedSidebar } from '../../lib/related-sidebar.mjs';
 import { getSiteModel } from '../../lib/site-model.mjs';
 import { normalizeList } from '../../lib/images.mjs';
-import { photoContext } from '../../lib/photo-defaults.mjs';
+import { photoContextLabel } from '../../lib/photo-defaults.mjs';
 
 export async function getStaticPaths() {
   const model = await getSiteModel();
@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 const model = await getSiteModel();
 const { accommodation } = Astro.props;
 const galleryImages = normalizeList(accommodation.gallery).length ? normalizeList(accommodation.gallery) : [accommodation.hero_image_url];
-const galleryContext = Object.fromEntries(galleryImages.map((src) => [src, photoContext(src)]).filter(([, context]) => context));
+const galleryContext = Object.fromEntries(galleryImages.map((src) => [src, photoContextLabel(src, accommodation.name)]).filter(([, context]) => context));
 const sidebar = relatedSidebar(model, accommodation, 'accommodation');
 ---
 <SiteLayout model={model} title={accommodation.name} description={accommodation.listing_summary || accommodation.detail_intro}>
